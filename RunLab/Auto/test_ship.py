@@ -81,6 +81,14 @@ def rules(answer, scene):
 
 
 class Decisions(unittest.TestCase):
+    def test_closed_escape_roof_blocks_well_launch(self):
+        s = sample(S2,213,83.57,escape=True)
+        roof = row("Escape/Roof Collider_Basic (33)",[205.88,87.365,222.257,101.236])
+        s["map"]["rows"].append(roof)
+        self.assertIn("中井船壳封顶", h.plan(s,{}))
+        roof["active"] = False
+        self.assertNotIn("中井船壳封顶", h.plan(s,{}))
+
     def move(self,s,m=None,expected=None):
         old = copy.deepcopy(s)
         memory = {} if m is None else m
@@ -319,6 +327,16 @@ class Decisions(unittest.TestCase):
         s["room"]["player"]["hasDoubleJump"] = True
         s["state"]["state"] = s["state"]["state"].replace("silk12","silk1")
         self.stop(s,reason="两丝")
+
+    def test_reactor_live_object_path(self):
+        s = sample(S8,14,72.53,rest=True)
+        s["fsms"] = "10.51,74.57 Base/Bay_break_engine|Control|Idle"
+        self.assertEqual(h.plan(s,{"goal":"ready"}),"DONE")
+        for line in ("10.51,74.57 Base/Bay_break_engine/Breakable Range",
+                     "10.51,74.57 Base/Bay_break_engine_piece",
+                     "48.51,74.57 Base/Bay_break_engine"):
+            s["fsms"] = line+"|Control|Idle"
+            self.stop(s,reason="引擎主体")
 
     def test_reactor_limited_attempts(self):
         s,m = reactor(sample(S8,14,72.53,rest=True)),{}

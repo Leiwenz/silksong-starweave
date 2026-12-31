@@ -673,7 +673,7 @@ class Ship:
                 "引擎前需落地、至少七格生命与两丝并清场")
         require({"double","dash","wall"} <= self.skills, "逃生能力未核实")
         require(self.tagged(r"(?:^|/)(?:Bay |Galleon |Bay Galleon |Ship )*Engine(?: Core| Control)?(?:/|$)|"
-                            r"engine_room_(?:core|engine)|reactor core",12,74,7),
+                            r"engine_room_(?:core|engine)|reactor core|(?:^|/)Bay_break_engine$",12,74,7),
                 "缺少引擎主体的现场状态机或碰撞路径，不能按攻略估计坐标直接攻击")
         if self.goal == "ready":
             return "DONE"
@@ -770,6 +770,12 @@ class Ship:
             if x < 186 and abs(y-111) < 2:
                 return self.gate("left1")
             return self.shift(183.5,"中井顶部向左",gap=True)
+        # In the live escape the middle well is capped by the hull. The
+        # upper deck is reachable only after leaving the room and re-entering.
+        if any(r.get("name","").endswith("Roof Collider_Basic (33)")
+               and not r.get("trigger") and r.get("active") is not False
+               for r in self.s["map"]["rows"]):
+            raise Stop("中井船壳封顶。核对盐水后走右四门，经过 04、05、01 回 02 顶层再向左")
         if x < 199:
             return self.shift(201.4,"越过西侧缺口",gap=True)
         if x < 209.8:

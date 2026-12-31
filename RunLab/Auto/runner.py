@@ -21,7 +21,7 @@ from Auto.guard import StopInput, check_plan
 
 SENSORS={"near","bag","fish","waters","map","switches","room","scan","journal","status"}
 ALLOW={"reef","gamorga","campaign","angler","hunts","fort","reach",
-       "armada","assault","deepcave","fort01","fort02plan","fort06","fort_return","hunter_bench",
+       "armada","armada_live","assault","deepcave","fort01","fort02plan","fort06","fort_return","hunter_bench",
        "manor","migo","sea_trial","seafarer","ship","treasure","voyage","farm","harbor_route",
        "inland_route","plasmidia","swimmer","steel_start","steel_chapter"}
 def sensors(request):
@@ -155,7 +155,9 @@ def _run(name,memory,steps,seconds,record):
             emit(error=str(error)[:100])
             raise
         emit(i=i,observed=last.split(" _UIManager")[0][:145])
-        time.sleep(min(.20,max(0,deadline-time.monotonic())))
+        # The pad decides on an idle danger pause after .28 s. A second
+        # sensor batch at .20 s can collide with its pending pause key.
+        time.sleep(min(.51,max(0,deadline-time.monotonic())))
         # The game needs to complete its own pause transition before another button.
         if read_state().get("autoPaused"):time.sleep(min(.69,max(0,deadline-time.monotonic())))
     return "STOP 已到本轮步数或用时上限"

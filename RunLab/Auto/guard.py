@@ -11,6 +11,42 @@ class StopInput(RuntimeError):
 _CONTINUE = "/NewPauseMenuScreen/Container/Controls/ContinueButton"
 _IDLE_CONTINUE = "_UIManager/UICanvas" + _CONTINUE
 _PAUSE_EXIT = "_UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ExitButton"
+_UI = "_UIManager/UICanvas/"
+_TITLE = "Menu_Title MAIN_MENU "
+_GAME_START = _UI + "MainMenuScreen/MainMenuButtons/StartGameButton"
+_PROFILE_ONE = _UI + "SaveProfileScreen/Content/SaveSlots/SlotOne"
+_REVIEW_KEYS = {
+    _IDLE_CONTINUE: "ud",
+    _PAUSE_EXIT: "z",
+    _UI + "ExitToMenuPrompt/Controls/NoButton": "u",
+    _UI + "ExitToMenuPrompt/Controls/YesButton": "z",
+    _UI + "NewPauseMenuScreen/Container/Controls/OptionsButton": "d",
+}
+_TITLE_KEYS = {_GAME_START: "zu", _PROFILE_ONE: "z"}
+
+
+def _checkpoint(expanded, before, now, scene, selected, at):
+    """One visually verified key, separate from all route modules."""
+    if (not isinstance(selected, tuple) or len(selected) != 3 or at != now.get("xy")
+            or not re.fullmatch(r"p[0-9a-f]{32}", now["id"])):
+        raise StopInput("need the exact reviewed checkpoint screen")
+    for q in (before, now):
+        if selected != (q["id"], q.get("state"), q.get("autoPaused")) or q.get("xy") != at:
+            raise StopInput("checkpoint selection changed")
+    m = re.fullmatch(re.escape("here=" + scene) + r" menu 73:([lrudzx]) 925:- snap status", expanded)
+    if not m or not isinstance(selected[1], str):
+        raise StopInput("one reviewed key and observation only")
+    view = selected[1]
+    if (scene == "Menu_Title" and view.startswith(_TITLE) and not at and selected[2] is False
+            and m[1] in _TITLE_KEYS.get(view[len(_TITLE):], "")):
+        return
+    if (scene.startswith(("Menu_", "Pre_Menu", "End_Game")) or not at
+            or not view.startswith(scene + " PAUSED/pause ") or type(selected[2]) is not bool
+            or not re.search(r" hp[1-9][0-9]*/[1-9][0-9]* ", view)):
+        raise StopInput("not a reviewed pause or title")
+    path = _selection(view)
+    if m[1] not in _REVIEW_KEYS.get(path, "") or (selected[2] and path != _IDLE_CONTINUE):
+        raise StopInput("checkpoint key or page blocked")
 _FORBIDDEN = re.compile(
     r"ClearSave|Delete|Erase|SaveProfile|SaveSlot|SlotSelect|ProfileSelect|SelectProfile|LoadGame|NewGame|"
     r"TitleScreen|MainMenu|TitleMenu|Menu_Title|Settings|Remap|Options(?:Menu|Screen)|KeyBind",
@@ -243,10 +279,27 @@ def check_submission(expanded, before, now, *, scene, age_s, armed, disconnected
     _pair(before, now, scene)
     if before["frame"] == now["frame"]:
         raise StopInput("no new frame")
+    if scope == "checkpoint" and resume_at is None:
+        return _checkpoint(expanded, before, now, scene, selected, at)
     if scope is not None or selected is not None or at is not None:
         if resume_at is not None:
             raise StopInput("separate resume from other menu actions")
         return _explicit_menu(expanded, before, now, scene, scope, selected, at)
+    # A rejected pause key can leave the pad's automatic flag set in normal
+    # play. An explicit, keyless idle step clears the flag via IdleReset.
+    # "menu" prevents the plugin from injecting a resume key on a late pause.
+    if expanded == "here=" + scene + " menu 80:- status" and resume_at is None:
+        stationary = before.get("state") == now.get("state") and before.get("xy") == now.get("xy")
+        bobbing = (scene == "Bay_Armada" and _position(before)[0] == _position(now)[0]
+                   and abs(_position(before)[1] - _position(now)[1]) <= .6
+                   and all(isinstance(q.get("state"),str) for q in (before, now))
+                   and before["state"].replace(before["xy"], "pos", 1) == now["state"].replace(now["xy"], "pos", 1))
+        if ((stationary or bobbing)
+                and all(q.get("autoPaused") is True and q.get("velocity") == "0.00,0.00"
+                        and q.get("flags") == "G" and _mode(dict(q, autoPaused=False)) == "playing"
+                        for q in (before, now))):
+            return
+        raise StopInput("not a stable missed automatic pause")
     kind = _kind(expanded, scene)
     if kind == "observe" and resume_at is None:
         return

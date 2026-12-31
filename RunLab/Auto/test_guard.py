@@ -39,6 +39,60 @@ def submit(cmd=GO, before=None, now=None, **options):
 
 
 class GuardTests(unittest.TestCase):
+    def test_checkpoint_requires_one_reviewed_key_and_unchanged_frame(self):
+        token = "p" + "1" * 32
+        a, b = [paused(n, selected=EXIT, id=token) for n in (1, 2)]
+        cmd = HERE + "menu 73:z 925:- snap status"
+        opt = dict(scope="checkpoint", at=XY, selected=(token, a["state"], False))
+        submit(cmd, a, b, **opt)
+        for bad in (cmd+" 73:z", cmd.replace(":z", ":p"), cmd.replace("73:", "74:")):
+            with self.assertRaises(StopInput):
+                submit(bad, a, b, **opt)
+        for bad in (dict(b, autoPaused=True), dict(b, xy="12.51,6.25"),
+                    dict(b, state=b["state"].replace("ExitButton","DeleteButton"))):
+            with self.assertRaises(StopInput):
+                submit(cmd, a, bad, **opt)
+        with self.assertRaises(StopInput):
+            submit(cmd, a, b)
+
+    def test_checkpoint_title_allows_only_reviewed_slot(self):
+        room = "Menu_Title"
+        token = "p" + "2" * 32
+        prefix = "Menu_Title MAIN_MENU _UIManager/UICanvas/SaveProfileScreen/Content/SaveSlots/"
+        cmd = "here=Menu_Title menu 73:z 925:- snap status"
+        def choose(path):
+            a, b = [frame(n, scene=room, state=prefix+path, id=token, xy="") for n in (1, 2)]
+            submit(cmd, a, b, scene=room, scope="checkpoint", at="",
+                   selected=(token, a["state"], False))
+        choose("SlotOne")
+        for bad in ("SlotTwo", "SlotOne/ClearSave", "SlotOne/Restore", "SlotOne "):
+            with self.assertRaises(StopInput):
+                choose(bad)
+
+    def test_idle_reset_for_bobbing_deck_only(self):
+        def check(room, xy):
+            a, b = [frame(n, scene=room, auto=True, selected=IDLE,
+                          velocity="0.00,0.00", flags="G") for n in (1, 2)]
+            b.update(xy=xy, state=b["state"].replace(XY, xy))
+            submit(f"here={room} menu 80:- status", a, b, scene=room)
+        check("Bay_Armada", "12.50,6.65")
+        for scene, xy in ((ROOM, "12.50,6.65"), ("Bay_Armada", "12.50,7.05"),
+                          ("Bay_Armada", "12.51,6.65")):
+            with self.assertRaises(StopInput):
+                check(scene, xy)
+
+    def test_missed_pause_accepts_one_keyless_reset_only(self):
+        a,b = [frame(n,auto=True,selected=IDLE,velocity="0.00,0.00",flags="G") for n in (1,2)]
+        cmd = HERE+"menu 80:- status"
+        submit(cmd, a, b)
+        for bad in (cmd+" 60:z", cmd.replace("80:-","80:p"), GO, HERE+"80:- status"):
+            with self.assertRaises(StopInput):
+                submit(bad,a,b)
+        for q in (dict(b,autoPaused=False), dict(b,flags="F"),dict(b,velocity="0.00,0.01"),
+                  paused(2,True,IDLE,flags="G",velocity="0.00,0.00")):
+            with self.assertRaises(StopInput):
+                submit(cmd,a,q)
+
     def test_exact_dormant_continue_is_inert_only_in_play(self):
         for old, new in ((IDLE, IDLE), ("", IDLE), (IDLE, "")):
             a, b = frame(1, selected=old), frame(2, selected=new)
