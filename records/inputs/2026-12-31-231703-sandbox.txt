@@ -1,0 +1,39 @@
+2026-12-31 23:17:03 START 1.1.33502 sandbox
+23:17:36.859 mybpjwec156 Menu_Title MAIN_MENU _UIManager/UICanvas/MainMenuScreen/MainMenuButtons/StartGameButton | 90:z 1320:- 82:d 280:- snap
+ -> Menu_Title MAIN_MENU UICanvas/SaveProfileScreen/Content/SaveSlots/SlotOne/RestoreSaveButton
+23:17:43.190 mybpk15t101 Menu_Title MAIN_MENU UICanvas/SaveProfileScreen/Content/SaveSlots/SlotOne/RestoreSaveButton | 85:u 155:- 80:r 380:- snap
+ -> Menu_Title MAIN_MENU _UIManager/UICanvas/SaveProfileScreen/Content/SaveSlots/SlotTwo
+23:17:50.639 mybpk70g355 Menu_Title MAIN_MENU _UIManager/UICanvas/SaveProfileScreen/Content/SaveSlots/SlotTwo | 85:z 8550:- 80:j 1200:- map scan room snap
+ -> Bellshrine_05 PLAYING 20.51,4.57 hp5/5 silk1 geo0 Hunter ok g<
+23:18:06.809 mybpkjge724 Bellshrine_05 PLAYING 20.51,4.57 hp5/5 silk1 geo0 Hunter ok g<  | 70:r 80:ra 110:- scan room snap
+ -> Bellshrine_05 PLAYING 21.83,4.57 hp5/5 silk1 geo0 Hunter ok g> atk
+23:18:11.151 mybpkmt6529 Bellshrine_05 PLAYING 21.83,4.57 hp5/5 silk1 geo0 Hunter ok g>  | 1100:rc:scene 1300:- map scan room snap
+ -> Bone_East_02 PLAYING 17.12,7.57 hp5/5 silk1 geo0 Hunter ok g>
+23:18:25.734 mybpky1d661 Bone_East_02 PLAYING 17.12,7.57 hp5/5 silk1 geo0 Hunter ok g>  | 2470:rc:x>44 550:^52,15 850:^66,16 600:^78,18 480:- 630:*r 160:- room snap
+ -> Bone_East_02 PLAYING 83.07,15.57 hp5/5 silk1 geo0 Hunter ok g> atk
+23:18:35.281 mybpl5dp913 Bone_East_02 PLAYING 83.07,15.57 hp5/5 silk1 geo0 Hunter ok g>  | 258:eU 90:ea 285:e 90:ea 286:e 90:ea 340:e room snap
+ -> Bone_East_02 PLAYING 83.07,20.60 hp5/5 silk1 geo0 Hunter ok air>
+23:18:40.846 mybpl9nd672 Bone_East_02 PLAYING 83.07,15.57 hp5/5 silk1 geo0 Hunter ok g>  | 130:eU 80:eua 150:e room snap
+ -> Bone_East_02 PLAYING 83.07,20.96 hp5/5 silk1 geo0 Hunter ok air> atk
+23:18:45.420 mybpld6y939 Bone_East_02 PLAYING 83.07,15.57 hp5/5 silk1 geo0 Hunter ok g>  | 650:^83,21.9 910:^100,22,a 630:*re 620:* 280:- room snap
+ -> Bone_East_02 PLAYING 115.56,13.57 hp5/5 silk3 geo0 Hunter ok g>
+23:18:52.333 mybplijj136 Bone_East_02 PLAYING 115.56,13.57 hp5/5 silk3 geo0 Hunter ok g>  | 1030:* 960:^133,14 620:~139,12 room snap
+ -> Bone_East_02 PLAYING 138.00,9.57 hp5/5 silk3 geo0 Hunter ok g>
+23:18:59.102 mybplnr8146 Bone_East_02 PLAYING 139.40,9.57 hp5/5 silk3 geo0 Hunter ok g>  | 260:eU 390:eR 490:eL room snap
+ -> Bone_East_02 PLAYING 139.82,17.57 hp5/5 silk3 geo0 Hunter ok air<
+23:19:05.533 mybplsq8486 Bone_East_02 PLAYING 135.90,9.57 hp5/5 silk3 geo0 Hunter ok g<  | 80:p 550:- 80:d 130:- 80:d 130:- 80:z 560:- 80:u 135:- 80:z 5600:-
+ -> Menu_Title MAIN_MENU _UIManager/UICanvas/MainMenuScreen/MainMenuButtons/StartGameButton
+23:19:18.734 mybpm2ya502 Menu_Title MAIN_MENU _UIManager/UICanvas/MainMenuScreen/MainMenuButtons/StartGameButton | 80:z 1120:-
+ -> Menu_Title MAIN_MENU
+23:19:23.199 mybpm6dh34 Menu_Title MAIN_MENU _UIManager/UICanvas/SaveProfileScreen/Content/SaveSlots/SlotTwo |
+ -> Menu_Title MAIN_MENU _UIManager/UICanvas/SaveProfileScreen/Content/SaveSlots/SlotTwo
+23:19:26.615 mybpm90e536 Menu_Title MAIN_MENU _UIManager/UICanvas/SaveProfileScreen/Content/SaveSlots/SlotTwo | 80:l 240:- 80:z 8600:- 90:j 1520:- 225:lj 190:l 200:lj 1650:l:scene 1450:- room snap
+ -> Bay_Island_Tavern_Interior PLAYING 18.89,6.57 hp10/10 silk4 geo41880 Hunter_v3 ok g<
+23:19:46.438 mybpmoak402 Bay_Island_Tavern_Interior PLAYING 18.89,6.57 hp10/10 silk4 geo41880 Hunter_v3 ok g<  | 135:eU 370:eL 980:l:scene 1500:- room
+ -> Bay_Island_Tavern PLAYING 289.20,12.17 hp10/10 silk4 geo41880 Hunter_v3 ok g<
+23:19:54.276 mybpmub8232 Bay_Island_Tavern PLAYING 289.20,12.17 hp10/10 silk4 geo41880 Hunter_v3 ok g<  | 690:^296.7,19 2260:^296.7,76.1 790:^286.1,76 1050:- 300:eU 70:eua 110:e scan room snap
+ -> Bay_Island_Tavern PLAYING 286.02,84.84 hp10/10 silk4 geo41880 Hunter_v3 ok air< atk
+23:20:03.507 mybpn1gu284 Bay_Island_Tavern PLAYING 286.02,73.14 hp10/10 silk4 geo41880 Hunter_v3 ok g<  | 100:a 460:- room
+ -> Bay_Island_Tavern PLAYING 286.32,73.14 hp10/10 silk4 geo41880 Hunter_v3 ok g<
+23:20:10.195 mybpn6ln90 Bay_Island_Tavern PLAYING 286.32,73.14 hp10/10 silk4 geo41880 Hunter_v3 ok g<  | 80:p 550:- 80:d 130:- 80:d 130:- 80:z 560:- 80:u 135:- 80:z 5600:-
+ -> Menu_Title MAIN_MENU _UIManager/UICanvas/MainMenuScreen/MainMenuButtons/StartGameButton

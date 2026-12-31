@@ -1,0 +1,31 @@
+id	scene	x	y	marker	initial	hint
+1	Bone_06	100.25	24.48	Flea Rescue Activation	0	髓骨洞窟，钟兽后可从 Bone_03 top1 绕一步
+2	Dock_16	52.43	22.69	Flea Rescue Activation	0	深坞钟道左边破墙
+3	Bone_East_05	31.39	38.98	Flea Rescue Activation	0	疾风步房左侧，先开杆
+4	Ant_03	43.11	69.96	Flea Rescue Activation	0	猎者小径早段，经 Bone_08 right3
+5	Bone_East_17b	85.92	29.9	Flea Rescue Activation	0	远野堡垒，敲开笼子时留心伏击
+6	Bone_East_10_Church	181.08	24.45	Flea Rescue Activation	0	朝圣者歇脚处下方门初访锁住，从 Bone_East_09 打开顶上风洞绕 Bone_East_09b 再往上
+7	Greymoor_15b	178.99	53.97	Flea Rescue Activation	0	鸦湖，开气球后在右墙侧
+8	Shellwood_03	25.3	49.08	Flea Rescue Activation	0	壳木林纵井，从上往下折返
+9	Belltown_04	10.85	89.68	Flea Rescue Activation	0	黑寡妇上方入口，先找高处支路
+10	Greymoor_06	25.47	139.12	Flea Rescue Sleeping	1	西塔高处，带蛛攀术
+11	Greymoor_24	76.09	15.68	Caravan Lech Strung Up	0	特殊成员 Kratt，先解救并完成其加入流程，确认计数
+12	Crawl_06	77.35	28.11	Flea Rescue	0	沙噬虫道，追击携带者
+13	Coral_35	6.47	143.09	Flea Rescue Sleeping	1	蚀阶钟道西侧
+14	Coral_24	36.43	46.07	Flea Rescue Activation	0	卡拉卡沙丘东侧
+15	Dust_12	26.1	3.58	Flea Rescue Sleeping	1	罪途深处，由 Dust_06 进
+16	Dust_09	6.43	35.06	Flea Rescue Activation	0	管风琴上门回迷瘴出口，往左
+17	Library_01	48.54	88.83	Flea Rescue Activation	0	书库跳蚤竖井的笼子
+18	Library_09	126.79	99.82	Flea Rescue Sleeping	1	圣歌盟地外圈上层
+19	Song_11	50.28	164.15	Flea Rescue Sleeping	1	高庭入口下方尖锯间
+20	Song_14	61.74	8.84	Flea Rescue Activation	0	圣咏殿西侧竖井右侧笼子
+21	Under_21	9.34	16.11	Flea Rescue Activation	0	圣堡工场，东井 Under_13 左下
+22	Under_23	18.23	23.82	Flea Rescue Activation	0	圣堡工场，中井 Under_05 侧口
+23	Slab_06	84.49	28.08	Flea Rescue Sleeping	1	罪石牢狱钟道边
+24	Slab_Cell	53.51	8.31	Flea Rescue Activation	0	牢狱囚室
+25	Peak_05c	246.66	115.87	Flea Rescue Activation	0	费耶山冰冻跳蚤
+26	Arborium_08	33.73	38.76	Giant Flea Cage	1	特殊成员 Huge Flea，忆廊
+27	Bellway_Aqueduct	71.01	63.12	Caravan Troupe Hunter Wild	1	特殊成员 Vog，腐殖渠钟道高处，核对已加入
+28	Shadow_10	80.73	42.28	Flea Rescue Activation	0	腐汁泽陷阱房
+29	Shadow_28	30.76	21.72	Flea Rescue Scared	0	腐汁泽侧室
+30	Dock_03d	101.53	68.15	Flea Rescue Sleeping	1	深坞矿区，飞针索后经 Dock_03c top1

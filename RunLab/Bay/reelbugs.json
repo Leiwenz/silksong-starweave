@@ -1,0 +1,1061 @@
+{
+  "Reelbug Spindle": {
+    "id": 1,
+    "zh": "纺鳍",
+    "key": "INV_NAME_RB_SPINDLE",
+    "lure": "普通饵",
+    "place": "双子岛",
+    "scene": "Bay_Island_Twins",
+    "alternatives": [
+      "Bay_Island_Pillars",
+      "Bay_Island_Tavern"
+    ]
+  },
+  "Reelbug Sea Slug": {
+    "id": 2,
+    "zh": "黏液虫",
+    "key": "INV_NAME_RB_SEASLUG",
+    "lure": "普通饵",
+    "place": "双子岛",
+    "scene": "Bay_Island_Twins",
+    "alternatives": [
+      "Bay_01",
+      "Bay_03",
+      "Bay_04",
+      "Bay_Cave_01",
+      "Bay_Fort_01",
+      "Bay_Fort_02",
+      "Bay_Fort_07",
+      "Bay_Island_Tavern",
+      "Shadow_Weavehome"
+    ]
+  },
+  "Reelbug Prawn Baby": {
+    "id": 3,
+    "zh": "斯奎布幼虫",
+    "key": "INV_NAME_RB_PRAWNBABY",
+    "lure": "普通饵",
+    "place": "双子岛",
+    "scene": "Bay_Island_Twins",
+    "alternatives": [
+      "Bay_01",
+      "Bay_03",
+      "Bay_04",
+      "Bay_Fort_01",
+      "Bay_Fort_02",
+      "Bay_Fort_07",
+      "Bay_Mansion",
+      "Shadow_Weavehome"
+    ]
+  },
+  "Reelbug Flit": {
+    "id": 4,
+    "zh": "飞鳞",
+    "key": "INV_NAME_RB_FLIT",
+    "lure": "普通饵",
+    "place": "盐沫庄园外海",
+    "scene": "Bay_Mansion",
+    "alternatives": [
+      "Bay_Fort_01",
+      "Bay_Fort_07",
+      "Bay_Open_Sea",
+      "Bay_Raft",
+      "Bay_Treasure_Island"
+    ]
+  },
+  "Reelbug Sea Crab": {
+    "id": 5,
+    "zh": "海洋克里格",
+    "key": "INV_NAME_RB_SEA_CRAB",
+    "lure": "普通饵",
+    "place": "蛤咬湾",
+    "scene": "Bay_Island_Clam",
+    "alternatives": [
+      "Bay_01"
+    ]
+  },
+  "Reelbug Urchin": {
+    "id": 6,
+    "zh": "盐海胆",
+    "key": "INV_NAME_RB_URCHIN",
+    "lure": "普通饵",
+    "place": "蛤咬湾",
+    "scene": "Bay_Island_Clam",
+    "alternatives": [
+      "Bay_Island_Tavern"
+    ]
+  },
+  "Reelbug Cucumber": {
+    "id": 7,
+    "zh": "丘贡",
+    "key": "INV_NAME_RB_CUCUMBER",
+    "lure": "普通饵",
+    "place": "盐沫庄园外海",
+    "scene": "Bay_Mansion",
+    "alternatives": [
+      "Bay_Island_Pillars"
+    ]
+  },
+  "Reelbug Hermit Basic": {
+    "id": 8,
+    "zh": "壳隐士",
+    "key": "INV_NAME_RB_HERMITBASIC",
+    "lure": "普通饵",
+    "place": "尖滩礁",
+    "scene": "Bay_Island_Test",
+    "alternatives": []
+  },
+  "Reelbug Hermit Pod": {
+    "id": 9,
+    "zh": "荚隐士",
+    "key": "INV_NAME_RB_HERMITPOD",
+    "lure": "普通饵",
+    "place": "尖滩礁",
+    "scene": "Bay_Island_Test",
+    "alternatives": []
+  },
+  "Reelbug Hermit Point": {
+    "id": 10,
+    "zh": "锥隐士",
+    "key": "INV_NAME_RB_HERMITPOINT",
+    "lure": "普通饵",
+    "place": "尖滩礁",
+    "scene": "Bay_Island_Test",
+    "alternatives": []
+  },
+  "Reelbug Red Crab": {
+    "id": 11,
+    "zh": "绯红格伦迪斯",
+    "key": "INV_NAME_RB_RED_CRAB",
+    "lure": "普通饵",
+    "place": "蛤咬湾",
+    "scene": "Bay_Island_Clam",
+    "alternatives": [
+      "Bay_Island_Pillars",
+      "Bay_Treasure_Island"
+    ]
+  },
+  "Reelbug Blue Prawn": {
+    "id": 12,
+    "zh": "生质异化的斯奎布幼虫",
+    "key": "INV_NAME_RB_BLUEPRAWN",
+    "lure": "蓝血饵",
+    "place": "加莫加外海",
+    "scene": "Bay_Island",
+    "alternatives": [
+      "Bay_Island_Basement",
+      "Bay_Island_Basement_03",
+      "Bay_Mansion",
+      "Bay_Mansion_Basement",
+      "Bay_Raft",
+      "Bay_Treasure_Island"
+    ]
+  },
+  "Reelbug Blue Tock": {
+    "id": 13,
+    "zh": "水啄虫",
+    "key": "INV_NAME_RB_BLUETOCK",
+    "lure": "蓝血饵",
+    "place": "加莫加外海",
+    "scene": "Bay_Island",
+    "alternatives": [
+      "Bay_Island_Basement",
+      "Bay_Island_Basement_03"
+    ]
+  },
+  "Reelbug Deep Jelly": {
+    "id": 14,
+    "zh": "生质埃拉",
+    "key": "INV_NAME_RB_DEEPJELLY",
+    "lure": "蓝血饵",
+    "place": "加莫加外海",
+    "scene": "Bay_Island",
+    "alternatives": [
+      "Bay_Island_Basement",
+      "Bay_Island_Basement_03"
+    ]
+  },
+  "Reelbug Seahorse": {
+    "id": 15,
+    "zh": "索莎",
+    "key": "INV_NAME_RB_SEAHORSE",
+    "lure": "普通饵",
+    "place": "溺亡海渊入口右池",
+    "scene": "Bay_Cave_01",
+    "alternatives": [
+      "Bay_Cave_02",
+      "Bay_Cave_03",
+      "Bay_Cave_04",
+      "Bay_Cave_05",
+      "Bay_Cave_06",
+      "Bay_Cave_07",
+      "Bay_Cave_08",
+      "Bay_Cave_11",
+      "Bay_Cave_12",
+      "Bay_Cave_Sub"
+    ]
+  },
+  "Reelbug Worm": {
+    "id": 16,
+    "zh": "莉德拉",
+    "key": "INV_NAME_RB_WORM",
+    "lure": "普通饵",
+    "place": "溺亡海渊入口右池",
+    "scene": "Bay_Cave_01",
+    "alternatives": [
+      "Bay_Cave_02",
+      "Bay_Cave_03",
+      "Bay_Cave_04",
+      "Bay_Cave_05",
+      "Bay_Cave_06",
+      "Bay_Cave_07",
+      "Bay_Cave_08",
+      "Bay_Cave_11",
+      "Bay_Cave_12",
+      "Bay_Cave_Sub"
+    ]
+  },
+  "Reelbug Kelp Jelly": {
+    "id": 17,
+    "zh": "劳玛",
+    "key": "INV_NAME_RB_KELP_JELLY",
+    "lure": "普通饵",
+    "place": "恐怖之爪战前水道",
+    "scene": "Bay_Cave_02",
+    "alternatives": [
+      "Bay_Cave_01",
+      "Bay_Cave_03",
+      "Bay_Cave_04",
+      "Bay_Cave_05",
+      "Bay_Cave_06",
+      "Bay_Cave_07",
+      "Bay_Cave_08",
+      "Bay_Cave_11",
+      "Bay_Cave_12",
+      "Bay_Cave_Sub"
+    ]
+  },
+  "Reelbug Jelly": {
+    "id": 18,
+    "zh": "海凝胶",
+    "key": "INV_NAME_RB_JELLY",
+    "lure": "普通饵",
+    "place": "溺亡海渊入口右池",
+    "scene": "Bay_Cave_01",
+    "alternatives": [
+      "Bay_Cave_02",
+      "Bay_Cave_03",
+      "Bay_Cave_04",
+      "Bay_Cave_05",
+      "Bay_Cave_06",
+      "Bay_Cave_07",
+      "Bay_Cave_08",
+      "Bay_Cave_11",
+      "Bay_Cave_12",
+      "Bay_Cave_Sub"
+    ]
+  },
+  "Reelbug Blue Jelly": {
+    "id": 19,
+    "zh": "生质异化的凝胶",
+    "key": "INV_NAME_RB_BLUEJELLY",
+    "lure": "蓝血饵",
+    "place": "恐怖之爪战前水道",
+    "scene": "Bay_Cave_02",
+    "alternatives": [
+      "Bay_Cave_01",
+      "Bay_Cave_03",
+      "Bay_Cave_04",
+      "Bay_Cave_05",
+      "Bay_Cave_06",
+      "Bay_Cave_07",
+      "Bay_Cave_08",
+      "Bay_Cave_11",
+      "Bay_Cave_12",
+      "Bay_Cave_Sub"
+    ]
+  },
+  "Reelbug Deep Worm": {
+    "id": 20,
+    "zh": "生质虫",
+    "key": "INV_NAME_RB_DEEPWORM",
+    "lure": "蓝血饵",
+    "place": "溺亡海渊沉船旁",
+    "scene": "Bay_Cave_Sub",
+    "alternatives": [
+      "Bay_Cave_01",
+      "Bay_Cave_02",
+      "Bay_Cave_03",
+      "Bay_Cave_04",
+      "Bay_Cave_05",
+      "Bay_Cave_06",
+      "Bay_Cave_07",
+      "Bay_Cave_08",
+      "Bay_Cave_10",
+      "Bay_Cave_11",
+      "Bay_Cave_12"
+    ]
+  },
+  "Reelbug Grand Jelly": {
+    "id": 21,
+    "zh": "巨型海凝胶",
+    "key": "INV_NAME_RB_JELLYGRAND",
+    "lure": "普通饵",
+    "place": "溺亡海渊隐藏池",
+    "scene": "Bay_Cave_10",
+    "alternatives": []
+  },
+  "Reelbug Deep Fly": {
+    "id": 22,
+    "zh": "贵妇纱虫",
+    "key": "INV_NAME_RB_DEEPFLY",
+    "lure": "普通饵",
+    "place": "溺亡海渊隐藏池",
+    "scene": "Bay_Cave_10",
+    "alternatives": []
+  },
+  "Reelbug Moss": {
+    "id": 23,
+    "zh": "苔蒲虫",
+    "key": "INV_NAME_RB_MOSS",
+    "lure": "普通饵",
+    "place": "苔藓洞穴",
+    "scene": "Tut_02",
+    "alternatives": [
+      "Bonegrave",
+      "Crawl_02",
+      "Weave_11"
+    ]
+  },
+  "Reelbug Dragonfly": {
+    "id": 24,
+    "zh": "潘德拉幼虫",
+    "key": "INV_NAME_RB_DRAGONFLY",
+    "lure": "普通饵",
+    "place": "苔藓洞穴",
+    "scene": "Tut_02",
+    "alternatives": [
+      "Arborium_09",
+      "Bonegrave",
+      "Crawl_02",
+      "Weave_03",
+      "Weave_07",
+      "Weave_11"
+    ]
+  },
+  "Reelbug Bone Worm Tiny": {
+    "id": 25,
+    "zh": "恰斯克",
+    "key": "INV_NAME_RB_BONEWORM_TINY",
+    "lure": "普通或熔岩饵",
+    "place": "苔藓洞穴",
+    "scene": "Tut_02",
+    "alternatives": [
+      "Abyss_03",
+      "Bone_02",
+      "Bone_09",
+      "Bone_16",
+      "Bone_East_02",
+      "Bone_East_02b",
+      "Bone_East_07",
+      "Bonegrave",
+      "Crawl_02",
+      "Dock_03d",
+      "Dock_05",
+      "Dock_08",
+      "Dock_09",
+      "Dock_16",
+      "Weave_05b",
+      "Weave_08",
+      "Weave_11"
+    ]
+  },
+  "Reelbug Bone Basic": {
+    "id": 26,
+    "zh": "髓丘虫",
+    "key": "INV_NAME_RB_BONEBASIC",
+    "lure": "熔岩饵",
+    "place": "髓骨洞窟",
+    "scene": "Bone_02",
+    "alternatives": [
+      "Abyss_03",
+      "Bone_09",
+      "Bone_16",
+      "Bone_East_01",
+      "Bone_East_12",
+      "Dock_03d",
+      "Dock_05",
+      "Dock_08",
+      "Dock_09",
+      "Dock_16",
+      "Weave_08"
+    ]
+  },
+  "Reelbug Bone Worm": {
+    "id": 27,
+    "zh": "博恩",
+    "key": "INV_NAME_RB_BONEWORM",
+    "lure": "熔岩饵",
+    "place": "髓骨洞窟",
+    "scene": "Bone_02",
+    "alternatives": [
+      "Abyss_03",
+      "Bone_09",
+      "Bone_16",
+      "Bone_East_01",
+      "Bone_East_12",
+      "Dock_03d",
+      "Dock_05",
+      "Dock_08",
+      "Dock_09",
+      "Dock_16",
+      "Weave_05b",
+      "Weave_08"
+    ]
+  },
+  "Reelbug Rock": {
+    "id": 28,
+    "zh": "熔甲虫",
+    "key": "INV_NAME_RB_ROCK",
+    "lure": "熔岩饵",
+    "place": "髓骨洞窟",
+    "scene": "Bone_02",
+    "alternatives": [
+      "Abyss_03",
+      "Abyss_09",
+      "Bone_09",
+      "Bone_16",
+      "Bone_East_01",
+      "Bone_East_02",
+      "Bone_East_02b",
+      "Bone_East_07",
+      "Bone_East_08",
+      "Bone_East_09",
+      "Bone_East_12",
+      "Bone_East_14",
+      "Bone_East_14b",
+      "Bone_East_LavaChallenge",
+      "Dock_02",
+      "Dock_02b",
+      "Dock_03c",
+      "Dock_03d",
+      "Dock_04",
+      "Dock_05",
+      "Dock_08",
+      "Dock_09",
+      "Dock_11",
+      "Dock_12",
+      "Dock_13",
+      "Dock_15",
+      "Dock_16",
+      "Room_Forge",
+      "Weave_05b",
+      "Weave_08"
+    ]
+  },
+  "Reelbug Rock Glow": {
+    "id": 29,
+    "zh": "宝甲虫",
+    "key": "INV_NAME_RB_ROCKGLOW",
+    "lure": "熔岩饵",
+    "place": "深坞",
+    "scene": "Dock_12",
+    "alternatives": [
+      "Abyss_03",
+      "Abyss_09",
+      "Dock_02",
+      "Dock_02b",
+      "Dock_03c",
+      "Dock_03d",
+      "Dock_04",
+      "Dock_05",
+      "Dock_08",
+      "Dock_09",
+      "Dock_11",
+      "Dock_13",
+      "Dock_15",
+      "Room_Forge",
+      "Weave_05b",
+      "Weave_08"
+    ]
+  },
+  "Reelbug Tar Slug": {
+    "id": 30,
+    "zh": "熔岩蛞蝓幼虫",
+    "key": "INV_NAME_RB_TARSLUG",
+    "lure": "熔岩饵",
+    "place": "深坞",
+    "scene": "Dock_12",
+    "alternatives": [
+      "Abyss_03",
+      "Abyss_09",
+      "Bone_East_01",
+      "Bone_East_02",
+      "Bone_East_02b",
+      "Bone_East_07",
+      "Bone_East_12",
+      "Dock_02",
+      "Dock_02b",
+      "Dock_03c",
+      "Dock_03d",
+      "Dock_04",
+      "Dock_05",
+      "Dock_08",
+      "Dock_09",
+      "Dock_11",
+      "Dock_13",
+      "Dock_15",
+      "Room_Forge",
+      "Weave_08"
+    ]
+  },
+  "Reelbug Bone Urchin": {
+    "id": 31,
+    "zh": "斯库克林",
+    "key": "INV_NAME_RB_BONEURCHIN",
+    "lure": "熔岩饵",
+    "place": "远野",
+    "scene": "Bone_East_08",
+    "alternatives": [
+      "Abyss_03",
+      "Bone_East_02",
+      "Bone_East_02b",
+      "Bone_East_07",
+      "Bone_East_09",
+      "Bone_East_14",
+      "Bone_East_14b",
+      "Bone_East_LavaChallenge",
+      "Dock_03d",
+      "Dock_05",
+      "Dock_08",
+      "Dock_09",
+      "Weave_08"
+    ]
+  },
+  "Reelbug Sail": {
+    "id": 32,
+    "zh": "萨罗尼亚",
+    "key": "INV_NAME_RB_SAIL",
+    "lure": "普通饵",
+    "place": "远野，疾跑大师洞内浅水",
+    "scene": "Sprintmaster_Cave",
+    "alternatives": []
+  },
+  "Reelbug Redleaf": {
+    "id": 33,
+    "zh": "灰叶虫",
+    "key": "INV_NAME_RB_REDLEAF",
+    "lure": "普通饵",
+    "place": "灰沼，鸦虫湖",
+    "scene": "Greymoor_15",
+    "alternatives": [
+      "Greymoor_03",
+      "Greymoor_08",
+      "Greymoor_12",
+      "Greymoor_13",
+      "Greymoor_15b",
+      "Greymoor_16",
+      "Greymoor_21",
+      "Greymoor_24",
+      "Wisp_02"
+    ]
+  },
+  "Reelbug Greyrag": {
+    "id": 34,
+    "zh": "破布虫",
+    "key": "INV_NAME_RB_GREYRAG",
+    "lure": "普通饵",
+    "place": "灰沼，鸦虫湖",
+    "scene": "Greymoor_15",
+    "alternatives": [
+      "Greymoor_03",
+      "Greymoor_08",
+      "Greymoor_12",
+      "Greymoor_13",
+      "Greymoor_15b",
+      "Greymoor_16",
+      "Greymoor_21",
+      "Greymoor_24",
+      "Room_CrowCourt_02"
+    ]
+  },
+  "Reelbug Chunky": {
+    "id": 35,
+    "zh": "斯奎霸",
+    "key": "INV_NAME_RB_CHUNKY",
+    "lure": "普通饵",
+    "place": "灰沼，鸦虫湖",
+    "scene": "Greymoor_15",
+    "alternatives": [
+      "Greymoor_08",
+      "Greymoor_15b",
+      "Greymoor_16",
+      "Greymoor_21",
+      "Room_CrowCourt_02"
+    ]
+  },
+  "Reelbug Wispcroak": {
+    "id": 36,
+    "zh": "乌格利",
+    "key": "INV_NAME_RB_WISPCROAK",
+    "lure": "普通饵",
+    "place": "火灵竹丛",
+    "scene": "Wisp_02",
+    "alternatives": []
+  },
+  "Reelbug Pondskater": {
+    "id": 37,
+    "zh": "滑水者幼虫",
+    "key": "INV_NAME_RB_PONDSKATER",
+    "lure": "普通饵",
+    "place": "壳木林下层",
+    "scene": "Shellwood_01",
+    "alternatives": [
+      "Arborium_05",
+      "Shellwood_02",
+      "Shellwood_04b",
+      "Shellwood_16",
+      "Shellwood_25"
+    ]
+  },
+  "Reelbug Stick Insect": {
+    "id": 38,
+    "zh": "水生碎裂者",
+    "key": "INV_NAME_RB_STICKINSECT",
+    "lure": "普通饵",
+    "place": "壳木林下层",
+    "scene": "Shellwood_01",
+    "alternatives": [
+      "Arborium_05",
+      "Shellwood_02",
+      "Shellwood_04b",
+      "Shellwood_11",
+      "Shellwood_13",
+      "Shellwood_14",
+      "Shellwood_16",
+      "Shellwood_18",
+      "Shellwood_19",
+      "Shellwood_20",
+      "Shellwood_25",
+      "Shellwood_26"
+    ]
+  },
+  "Reelbug Kite": {
+    "id": 39,
+    "zh": "曼达拉",
+    "key": "INV_NAME_RB_KITE",
+    "lure": "普通饵",
+    "place": "壳木林下层",
+    "scene": "Shellwood_01",
+    "alternatives": [
+      "Shellwood_02",
+      "Shellwood_04b",
+      "Shellwood_11",
+      "Shellwood_13",
+      "Shellwood_14",
+      "Shellwood_16",
+      "Shellwood_18",
+      "Shellwood_19",
+      "Shellwood_20",
+      "Shellwood_26"
+    ]
+  },
+  "Reelbug Servitor": {
+    "id": 40,
+    "zh": "仆从利斯",
+    "key": "INV_NAME_RB_SERVITOR",
+    "lure": "普通饵",
+    "place": "织巢下层",
+    "scene": "Weave_03",
+    "alternatives": [
+      "Shadow_Weavehome",
+      "Weave_07"
+    ]
+  },
+  "Reelbug Gold Spindle": {
+    "id": 41,
+    "zh": "镀金纺鳍",
+    "key": "INV_NAME_RB_GOLDSPINDLE",
+    "lure": "普通饵",
+    "place": "高庭",
+    "scene": "Hang_09",
+    "alternatives": [
+      "Hang_02",
+      "Hang_03",
+      "Hang_10",
+      "Hang_13"
+    ]
+  },
+  "Reelbug Angel": {
+    "id": 42,
+    "zh": "天使鳍",
+    "key": "INV_NAME_RB_ANGEL",
+    "lure": "普通饵",
+    "place": "高庭",
+    "scene": "Hang_09",
+    "alternatives": [
+      "Hang_02",
+      "Hang_03",
+      "Hang_10",
+      "Hang_13"
+    ]
+  },
+  "Reelbug Cauldron Bug": {
+    "id": 43,
+    "zh": "斯梅格",
+    "key": "INV_NAME_RB_CAULDRONBUG",
+    "lure": "熔岩饵",
+    "place": "圣堡工厂",
+    "scene": "Under_18",
+    "alternatives": [
+      "Under_13",
+      "Under_19",
+      "Under_19b"
+    ]
+  },
+  "Reelbug Shardswimmer": {
+    "id": 44,
+    "zh": "碎甲鳍",
+    "key": "INV_NAME_RB_SHARDSWIMMER",
+    "lure": "熔岩饵",
+    "place": "圣堡工厂",
+    "scene": "Under_18",
+    "alternatives": [
+      "Bone_East_08",
+      "Bone_East_09",
+      "Bone_East_14",
+      "Bone_East_14b",
+      "Bone_East_LavaChallenge",
+      "Under_13",
+      "Under_19",
+      "Under_19b"
+    ]
+  },
+  "Reelbug Coralnut": {
+    "id": 45,
+    "zh": "硬壳海胆",
+    "key": "INV_NAME_RB_CORALNUT",
+    "lure": "普通饵",
+    "place": "罪石牢狱",
+    "scene": "Slab_07",
+    "alternatives": [
+      "Slab_03",
+      "Slab_12"
+    ]
+  },
+  "Reelbug Iceshard": {
+    "id": 46,
+    "zh": "奥卡拉卡拉",
+    "key": "INV_NAME_RB_ICESHARD",
+    "lure": "普通饵",
+    "place": "雪灵山，晶脉区",
+    "scene": "Peak_06",
+    "alternatives": [
+      "Peak_02",
+      "Peak_04",
+      "Peak_05c",
+      "Peak_05e"
+    ]
+  },
+  "Reelbug Iceflake": {
+    "id": 47,
+    "zh": "涅米奈特",
+    "key": "INV_NAME_RB_ICEFLAKE",
+    "lure": "普通饵",
+    "place": "雪灵山，晶脉区",
+    "scene": "Peak_06",
+    "alternatives": [
+      "Peak_02",
+      "Peak_04",
+      "Peak_05c",
+      "Peak_05e"
+    ]
+  },
+  "Reelbug Grand Iceflake": {
+    "id": 48,
+    "zh": "巨型涅米奈特",
+    "key": "INV_NAME_RB_ICEFLAKEGRAND",
+    "lure": "普通饵",
+    "place": "雪灵山，晶脉区",
+    "scene": "Peak_06",
+    "alternatives": [
+      "Peak_05e"
+    ]
+  },
+  "Reelbug Scuttler": {
+    "id": 49,
+    "zh": "疾走虫",
+    "key": "INV_NAME_RB_SCUTTLER",
+    "lure": "普通饵",
+    "place": "火灵竹丛",
+    "scene": "Wisp_02",
+    "alternatives": [
+      "Arborium_05",
+      "Dust_02",
+      "Dust_04",
+      "Dust_05",
+      "Dust_06",
+      "Dust_10",
+      "Dust_11",
+      "Dust_Barb",
+      "Greymoor_03",
+      "Greymoor_08",
+      "Greymoor_12",
+      "Greymoor_13",
+      "Greymoor_16",
+      "Greymoor_21",
+      "Greymoor_24",
+      "Shellwood_01",
+      "Shellwood_02",
+      "Shellwood_04b",
+      "Shellwood_11",
+      "Shellwood_13",
+      "Shellwood_14",
+      "Shellwood_16",
+      "Shellwood_18",
+      "Shellwood_19",
+      "Shellwood_20",
+      "Shellwood_25",
+      "Shellwood_26",
+      "Slab_03",
+      "Slab_07",
+      "Slab_12",
+      "Weave_11",
+      "Wisp_07"
+    ]
+  },
+  "Reelbug Mucklip": {
+    "id": 50,
+    "zh": "泥唇虫",
+    "key": "INV_NAME_RB_MUCKLIP",
+    "lure": "普通饵",
+    "place": "罪途",
+    "scene": "Dust_02",
+    "alternatives": [
+      "Bay_04",
+      "Dust_04",
+      "Dust_05",
+      "Dust_06",
+      "Dust_09",
+      "Dust_10",
+      "Dust_11",
+      "Dust_Barb",
+      "Shadow_02",
+      "Shadow_03",
+      "Shadow_04",
+      "Shadow_04b",
+      "Shadow_05",
+      "Shadow_09",
+      "Shadow_20",
+      "Shadow_21",
+      "Shadow_28",
+      "Wisp_07"
+    ]
+  },
+  "Reelbug Mosquito Larva": {
+    "id": 51,
+    "zh": "沼栖飞蚋幼虫",
+    "key": "INV_NAME_RB_MOSQUITO",
+    "lure": "普通饵",
+    "place": "腐汁泽",
+    "scene": "Shadow_01",
+    "alternatives": [
+      "Bay_04",
+      "Bay_06",
+      "Dust_09",
+      "Shadow_02",
+      "Shadow_03",
+      "Shadow_04",
+      "Shadow_04b",
+      "Shadow_05",
+      "Shadow_08",
+      "Shadow_09",
+      "Shadow_10",
+      "Shadow_11",
+      "Shadow_12",
+      "Shadow_15",
+      "Shadow_16",
+      "Shadow_18",
+      "Shadow_19",
+      "Shadow_20",
+      "Shadow_21",
+      "Shadow_22",
+      "Shadow_27",
+      "Shadow_28",
+      "Shadow_Weavehome"
+    ]
+  },
+  "Reelbug Swamp Worm": {
+    "id": 52,
+    "zh": "莫格",
+    "key": "INV_NAME_RB_SWAMPWORM",
+    "lure": "普通饵",
+    "place": "罪途",
+    "scene": "Dust_02",
+    "alternatives": [
+      "Aqueduct_01",
+      "Aqueduct_03",
+      "Aqueduct_04",
+      "Aqueduct_05",
+      "Aqueduct_06",
+      "Aqueduct_08",
+      "Bay_04",
+      "Bay_06",
+      "Dust_04",
+      "Dust_05",
+      "Dust_06",
+      "Dust_09",
+      "Dust_10",
+      "Dust_11",
+      "Dust_Barb",
+      "Shadow_01",
+      "Shadow_02",
+      "Shadow_03",
+      "Shadow_04",
+      "Shadow_04b",
+      "Shadow_05",
+      "Shadow_08",
+      "Shadow_09",
+      "Shadow_10",
+      "Shadow_11",
+      "Shadow_12",
+      "Shadow_15",
+      "Shadow_16",
+      "Shadow_18",
+      "Shadow_19",
+      "Shadow_20",
+      "Shadow_21",
+      "Shadow_22",
+      "Shadow_27",
+      "Shadow_28",
+      "Shadow_Weavehome",
+      "Wisp_07"
+    ]
+  },
+  "Reelbug Muckbaby": {
+    "id": 53,
+    "zh": "沼蛆幼虫",
+    "key": "INV_NAME_RB_MUCKBABY",
+    "lure": "普通饵",
+    "place": "腐汁泽养殖区",
+    "scene": "Shadow_13",
+    "alternatives": [
+      "Bay_06",
+      "Shadow_08",
+      "Shadow_11",
+      "Shadow_27"
+    ]
+  },
+  "Reelbug Goldsack": {
+    "id": 54,
+    "zh": "金囊虫",
+    "key": "INV_NAME_RB_GOLDSACK",
+    "lure": "普通饵",
+    "place": "腐汁泽",
+    "scene": "Shadow_01",
+    "alternatives": [
+      "Aqueduct_01",
+      "Aqueduct_03",
+      "Aqueduct_04",
+      "Aqueduct_05",
+      "Aqueduct_06",
+      "Aqueduct_08",
+      "Bay_04",
+      "Dust_09",
+      "Shadow_02",
+      "Shadow_03",
+      "Shadow_04",
+      "Shadow_04b",
+      "Shadow_05",
+      "Shadow_09",
+      "Shadow_10",
+      "Shadow_12",
+      "Shadow_15",
+      "Shadow_16",
+      "Shadow_18",
+      "Shadow_19",
+      "Shadow_20",
+      "Shadow_21",
+      "Shadow_22",
+      "Shadow_28"
+    ]
+  },
+  "Reelbug Mosquito Spit Larva": {
+    "id": 55,
+    "zh": "酸涎飞蚋幼虫",
+    "key": "INV_NAME_RB_MOSQUITO_SPIT",
+    "lure": "普通饵",
+    "place": "腐殖渠",
+    "scene": "Aqueduct_03",
+    "alternatives": [
+      "Aqueduct_01",
+      "Aqueduct_04",
+      "Aqueduct_05",
+      "Aqueduct_06",
+      "Aqueduct_08"
+    ]
+  },
+  "Reelbug Gourd": {
+    "id": 56,
+    "zh": "戈拉格",
+    "key": "INV_NAME_RB_GOURD",
+    "lure": "普通饵",
+    "place": "腐殖渠",
+    "scene": "Aqueduct_03",
+    "alternatives": [
+      "Aqueduct_01",
+      "Aqueduct_04",
+      "Aqueduct_05",
+      "Aqueduct_06",
+      "Aqueduct_08"
+    ]
+  },
+  "Reelbug Redwing": {
+    "id": 57,
+    "zh": "白翼虫",
+    "key": "INV_NAME_RB_REDWING",
+    "lure": "普通饵",
+    "place": "苍湖，蚤托邦右侧或海湾入口",
+    "scene": "Aqueduct_05",
+    "alternatives": [
+      "Aqueduct_05_festival",
+      "Bay_05",
+      "Shadow_24",
+      "Sprintmaster_Cave"
+    ]
+  },
+  "Reelbug White Flit": {
+    "id": 58,
+    "zh": "芙蕾",
+    "key": "INV_NAME_RB_WHITEFLIT",
+    "lure": "普通饵",
+    "place": "苍湖，蚤托邦右侧或海湾入口",
+    "scene": "Aqueduct_05",
+    "alternatives": [
+      "Aqueduct_05_festival",
+      "Bay_05"
+    ]
+  },
+  "Reelbug Long Kite": {
+    "id": 59,
+    "zh": "芙露虫",
+    "key": "INV_NAME_RB_LONGKITE",
+    "lure": "普通饵",
+    "place": "苍湖，蚤托邦右侧或海湾入口",
+    "scene": "Aqueduct_05",
+    "alternatives": [
+      "Aqueduct_05_festival",
+      "Bay_05",
+      "Shadow_24"
+    ]
+  },
+  "Reelbug Cloverleaf": {
+    "id": 60,
+    "zh": "绿叶虫",
+    "key": "INV_NAME_RB_CLOVERLEAF",
+    "lure": "普通饵",
+    "place": "忆廊，翠庭展区",
+    "scene": "Arborium_09",
+    "alternatives": []
+  }
+}

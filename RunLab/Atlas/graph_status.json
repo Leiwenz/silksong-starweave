@@ -1,0 +1,28 @@
+{
+  "rooms": 662,
+  "roomsWithGates": 618,
+  "gates": 1768,
+  "status": {
+    "paired": 1555,
+    "directed": 54,
+    "no_target": 108,
+    "missing_gate": 3,
+    "missing_room": 3,
+    "dynamic": 45
+  },
+  "fixedStartup": 1566,
+  "duplicateEndpoints": 3,
+  "points": {
+    "loot": 245,
+    "interact": 393,
+    "spawn": 217,
+    "gate": 376,
+    "npc": 669,
+    "bench": 140,
+    "switch": 455,
+    "shop": 34,
+    "quest": 13,
+    "travel": 2,
+    "condition": 1
+  }
+}

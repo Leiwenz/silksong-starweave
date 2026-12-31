@@ -1,0 +1,498 @@
+scene	x	y	initial	type	marker	detail
+Abyss_03	79.08	13.11	1	scene	Breakable Wall	
+Abyss_08	157.55	90.54	1	pickup	Collectable Item Pickup	Farsight
+Abyss_08	86.91	9.86	1	scene	Shrine Weaver Ability	weaver_spire_base control
+Abyss_09	8.03	5.76	1	scene	RestBench	
+Abyss_12	17.12	7.63	1	scene	RestBench	
+Ant_02	0.0	0.0	1	scene	Battle Scene	
+Ant_03	43.11	69.96	0	itemRef	Flea Rescue Activation	FleasCollected Target
+Ant_03	43.3	70.24	1	itemRef	Flea Rescue Cage	FleasCollected Target
+Ant_04_mid	0.0	-0.0	0	scene	Battle Scene	Black Thread States Thread Only Variant/Normal World
+Ant_05b	0.0	-0.0	0	scene	Battle Scene	Black Thread States Thread Only Variant/Normal World
+Ant_08	0.0	0.0	1	scene	Battle Scene	
+Ant_17	28.96	5.87	1	scene	RestBench	Trap Scene
+Ant_19	20.27	34.35	1	scene	Crest Get Shrine	Crest shrine
+Ant_20	147.39	13.79	0	pickup	Collectable Item Pickup	Crest Socket Unlocker
+Ant_21	44.78	76.93	0	pickup	Collectable Item Pickup	Curve Claws
+Ant_Merchant	20.9	15.19	0	pickup	Collectable Item Pickup	Fractured Mask
+Aqueduct_02	2.73	8.09	1	scene	Breakable Wall	
+Aqueduct_03	199.07	36.98	1	scene	Breakable Wall	
+Aqueduct_04	7.37	38.67	0	pickup	Collectable Item Pickup Slab Key	Slab Key C
+Aqueduct_05	326.85	17.69	0	pickup	Collectable Item Pickup - Tool Metal	Tool Metal
+Aqueduct_05	329.71	17.13	1	scene	Breakable Wall	tool_metal_deposit scene
+Aqueduct_05_caravan	115.29	9.19	1	scene	Bench	Caravan_States/Fleatopia
+Aqueduct_05_caravan	115.29	9.13	1	scene	RestBench	Caravan_States/Fleatopia
+Aqueduct_05_festival	153.11	15.32	0	pickup	Collectable Item Pickup Reward 3	Pale_Oil
+Aqueduct_05_pre	106.6	8.34	1	scene	RestBench	Caravan_States/Pre_Fleatopia
+Aqueduct_06	126.24	8.43	1	pickup	Collectable Item Pickup	Maggot Charm
+Arborium_04	11.69	6.46	1	scene	RestBench	
+Arborium_05	3.95	7.27	1	pickup	Collectable Item Pickup	Crest Socket Unlocker
+Arborium_07	154.27	10.54	0	pickup	Collectable Item Pickup Battle	Lightning Rod
+Arborium_07	48.0	0.0	1	scene	Battle Scene	
+Arborium_07	110.2	16.35	1	scene	Breakable Wall	
+Arborium_08	33.65	34.55	0	itemRef	Giant Flea	FleasCollected Target
+Arborium_09	19.04	33.07	1	itemRef	Silk Spool	Silk Spool
+Arborium_09	19.04	33.07	1	scene	Silk Spool	
+Arborium_10	17.81	5.7	1	pickup	Collectable Item Pickup	Cog Heart Pieces
+Arborium_11	56.87	22.4	0	scene	Battle Scene	Merchant Quest Parent/Quest Active
+Bay_01	103.22	9.8	0	scene	RestBench	pirate states/post/square regular after
+Bay_01	103.22	9.8	0	scene	RestBench	pirate states/pre/square regular
+Bay_01_boss	0.0	0.0	1	scene	Battle Scene	
+Bay_01_boss	124.78	11.96	0	scene	Crest Get Shrine	Crest shrine
+Bay_02	5.24	82.78	1	scene	Breakable Wall	
+Bay_02	206.06	168.27	0	scene	Crest Get Shrine	Crest shrine
+Bay_05	65.29	29.89	1	scene	Breakable Wall	
+Bay_06	40.56	78.21	1	pickup	Collectable Item Pickup	Fishing Hook
+Bay_Cave_05	137.26	24.03	1	scene	Breakable Wall	
+Bay_Cave_07	99.25	40.39	1	scene	RestBench	
+Bay_Cave_10	52.79	11.45	0	pickup	Pickup Return	Deep Pearl
+Bay_Cave_11	0.0	0.0	1	scene	Battle Scene	
+Bay_Cave_11	58.12	13.99	1	scene	Breakable Wall	
+Bay_Cave_11	77.21	12.67	1	scene	RestBench	
+Bay_Cave_12	3.99	13.07	1	scene	Breakable Wall	
+Bay_Cave_Sub	52.51	17.77	1	scene	RestBench	
+Bay_Fort_01b	27.69	4.86	1	scene	RestBench	
+Bay_Fort_04	0.0	0.0	1	scene	Battle Scene	
+Bay_Fort_06	329.07	6.01	1	scene	Breakable Wall	
+Bay_Fort_07	6.63	10.28	0	pickup	Collectable Item Pickup	Crest Socket Unlocker
+Bay_Fort_07	111.97	12.98	0	scene	Breakable Wall	Armada Vehicles/Present/bay_submersible_pirate_mid_still (1)
+Bay_Fort_08	0.0	0.0	1	scene	Battle Scene	
+Bay_Fort_08	57.05	38.15	1	scene	Crest Get Shrine	Crest shrine
+Bay_Fort_11	127.14	26.29	1	pickup	Collectable Item Pickup	Dustpilo
+Bay_Fort_12	0.0	0.0	0	scene	Battle Scene	Bay Smeebug Scene/Alive
+Bay_Fort_12	41.03	2.89	1	scene	RestBench (1)	
+Bay_Fort_14	33.98	4.99	1	scene	RestBench (1)	
+Bay_Fort_Sub	12.51	7.2	1	pickup	Collectable Item Pickup	Crest Socket Unlocker
+Bay_House	20.22	6.32	1	scene	RestBench	
+Bay_Island_Basement	345.09	128.04	0	scene	Breakable Wall	
+Bay_Island_Basement	336.86	126.74	1	scene	RestBench (1)	Group
+Bay_Island_Clam	430.1	6.79	1	pickup	Collectable Item Pickup	Fishing Hook
+Bay_Island_Tavern_Interior	31.09	5.78	1	scene	RestBench	
+Bay_Island_Test	301.42	9.41	1	pickup	Collectable Item Pickup Fishing Hook	Fishing Hook
+Bay_Island_Test	0.0	0.0	0	scene	Battle Scene	airship states/present
+Bay_Island_Twins	193.15	47.95	1	pickup	Collectable Item Pickup	Fishing Hook
+Bay_Island_Twins	208.17	24.75	1	scene	Breakable Wall	
+Bay_Mansion_Interior	389.97	13.17	1	scene	Breakable Wall	
+Bay_Mansion_Interior_top	358.08	67.14	1	scene	RestBench	
+Bay_Raft	0.0	0.0	1	scene	Battle Scene	Quest Folder
+Bay_Ship_01	366.85	119.83	1	scene	RestBench	Base
+Bay_Ship_06	0.0	0.0	1	scene	Battle Scene	
+Bay_Ship_08	0.0	0.0	0	scene	Battle Scene	Scene Control/Initial
+Bay_Ship_09	14.73	6.12	1	scene	RestBench	
+Bay_Submersible	23.94	7.55	0	scene	RestBench	benches/armada
+Bay_Submersible	23.94	7.55	0	scene	RestBench	benches/normal
+Bay_Treasure_Island	295.0	57.78	0	scene	Crest Get Shrine	Crest shrine
+Bay_Treasure_Island	300.13	57.84	0	scene	Crest Get Shrine Return	Crest shrine
+Bellshrine	20.51	5.16	1	scene	RestBench	Whole Scene/Bell Bench
+Bellshrine_02	20.51	5.16	1	scene	RestBench	Whole Scene/Bell Bench
+Bellshrine_03	20.51	5.16	1	scene	RestBench	Whole Scene/Bell Bench
+Bellshrine_05	20.51	5.16	1	scene	RestBench	Whole Scene/Bell Bench
+Bellshrine_Coral	28.32	16.54	1	pickup	Collectable Item Pickup	Simple Key
+Bellshrine_Coral	26.87	15.52	1	scene	RestBench	
+Bellshrine_Enclave	28.51	5.16	1	scene	RestBench	Whole Scene/Bell Bench
+Belltown	59.17	66.17	1	pickup	Collectable Item Pickup	Crest Socket Unlocker
+Belltown	68.91	6.31	1	scene	RestBench	
+Belltown_04	10.85	89.68	0	itemRef	Flea Rescue Activation	FleasCollected Target
+Belltown_04	10.85	89.68	1	itemRef	Flea Rescue Generic	FleasCollected Target
+Belltown_08	54.55	11.31	0	pickup	Lantern Item	Wisp Lantern
+Belltown_Room_Spare	27.75	6.83	1	scene	RestBench	furnishings/bed
+Belltown_Room_shellwood	37.02	7.07	1	pickup	Collectable Item Pickup	Harpoon
+Belltown_Shrine	52.77	9.09	0	scene	RestBench	Black Thread States Thread Only Variant/Normal World/Boss Scene/Bell Bench
+Bellway_01	33.7	29.27	0	scene	Breakable Wall	Black Thread States Thread Only Variant/Black Thread World
+Bellway_02	62.68	18.34	1	scene	Breakable Wall	
+Bellway_03	49.4	10.04	1	scene	RestBench	bell_bench
+Bellway_08	120.61	14.04	1	scene	RestBench	Bell Bench Scene/bell_bench
+Bellway_Aqueduct	71.01	63.12	1	itemRef	Caravan Troupe Hunter Wild	FleasCollected Target
+Bellway_Aqueduct	83.56	23.03	1	scene	RestBench	Shadow_09b/bell_bench
+Bellway_City	67.57	24.29	1	pickup	Collectable Item Pickup	Crest Socket Unlocker
+Bellway_City	67.68	11.6	1	scene	RestBench	Group
+Bellway_Peak	23.13	5.34	1	scene	Breakable Wall	
+Bellway_Peak	14.41	6.08	1	scene	RestBench	bell_bench
+Bellway_Peak_02	94.1	9.5	0	pickup	Collectable Item Pickup	Revenge Crystal
+Bellway_Shadow	37.53	23.12	1	scene	RestBench	Shadow_09b/bell_bench
+Bone_01	0.0	0.0	1	scene	Battle Scene	
+Bone_01	87.58	12.57	1	scene	Bone Lever	Great Bone Gate Scene
+Bone_01	127.67	55.63	1	scene	Breakable Wall	
+Bone_01	102.56	67.62	0	scene	Chain Plat Lever	Chain Plat Drop
+Bone_01b	3.6	81.03	1	scene	Breakable Wall	
+Bone_01c	168.34	8.03	1	scene	RestBench	bell_bench
+Bone_04	20.42	25.66	1	scene	Bone Lever	
+Bone_04	113.65	14.33	1	scene	Chain Plat Lever	
+Bone_04	11.76	17.9	1	scene	RestBench	
+Bone_05	86.12	3.95	0	itemRef	Silk Heart	Silk Heart
+Bone_05	86.12	3.95	0	scene	Silk Heart	
+Bone_05_boss	85.28	8.81	0	itemRef	Silk Heart	Silk Heart
+Bone_05_boss	85.28	8.81	0	scene	Silk Heart	Boss Scene
+Bone_06	100.25	24.48	0	itemRef	Flea Rescue Activation	FleasCollected Target
+Bone_06	101.34	24.44	1	itemRef	Flea Rescue Branches	FleasCollected Target
+Bone_07	39.51	4.98	0	pickup	Collectable Item Pickup - Tool Metal	Tool Metal
+Bone_10	18.81	16.25	0	pickup	Collectable Item Pickup Locket	Crest Socket Unlocker
+Bone_10	25.3	16.25	0	scene	Bench	Black Thread States Thread Only Variant/Normal World/Caravan
+Bone_10	60.65	39.49	1	scene	Breakable Wall	
+Bone_10	25.91	15.94	0	scene	RestBench	Black Thread States Thread Only Variant/Black Thread World/bonetown_exile_camp
+Bone_10	25.3	15.54	0	scene	RestBench	Black Thread States Thread Only Variant/Normal World/Caravan/Caravan State Regular
+Bone_11b	31.37	7.24	1	itemRef	Silk Spool	Silk Spool
+Bone_11b	31.37	7.24	1	scene	Silk Spool	
+Bone_12	41.13	27.81	1	pickup	Collectable Item Pickup Pin	Straight Pin
+Bone_12	15.78	3.54	0	scene	RestBench	Black Thread States/Normal World/Pin Gallery States/Here
+Bone_12	18.58	3.54	0	scene	RestBench	Black Thread States/Normal World/Pin Gallery States/Not Here
+Bone_12	15.79	3.54	0	scene	RestBench (1)	Black Thread States/Black Thread World
+Bone_16	114.65	46.23	1	scene	Breakable Wall	
+Bone_17	12.7	6.48	1	pickup	Collectable Item Pickup	Bone Necklace
+Bone_18	38.15	20.51	1	pickup	Collectable Item Pickup	Crest Socket Unlocker
+Bone_18	39.92	22.65	0	scene	Battle Scene	Black Thread States/Black Thread World
+Bone_18	39.92	22.65	1	scene	Battle Scene	Quest Scene/Final Encounter
+Bone_19	113.2	17.56	1	scene	Breakable Wall	
+Bone_East_05	31.39	38.98	0	itemRef	Flea Rescue Activation	FleasCollected Target
+Bone_East_05	31.39	38.56	1	itemRef	Flea Rescue Barrel	FleasCollected Target
+Bone_East_05	100.03	13.27	1	scene	Shrine Weaver Ability	Ability Scene (1)
+Bone_East_07	13.5	111.33	1	pickup	Collectable Item Pickup	Weighted Anklet
+Bone_East_08	80.97	15.6	0	itemRef	Silk Heart	Silk Heart
+Bone_East_08	80.97	15.6	0	scene	Silk Heart	Boss Scene
+Bone_East_10_Church	181.08	24.45	0	itemRef	Flea Rescue Activation	FleasCollected Target
+Bone_East_10_Church	181.08	24.45	0	itemRef	Flea Rescue BlackSilk	FleasCollected Target
+Bone_East_10_Church	181.61	23.19	0	itemRef	Flea Rescue Sleeping	FleasCollected Target
+Bone_East_10_Room	53.43	12.48	1	scene	RestBench	
+Bone_East_12	0.0	0.0	0	scene	Battle Scene	Boss Scene
+Bone_East_12	97.39	7.55	1	scene	Lace Boss1	Boss Scene
+Bone_East_13	41.74	26.62	1	itemRef	Silk Spool	Silk Spool
+Bone_East_13	41.74	26.62	1	scene	Silk Spool	
+Bone_East_15	35.35	54.05	1	scene	RestBench	bell_bench
+Bone_East_16	54.51	12.08	1	scene	Breakable Wall	
+Bone_East_17b	85.92	29.9	0	itemRef	Flea Rescue Activation	FleasCollected Target
+Bone_East_17b	86.11	30.18	1	itemRef	Flea Rescue Cage	FleasCollected Target
+Bone_East_17b	8.89	11.68	1	scene	Breakable Wall	
+Bone_East_20	95.13	12.18	1	itemRef	Heart Piece	Heart Piece
+Bone_East_22	46.03	4.81	1	pickup	Collectable Item Pickup	Curve Claws Upgraded
+Bone_East_25	151.95	6.35	1	pickup	Collectable Item Pickup	Crest Socket Unlocker
+Bone_East_25	56.87	22.4	1	scene	Battle Scene	
+Bone_East_27	23.98	46.95	1	scene	RestBench	
+Bone_East_LavaChallenge	0.0	0.0	1	scene	Battle Scene	
+Bone_East_Umbrella	20.17	6.64	1	scene	RestBench	
+Bone_East_Umbrella	27.63	8.37	1	scene	Seamstress	_NPCs
+Bone_East_Weavehome	124.24	90.55	1	pickup	Collectable Item Pickup	Sprintmaster
+Bone_East_Weavehome	51.32	63.31	1	pickup	Collectable Item Pickup	Weaver Record Sprint_Challenge
+Bone_East_Weavehome	39.19	92.74	1	scene	RestBench	
+Bone_Steel_Servant	0.0	0.0	1	scene	Battle Scene	Steel Servant Scene
+Bonetown	132.73	62.52	1	pickup	Collectable Item Pickup	Weaver Totem Bonetown_upper_room
+Bonetown	209.85	66.56	0	scene	Bone Lever	Black Thread States/Normal World
+Bonetown	265.2	6.96	0	scene	Breakable Wall	Black Thread States/Black Thread World
+Bonetown	238.78	6.87	0	scene	RestBench	Black Thread States/Normal World/RestBench Control
+Chapel_Wanderer	-37.0	-25.0	1	scene	Battle Scene	
+Chapel_Wanderer	43.87	59.8	1	scene	Crest Get Shrine	Crest shrine
+Clover_04b	-151.92	0.0	1	scene	Battle Scene	
+Clover_16	102.35	66.34	1	scene	Breakable Wall	
+Clover_20	127.55	16.81	1	scene	RestBench	
+Cog_05	0.0	0.0	1	scene	Battle Scene	
+Cog_07	83.57	16.28	1	itemRef	Silk Spool	Silk Spool
+Cog_07	0.0	0.0	0	scene	Battle Scene	Battle Scene Test
+Cog_07	83.57	16.28	1	scene	Silk Spool	
+Cog_10_Destroyed	0.0	0.0	1	scene	Battle Scene	
+Cog_Bench	24.19	7.83	1	scene	RestBench	
+Coral_02	202.32	43.56	1	pickup	Collectable Item Pickup (1)	Crest Socket Unlocker
+Coral_02	195.88	5.12	1	scene	RestBench	bell_bench
+Coral_12	90.86	34.22	1	scene	Breakable Wall	
+Coral_19b	74.86	109.02	1	itemRef	Heart Piece	Heart Piece
+Coral_23	90.74	50.4	1	pickup	Collectable Item Pickup	Crest Socket Unlocker
+Coral_23	276.14	87.82	1	scene	Breakable Wall	
+Coral_24	36.43	46.07	0	itemRef	Flea Rescue Activation	FleasCollected Target
+Coral_24	36.43	46.07	1	itemRef	Flea Rescue Generic	FleasCollected Target
+Coral_27	-92.0	21.0	1	scene	Battle Scene	
+Coral_29	174.18	31.62	0	pickup	Collectable Item Pickup	Zap Imbuement
+Coral_29	175.79	23.21	1	pickup	Collectable Item Pickup	Zap Imbuement
+Coral_32	74.84	9.64	0	pickup	Collectable Item Pickup - Tool Metal	Tool Metal
+Coral_33	20.21	60.29	0	pickup	Collectable Item Pickup	Magnetite Dice
+Coral_35	6.47	143.09	1	itemRef	Flea Rescue Sleeping	FleasCollected Target
+Coral_35	25.32	79.5	1	scene	Breakable Wall	
+Coral_Judge_Arena	23.2	24.16	0	scene	Bench	Caravan_Set/Caravan/Caravan Scenery
+Coral_Judge_Arena	23.17	23.73	0	scene	RestBench	Caravan_Set/Caravan/Caravan Scenery/Bench
+Coral_Tower_01	80.87	7.61	0	pickup	Collectable Item Pickup Fling	Conch Drill
+Coral_Tower_01	80.87	7.31	1	pickup	Collectable Item Pickup Stand	Conch Drill
+Coral_Tower_01	126.52	8.51	1	scene	RestBench	
+Cradle_03_Destroyed	49.44	133.4	1	itemRef	Silk Needle Spell Get	Silk Boss Needle
+Cradle_Destroyed_Challenge_Bench	35.19	4.85	1	scene	RestBench	
+Crawl_01	54.5	85.1	0	pickup	Collectable Item Pickup - Purse	Dead Mans Purse
+Crawl_01	54.5	85.1	0	pickup	Collectable Item Pickup - Satchel	Shell Satchel
+Crawl_02	22.23	4.84	1	itemRef	Heart Piece	Heart Piece
+Crawl_02	16.24	5.02	1	scene	Breakable Wall	
+Crawl_05	22.85	16.25	1	scene	Shrine Weaver Ability	Ability Scene (2)
+Crawl_06	77.35	28.11	0	itemRef	Flea Rescue	FleasCollected Target
+Crawl_08	41.24	7.77	1	scene	RestBench	
+Crawl_09	130.49	3.34	1	pickup	Collectable Item Pickup	Crest Socket Unlocker
+Crawl_09	41.78	40.24	1	scene	Breakable Wall	
+Dock_01	19.21	65.04	1	scene	RestBench	bell_bench (1)
+Dock_02b	26.57	103.54	1	pickup	Collectable Item Pickup	Flintstone
+Dock_03	7.7	81.89	0	pickup	Collectable Item Pickup	Tool Metal
+Dock_03b	154.09	107.46	1	pickup	Collectable Item Pickup	Bell Bind
+Dock_03b	138.12	100.12	1	scene	Breakable Wall	
+Dock_03c	131.06	55.95	1	itemRef	Silk Spool	Silk Spool
+Dock_03c	0.0	0.0	1	scene	Battle Scene	
+Dock_03c	131.06	55.95	1	scene	Silk Spool	
+Dock_03d	101.53	68.15	1	itemRef	Flea Rescue Sleeping	FleasCollected Target
+Dock_06_Church	22.2	3.88	1	scene	RestBench (1)	Group
+Dock_08	50.17	22.04	1	itemRef	Heart Piece	Heart Piece
+Dock_08	0.0	0.0	1	scene	Battle Scene	
+Dock_10	17.47	29.77	1	scene	RestBench	
+Dock_13	15.26	3.29	1	pickup	Collectable Item Pickup	Crest Socket Unlocker
+Dock_15	8.84	31.09	1	scene	Breakable Wall	
+Dock_16	52.43	22.69	0	itemRef	Flea Rescue Activation	FleasCollected Target
+Dock_16	52.43	22.69	1	itemRef	Flea Rescue BlackSilk	FleasCollected Target
+Dock_16	50.92	20.28	1	itemRef	Flea Rescue Sleeping	FleasCollected Target
+Dust_01	87.65	4.36	1	scene	Breakable Wall	
+Dust_03	0.0	0.0	0	scene	Battle Scene	Battle Control
+Dust_05	28.89	23.11	1	scene	Breakable Wall	
+Dust_06	6.01	179.63	0	pickup	Collectable Item SimpleKey	Simple Key
+Dust_06	28.51	98.08	1	scene	Breakable Wall	
+Dust_09	6.43	35.06	0	itemRef	Flea Rescue Activation	FleasCollected Target
+Dust_09	5.34	35.02	1	itemRef	Flea Rescue Branches	FleasCollected Target
+Dust_10	109.6	58.95	1	scene	Breakable Wall	
+Dust_10	122.18	45.02	1	scene	RestBench	bell_bench Group/bell_bench
+Dust_11	119.87	3.6	0	scene	Breakable Wall	Steel Soul States/Steel Soul
+Dust_11	111.01	2.78	0	scene	RestBench	Steel Soul States/Regular/NPC Control
+Dust_11	110.01	2.78	0	scene	RestBench (1)	Steel Soul States/Steel Soul
+Dust_12	26.1	3.58	1	itemRef	Flea Rescue Sleeping	FleasCollected Target
+Dust_Barb	28.95	4.32	1	pickup	Collectable Item Pickup	Barbed Wire
+Dust_Chef	0.0	0.0	1	scene	Battle Scene	Battle Parent
+Dust_Maze_08_completed	87.5	5.14	1	scene	Breakable Wall	
+Dust_Maze_09_entrance	21.03	3.85	0	scene	RestBench	
+Dust_Shack	15.73	5.29	0	pickup	Collectable Item Dustpilo	Tack
+End_Credits	14.6	8.5	0	scene	Trobbio	Hornet_Credits_Plates/VOICE
+End_Credits_Scroll	17.06	11.19	0	scene	Trobbio	Abyss_to_Surface_Style/Hornet_Credits_Scroll/7 Crawl
+Greymoor_02	30.44	138.69	1	itemRef	Silk Spool	Silk Spool
+Greymoor_02	68.99	143.86	1	scene	Breakable Wall	
+Greymoor_02	62.32	4.74	1	scene	RestBench	
+Greymoor_02	30.44	138.69	1	scene	Silk Spool	
+Greymoor_03	110.0	74.3	1	scene	Breakable Wall	
+Greymoor_04	-0.0	-0.0	0	scene	Battle Scene	Black Thread States Thread Only Variant/Normal World
+Greymoor_06	25.47	139.12	1	itemRef	Flea Rescue Sleeping	FleasCollected Target
+Greymoor_08	43.88	4.36	0	scene	RestBench	
+Greymoor_08_caravan	43.94	4.27	1	scene	Bench	Caravan
+Greymoor_08_caravan	43.94	4.21	1	scene	RestBench	Caravan/Bench
+Greymoor_15b	178.99	53.97	0	itemRef	Flea Rescue Activation	FleasCollected Target
+Greymoor_15b	178.99	53.55	1	itemRef	Flea Rescue Barrel	FleasCollected Target
+Greymoor_15b	184.32	100.36	1	pickup	Collectable Item Pickup (1)	Tri Pin
+Greymoor_16	130.9	51.48	1	pickup	Collectable Item Pickup	Crest Socket Unlocker
+Greymoor_16	148.93	22.16	1	scene	Breakable Wall	
+Greymoor_20c	21.98	0.0	1	scene	Battle Scene	
+Greymoor_20c	37.77	74.97	1	scene	Crest Get Shrine	Crest shrine
+Greymoor_22	39.82	36.49	1	scene	Shrine Weaver Ability	Ability Scene
+Greymoor_24	76.09	15.68	0	itemRef	Caravan Lech Strung Up	FleasCollected Target
+Halfway_01	8.29	13.0	1	pickup	Collectable Item Pickup	Crest Socket Unlocker
+Halfway_01	45.75	9.91	1	scene	RestBench	
+Hang_01	13.01	11.44	1	scene	RestBench	
+Hang_03_top	14.79	160.62	1	itemRef	Silk Spool	Silk Spool
+Hang_03_top	14.79	160.62	1	scene	Silk Spool	
+Hang_04_boss	0.0	0.0	1	scene	Battle Scene	
+Hang_06_bank	40.89	16.11	0	pickup	Rosary Cannon Pickup	Rosary Cannon
+Hang_06_bank	51.0	33.85	1	scene	Breakable Wall	
+Hang_06b	12.83	3.53	1	scene	RestBench	new_scene
+Hang_08	7.3	38.78	1	scene	Breakable Wall	
+Hang_09	71.1	35.71	1	itemRef	Craft Pickup	Cogwork Flier
+Hang_12	15.21	4.91	0	pickup	Collectable Item Pickup	Weaver Record Conductor
+Hang_14	89.44	13.91	1	scene	Breakable Wall	
+Hang_17b	42.87	4.5	0	pickup	Collectable Item Pickup	Reserve Bind
+Library_01	48.54	88.83	0	itemRef	Flea Rescue Activation	FleasCollected Target
+Library_01	48.4	90.0	1	itemRef	Flea Rescue CitadelCage	FleasCollected Target
+Library_01	2.95	7.12	0	scene	Breakable Wall	Black Thread States/Normal World
+Library_02	87.84	22.4	0	scene	Battle Scene	GameObject/Battle Scene Control
+Library_03	8.18	41.53	1	pickup	Collectable Item Pickup	Pale_Oil
+Library_05	16.84	71.22	0	itemRef	Heart Piece	Heart Piece
+Library_08	105.34	33.48	1	pickup	Collectable Item Pickup	Crest Socket Unlocker
+Library_08	26.09	24.62	1	scene	RestBench	
+Library_09	126.79	99.82	1	itemRef	Flea Rescue Sleeping	FleasCollected Target
+Library_10	14.18	3.87	1	pickup	Collectable Item Pickup - Melody	Librarian Melody Cylinder
+Library_10	91.41	9.69	1	scene	Breakable Wall	
+Library_10	101.08	4.67	1	scene	RestBench	
+Library_11b	23.08	7.95	1	itemRef	Silk Spool	Silk Spool
+Library_11b	23.08	7.95	1	scene	Silk Spool	
+Library_13	73.76	13.71	0	pickup	Collectable Item Pickup	Dazzle Bind
+Library_13	73.84	13.23	0	pickup	Collectable Item Pickup	Dazzle Bind Upgraded
+Library_13	73.61	13.23	1	pickup	Re-Entry Pickup	Dazzle Bind
+Library_13	73.76	13.23	1	pickup	Re-Entry Pickup Upgrade	Dazzle Bind Upgraded
+Library_13	73.76	16.38	0	scene	Trobbio	Grand Stage Scene/Boss Scene Trobbio
+Library_14	43.84	4.0	1	scene	Breakable Wall	
+Library_16	49.36	3.67	1	pickup	Collectable Item Pickup	Cog Heart Pieces
+Memory_Ant_Queen	89.0	0.0	1	scene	Battle Scene	Boss Scene
+Menu_Credits	17.06	11.19	0	scene	Trobbio	Menu_Styles/Abyss_Style/Hornet_Credits_Scroll/7 Crawl
+Menu_Credits	17.06	11.19	0	scene	Trobbio	Menu_Styles/Bay_Style/Hornet_Credits_Scroll/7 Crawl
+Menu_Credits	17.06	11.19	0	scene	Trobbio	Menu_Styles/Cradle_Style/Hornet_Credits_Scroll (1)/7 Crawl
+Menu_Credits	17.06	11.19	0	scene	Trobbio	Menu_Styles/Cursed_Style/Hornet_Credits_Scroll (2)/7 Crawl
+Menu_Credits	17.06	11.19	0	scene	Trobbio	Menu_Styles/Menu_Style/Hornet_Credits_Scroll/7 Crawl
+Menu_Credits	17.06	11.19	0	scene	Trobbio	Menu_Styles/Song_Style/Hornet_Credits_Scroll (1)/7 Crawl
+Menu_Credits	17.06	11.19	0	scene	Trobbio	Menu_Styles/Steel_Style/Hornet_Credits_Scroll (4)/7 Crawl
+Menu_Credits	17.06	11.19	0	scene	Trobbio	Menu_Styles/Surface_Style/Hornet_Credits_Scroll (3)/7 Crawl
+Menu_Title	-5.55	-1.13	0	scene	Bench	_GameCameras/HudCamera/In-game/Inventory/Map/Map Key/Keys
+Mosstown_01	24.37	13.68	1	scene	Bone Lever	
+Mosstown_02	7.8	33.61	1	scene	Breakable Wall	
+Mosstown_02	86.94	52.31	1	scene	Shrine Weaver Ability	Ability Scene
+Mosstown_02c	12.97	2.7	1	scene	RestBench	
+Mosstown_03	13.73	56.09	1	scene	RestBench	
+Organ_01	77.44	104.24	1	scene	Phantom	Boss Scene
+Organ_01	52.29	30.4	0	scene	RestBench	Organ Webbed Bench/clean_bench
+Organ_01	52.29	30.4	1	scene	RestBench (1)	Organ Webbed Bench/webbed_bench_art
+Peak_01	84.44	192.71	1	itemRef	Silk Spool	Silk Spool
+Peak_01	84.44	192.71	1	scene	Silk Spool	
+Peak_02	65.7	7.88	1	scene	RestBench	mapper_bits
+Peak_04c	67.63	27.43	1	itemRef	Heart Piece	Heart Piece
+Peak_05c	246.66	115.87	0	itemRef	Flea Rescue Activation	FleasCollected Target
+Peak_06	28.12	226.3	1	itemRef	Heart Piece	Heart Piece
+Peak_07	11.1	5.99	1	scene	RestBench	
+Peak_12	18.08	7.21	1	itemRef	Webshot Scene	WebShot Weaver
+Peak_12	21.63	4.64	1	scene	RestBench (1)	
+Room_CrowCourt	24.24	47.85	1	scene	Battle Scene	
+Room_CrowCourt	29.3	62.27	0	scene	Bone Lever	Battle Scene
+Room_CrowCourt_02	0.0	0.0	1	scene	Battle Scene	
+Room_Diving_Bell	25.98	6.69	1	scene	RestBench	Travel Sequence Control
+Room_Diving_Bell_Abyss	25.98	6.69	1	scene	RestBench	Wake Up Scene
+Room_Diving_Bell_Abyss	25.98	6.69	1	scene	RestBench (1)	
+Room_Diving_Bell_Abyss_Fixed	25.98	6.69	1	scene	RestBench	Travel Sequence Control
+Room_Forge	74.65	12.27	1	scene	Battle Scene	
+Room_Forge	58.5	31.86	1	scene	RestBench	
+Room_Huntress	13.39	5.79	1	scene	RestBench	
+Room_Pinstress	22.25	6.62	0	scene	Bench	Pinstress States/Room Regular Parent
+Room_Pinstress	22.29	6.64	0	scene	RestBench	Pinstress States/Room Regular Parent
+Shadow_01	35.92	61.3	1	scene	Breakable Wall	
+Shadow_04	10.73	7.99	1	scene	Breakable Wall	
+Shadow_05	4.36	7.04	1	scene	Breakable Wall	
+Shadow_08	41.07	23.01	1	scene	Breakable Wall	
+Shadow_08	22.86	6.78	1	scene	RestBench	
+Shadow_09	23.68	88.07	1	scene	Breakable Wall	
+Shadow_10	80.73	42.28	0	itemRef	Flea Rescue Activation	FleasCollected Target
+Shadow_10	79.64	42.24	1	itemRef	Flea Rescue Branches	FleasCollected Target
+Shadow_10	186.35	3.59	1	scene	Breakable Wall	
+Shadow_11	7.6	84.2	1	pickup	Collectable Item Pickup (1)	Quick Sling
+Shadow_13	309.27	63.56	1	itemRef	Heart Piece	Heart Piece
+Shadow_15	14.25	45.91	1	scene	RestBench	Fake Bench Collapser
+Shadow_18	0.0	0.0	1	scene	Battle Scene	
+Shadow_18	61.1	10.66	1	scene	RestBench	
+Shadow_20	17.71	23.86	1	pickup	Collectable Item Pickup	Crest Socket Unlocker
+Shadow_20	105.93	7.39	1	scene	Breakable Wall	
+Shadow_27	195.09	11.76	1	pickup	Sack Corpse Pickup	Crest Socket Unlocker
+Shadow_28	30.76	21.72	0	itemRef	Flea Rescue Scared	FleasCollected Target
+Shadow_28	0.0	0.0	0	scene	Battle Scene	Rosary Thief Control/Flea Rescue Scene
+Shadow_Bilehaven_Room	26.11	6.52	1	pickup	Collectable Item Pickup (1)	Snare Soul Swamp Bug
+Shellgrave	60.27	15.97	0	scene	Battle Scene	Event Control/Plinney Rescue Scene
+Shellwood_01b	56.87	22.4	1	scene	Battle Scene	
+Shellwood_01b	23.27	37.1	1	scene	RestBench	bell_bench
+Shellwood_03	25.3	49.08	0	itemRef	Flea Rescue Activation	FleasCollected Target
+Shellwood_03	24.21	49.01	1	itemRef	Flea Rescue Branches	FleasCollected Target
+Shellwood_08c	14.89	5.09	1	scene	RestBench	bell_bench
+Shellwood_10	40.59	79.24	1	scene	Shrine Weaver Ability	Ability Scene (1)
+Shellwood_14	127.89	12.67	1	itemRef	Heart Piece	Heart Piece
+Shellwood_25	281.47	26.4	1	pickup	Collectable Item Pickup	Weaver Totem Witch
+Slab_06	84.49	28.08	1	itemRef	Flea Rescue Sleeping	FleasCollected Target
+Slab_06	92.3	8.64	1	scene	RestBench	
+Slab_10b	38.49	9.52	0	itemRef	Shrine First Weaver NPC	Silk Bomb
+Slab_10b	38.49	9.52	0	itemRef	Shrine First Weaver NPC	Silk Charge
+Slab_10b	38.49	9.52	0	itemRef	Shrine First Weaver NPC	Silk Spear
+Slab_10b	38.49	9.52	0	itemRef	Shrine First Weaver NPC	Thread Sphere
+Slab_12	98.51	27.52	1	pickup	Collectable Item Pickup	Weaver Totem Slab_Bottom
+Slab_14	12.9	6.89	0	pickup	Collectable Item Pickup (1)	Slab Key A
+Slab_16	25.54	23.67	0	pickup	Collectable Item Pickup	Slab Key B
+Slab_16	25.45	18.2	0	pickup	Collectable Item Pickup Return	Slab Key B
+Slab_16	17.59	54.58	1	scene	RestBench	
+Slab_16	66.0	18.58	1	scene	RestBench (1)	
+Slab_16b	59.98	15.24	0	pickup	Collectable Item Pickup	Slab Key C
+Slab_17	19.24	69.74	0	itemRef	Heart Piece	Heart Piece
+Slab_20	35.77	8.59	1	scene	RestBench	
+Slab_21	4.69	102.22	1	scene	Breakable Wall	
+Slab_23	0.0	0.0	1	scene	Battle Scene	
+Slab_Cell	53.51	8.31	0	itemRef	Flea Rescue Activation	FleasCollected Target
+Slab_Cell	53.52	12.58	1	itemRef	Flea Slab Cage	FleasCollected Target
+Slab_Cell_Quiet	42.44	30.4	1	pickup	Collectable Item Pickup	Crest Socket Unlocker
+Slab_Cell_Quiet	22.32	34.41	1	scene	Breakable Wall	
+Song_01	33.09	56.2	0	scene	Breakable Wall	
+Song_01b	14.95	3.53	0	scene	RestBench	GameObject (3)
+Song_01c	1.6	5.07	1	scene	Breakable Wall	
+Song_04	0.0	0.0	0	scene	Battle Scene	Black Thread States/Normal World/Scene States
+Song_04	87.76	8.58	1	scene	Breakable Wall	
+Song_07	98.35	30.58	0	scene	Battle Scene	City Merchant Scene/Scene
+Song_09	41.56	43.85	1	itemRef	Heart Piece	Heart Piece
+Song_10	100.69	53.28	1	scene	Breakable Wall	
+Song_10	30.56	42.65	1	scene	RestBench	
+Song_11	50.28	164.15	1	itemRef	Flea Rescue Sleeping	FleasCollected Target
+Song_11	28.93	94.71	1	scene	Breakable Wall	
+Song_14	61.74	8.84	0	itemRef	Flea Rescue Activation	FleasCollected Target
+Song_14	61.6	10.01	1	itemRef	Flea Rescue CitadelCage	FleasCollected Target
+Song_18	16.48	57.68	1	scene	RestBench	
+Song_19_entrance	21.12	94.9	1	itemRef	Silk Spool	Silk Spool
+Song_19_entrance	21.12	94.9	1	scene	Silk Spool	
+Song_26	15.53	5.7	1	pickup	Collectable Item Pickup	Cog Heart Pieces
+Song_Enclave	102.08	6.29	0	pickup	Collectable Item Pickup	Ward Key
+Song_Enclave	38.84	6.65	0	scene	RestBench	Black Thread States/Black Thread World/Enclave Act 3/Town
+Song_Enclave	38.84	6.65	0	scene	RestBench	Black Thread States/Normal World/Enclave States/States/Level 1
+Song_Tower_01	54.61	106.97	0	itemRef	Silk Heart	Silk Heart
+Song_Tower_01	59.19	100.52	1	scene	Lace Boss2 New	Boss Scene
+Song_Tower_01	54.61	106.97	0	scene	Silk Heart	Boss Scene
+Sprintmaster_Cave	49.63	13.03	1	scene	Bench	Race Group/Sprintmaster Race Inactive Folder
+Sprintmaster_Cave	49.63	12.97	1	scene	RestBench	Race Group/Sprintmaster Race Inactive Folder/Bench
+Tube_Hub	55.06	37.56	1	scene	Breakable Wall	
+Tube_Hub	102.38	38.57	1	scene	RestBench	
+Tut_03	56.87	22.4	0	scene	Battle Scene	Black Thread States/Normal World
+Tut_03	54.77	25.76	0	scene	Mossbone Mother	Black Thread States/Normal World/Battle Scene/Wave 1
+Tut_03	90.4	3.7	1	scene	RestBench	
+Tut_04	47.37	6.24	0	scene	Crest Get Shrine	Crest shrine
+Tut_04	47.8	5.77	0	scene	RestBench	States/Intro Scene/Snail Shamans Set
+Tut_04	47.8	5.77	0	scene	RestBench	States/Outro Scene
+Tut_05	283.69	58.4	1	scene	Crest Get Shrine	Crest shrine
+Under_01	11.58	52.16	0	scene	Breakable Wall	
+Under_01b	29.57	2.16	0	scene	Bench	Black Thread States Thread Only Variant/Normal World/Understore Toll Bench (1)/Pivot/Regular Appearance
+Under_01b	18.34	2.16	1	scene	Bench	Understore Toll Bench/Pivot/Regular Appearance
+Under_01b	29.66	3.77	0	scene	RestBench	Black Thread States Thread Only Variant/Normal World/Understore Toll Bench (1)
+Under_01b	18.43	3.77	1	scene	RestBench	Understore Toll Bench
+Under_03	32.38	8.01	1	scene	Breakable Wall	
+Under_04	58.83	29.92	1	scene	Breakable Wall	
+Under_07	0.0	0.0	1	scene	Battle Scene	
+Under_07b	43.64	80.68	1	scene	RestBench	
+Under_07c	0.0	0.0	1	scene	Battle Scene	
+Under_07c	68.57	51.09	1	scene	Breakable Wall	
+Under_08	61.07	16.47	1	pickup	Collectable Item Pickup	Crest Socket Unlocker
+Under_08	83.3	15.1	1	scene	Bench	Understore Toll Bench (1)/Pivot/Regular Appearance
+Under_08	87.34	15.1	1	scene	Bench	Understore Toll Bench (2)/Pivot/Regular Appearance
+Under_08	79.32	15.1	1	scene	Bench	Understore Toll Bench/Pivot/Regular Appearance
+Under_08	108.18	49.25	1	scene	Breakable Wall	
+Under_08	79.41	16.71	1	scene	RestBench	Understore Toll Bench
+Under_08	83.39	16.71	1	scene	RestBench (1)	Understore Toll Bench (1)
+Under_08	87.43	16.71	1	scene	RestBench (2)	Understore Toll Bench (2)
+Under_10	22.22	9.43	1	itemRef	Silk Spool	Silk Spool
+Under_10	0.0	0.0	1	scene	Battle Scene	
+Under_10	22.22	9.43	1	scene	Silk Spool	
+Under_11	58.27	18.54	0	scene	Breakable Wall	
+Under_14	72.11	6.71	1	pickup	Collectable Item Pickup	Screw Attack
+Under_16	55.38	42.07	1	scene	Breakable Wall	
+Under_17	36.55	13.67	1	scene	RestBench	
+Under_18	119.51	42.67	1	scene	Battle Scene	
+Under_18	26.35	13.23	1	scene	Shrine Weaver Ability	Ability Scene
+Under_19b	7.74	8.71	0	pickup	Collectable Item Pickup - Tool Metal	Tool Metal
+Under_20	40.92	15.86	1	scene	Breakable Wall	
+Under_20	30.52	10.19	1	scene	Crest Get Shrine	Crest shrine
+Under_21	9.34	16.11	0	itemRef	Flea Rescue Activation	FleasCollected Target
+Under_21	9.34	15.69	1	itemRef	Flea Rescue Barrel	FleasCollected Target
+Under_23	18.23	23.82	0	itemRef	Flea Rescue Activation	FleasCollected Target
+Under_23	18.23	23.4	1	itemRef	Flea Rescue Barrel	FleasCollected Target
+Ward_01	28.7	7.39	1	itemRef	Silk Spool	Silk Spool
+Ward_01	70.43	54.2	1	scene	Breakable Wall	
+Ward_01	59.97	97.49	1	scene	RestBench	
+Ward_01	28.7	7.39	1	scene	Silk Spool	
+Ward_02	50.76	14.0	0	itemRef	Silk Heart	Silk Heart
+Ward_02	50.76	14.0	0	scene	Silk Heart	Boss Scene Parent
+Ward_03	96.49	32.78	1	pickup	Collectable Item Pickup	Quickbind
+Ward_05	98.54	6.33	1	scene	Breakable Wall	
+Ward_06	94.73	45.9	1	scene	Breakable Wall	
+Ward_09	0.0	0.0	0	scene	Battle Scene	Sherma Rescue Scene/Activation Folder
+Weave_03	14.35	28.62	0	pickup	Collectable Item Pickup	White Ring
+Weave_03	14.42	19.34	0	pickup	Collectable Item Pickup	White Ring
+Weave_05b	159.07	28.71	1	itemRef	Heart Piece	Heart Piece
+Weave_07	30.87	105.66	1	scene	RestBench	
+Weave_08	41.68	54.13	1	pickup	Collectable Item Pickup	Weaver Record Weave_08
+Weave_08	58.63	30.16	1	scene	Breakable Wall	
+Weave_11	13.3	15.09	1	itemRef	Silk Spool	Silk Spool
+Weave_11	13.3	15.09	1	scene	Silk Spool	
+Weave_14	66.53	6.72	1	pickup	Collectable Item Pickup (1)	Silk Snare
+Wisp_04	57.77	14.84	1	scene	RestBench	Fall Bench Group
+Wisp_05	45.55	62.05	0	pickup	Collectable Item Pickup - Tool Metal	Tool Metal
+Wisp_05	3.74	55.08	1	scene	Breakable Wall	
+Wisp_06	20.02	4.46	1	itemRef	Craft Pickup	Pimpilo
+Wisp_07	251.41	24.9	1	itemRef	Heart Piece	Heart Piece
+Wisp_07	246.66	24.38	1	scene	Breakable Wall	
+Wisp_09	69.17	6.99	1	scene	Breakable Wall	

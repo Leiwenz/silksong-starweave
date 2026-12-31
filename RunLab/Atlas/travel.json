@@ -1,0 +1,338 @@
+{
+  "bellway": [
+    {
+      "label": "Bonetown",
+      "room": "Bellway_01",
+      "id": 841,
+      "name": "door_fastTravelExit",
+      "x": 73.2,
+      "y": 8.85,
+      "active": true,
+      "parent": "_Transition Gates"
+    },
+    {
+      "label": "Docks",
+      "room": "Bellway_02",
+      "id": 823,
+      "name": "door_fastTravelExit",
+      "x": 81.78,
+      "y": 17.11,
+      "active": true,
+      "parent": "_Transition Gates"
+    },
+    {
+      "label": "BoneforestEast",
+      "room": "Bellway_03",
+      "id": 1867,
+      "name": "door_fastTravelExit",
+      "x": 70.78,
+      "y": 8.9,
+      "active": true,
+      "parent": ""
+    },
+    {
+      "label": "Greymoor",
+      "room": "Bellway_04",
+      "id": 1220,
+      "name": "door_fastTravelExit",
+      "x": 70.98,
+      "y": 8.88,
+      "active": true,
+      "parent": ""
+    },
+    {
+      "label": "Belltown",
+      "room": "Belltown_basement",
+      "id": 1225,
+      "name": "door_fastTravelExit",
+      "x": 27.59,
+      "y": 95.75,
+      "active": true,
+      "parent": ""
+    },
+    {
+      "label": "CoralTower",
+      "room": "Bellway_08",
+      "id": 775,
+      "name": "door_fastTravelExit",
+      "x": 93.168,
+      "y": 12.64,
+      "active": true,
+      "parent": ""
+    },
+    {
+      "label": "City",
+      "room": "Bellway_City",
+      "id": 1809,
+      "name": "door_fastTravelExit",
+      "x": 41.29,
+      "y": 10.64,
+      "active": true,
+      "parent": ""
+    },
+    {
+      "label": "Peak",
+      "room": "Slab_06",
+      "id": 1231,
+      "name": "door_fastTravelExit",
+      "x": 44.65,
+      "y": 5.9,
+      "active": true,
+      "parent": "Bellway_pieces"
+    },
+    {
+      "label": "Shellwood",
+      "room": "Shellwood_19",
+      "id": 1068,
+      "name": "door_fastTravelExit",
+      "x": 58.54,
+      "y": 6.3,
+      "active": true,
+      "parent": ""
+    },
+    {
+      "label": "Bone",
+      "room": "Bone_05",
+      "id": 1617,
+      "name": "door_fastTravelExit",
+      "x": 104.66,
+      "y": 5.85,
+      "active": true,
+      "parent": ""
+    },
+    {
+      "label": "Shadow",
+      "room": "Bellway_Shadow",
+      "id": 917,
+      "name": "door_fastTravelExit",
+      "x": 53.014,
+      "y": 22.458,
+      "active": true,
+      "parent": "Group"
+    },
+    {
+      "label": "Aqueduct",
+      "room": "Bellway_Aqueduct",
+      "id": 1141,
+      "name": "door_fastTravelExit",
+      "x": 53.014,
+      "y": 22.458,
+      "active": true,
+      "parent": "Group"
+    }
+  ],
+  "tube": [
+    {
+      "label": "Hub",
+      "room": "Tube_Hub",
+      "id": 2754,
+      "name": "door_tubeEnter",
+      "x": 75.95,
+      "y": 39.18,
+      "active": true,
+      "parent": "City Travel Tube"
+    },
+    {
+      "label": "Song",
+      "room": "Song_01b",
+      "id": 1159,
+      "name": "door_tubeEnter",
+      "x": 48.01,
+      "y": 4.238,
+      "active": true,
+      "parent": "City Travel Tube"
+    },
+    {
+      "label": "Under",
+      "room": "Under_22",
+      "id": 278,
+      "name": "door_tubeEnter",
+      "x": 66.209,
+      "y": 4.25,
+      "active": true,
+      "parent": "City Travel Tube"
+    },
+    {
+      "label": "CityBellway",
+      "room": "Bellway_City",
+      "id": 1687,
+      "name": "door_tubeEnter",
+      "x": 81.66,
+      "y": 11.28,
+      "active": true,
+      "parent": "City Travel Tube"
+    },
+    {
+      "label": "Hang",
+      "room": "Hang_06b",
+      "id": 583,
+      "name": "door_tubeEnter",
+      "x": 31.501,
+      "y": 4.27,
+      "active": true,
+      "parent": "new_scene/City Travel Tube"
+    },
+    {
+      "label": "Enclave",
+      "room": "Song_Enclave_Tube",
+      "id": 515,
+      "name": "door_tubeEnter",
+      "x": 16.077,
+      "y": 6.24,
+      "active": true,
+      "parent": "City Travel Tube"
+    },
+    {
+      "label": "Arborium",
+      "room": "Arborium_Tube",
+      "id": 284,
+      "name": "door_tubeEnter",
+      "x": 16.077,
+      "y": 6.24,
+      "active": true,
+      "parent": "City Travel Tube"
+    }
+  ],
+  "sub": [
+    {
+      "label": "Bay",
+      "room": "Bay_01",
+      "id": 4522,
+      "name": "door_fastTravelExit",
+      "x": 48.47,
+      "y": 11.78,
+      "active": true,
+      "parent": "Ocean Parent/submersible_outer"
+    },
+    {
+      "label": "Twins",
+      "room": "Bay_Island_Twins",
+      "id": 5060,
+      "name": "door_fastTravelExit",
+      "x": 141.15,
+      "y": 10.28,
+      "active": true,
+      "parent": "Ocean Parent/submersible_outer"
+    },
+    {
+      "label": "Tavern",
+      "room": "Bay_Island_Tavern",
+      "id": 685,
+      "name": "door_fastTravelExit",
+      "x": 245.66,
+      "y": 10.28,
+      "active": true,
+      "parent": "Ocean Parent/submersible_outer"
+    },
+    {
+      "label": "Clam",
+      "room": "Bay_Island_Clam",
+      "id": 4162,
+      "name": "door_fastTravelExit",
+      "x": 287.096,
+      "y": 10.28,
+      "active": true,
+      "parent": "Ocean Parent/submersible_outer"
+    },
+    {
+      "label": "Long",
+      "room": "Bay_Island_Test",
+      "id": 5110,
+      "name": "door_fastTravelExit",
+      "x": 248.121,
+      "y": 10.28,
+      "active": true,
+      "parent": "Ocean Parent/submersible_outer"
+    },
+    {
+      "label": "PirateCove",
+      "room": "Bay_Fort_01",
+      "id": 1092,
+      "name": "door_fastTravelExit",
+      "x": 332.792,
+      "y": 10.28,
+      "active": true,
+      "parent": "Ocean Parent/submersible_outer"
+    },
+    {
+      "label": "BlueIsland",
+      "room": "Bay_Island",
+      "id": 9575,
+      "name": "door_fastTravelExit",
+      "x": 201.096,
+      "y": 10.28,
+      "active": true,
+      "parent": "Ocean Parent/submersible_outer"
+    },
+    {
+      "label": "BlueIslandBasement",
+      "room": "Bay_Island_Basement_03",
+      "id": 4253,
+      "name": "door_fastTravelExit",
+      "x": 42.92,
+      "y": 16.917,
+      "active": true,
+      "parent": "submersible_drop_sequence/sway_parent/submersible parent/submersible_outer"
+    },
+    {
+      "label": "Mansion",
+      "room": "Bay_Mansion",
+      "id": 3291,
+      "name": "door_fastTravelExit",
+      "x": 308.096,
+      "y": 10.28,
+      "active": true,
+      "parent": "Ocean Parent/submersible_outer"
+    },
+    {
+      "label": "KelpCaves",
+      "room": "Bay_Cave_01",
+      "id": 827,
+      "name": "door_fastTravelExit",
+      "x": 20.715,
+      "y": 33.471,
+      "active": true,
+      "parent": "Group/submersible_outer"
+    },
+    {
+      "label": "Armada",
+      "room": "Bay_Armada",
+      "id": 1758,
+      "name": "door_fastTravelExit",
+      "x": 62.096,
+      "y": 10.28,
+      "active": true,
+      "parent": "Ocean Parent fast flow/submersible_outer"
+    },
+    {
+      "label": "Pillars",
+      "room": "Bay_Island_Pillars",
+      "id": 2977,
+      "name": "door_fastTravelExit",
+      "x": 91.8,
+      "y": 10.88,
+      "active": true,
+      "parent": "Ocean Parent/submersible_outer"
+    },
+    {
+      "label": "TreasureIsland",
+      "room": "Bay_Treasure_Island",
+      "id": 1257,
+      "name": "door_fastTravelExit",
+      "x": 217.31,
+      "y": 9.57,
+      "active": false,
+      "parent": "Scene States/Storm/Ocean Parent/submersible_outer"
+    },
+    {
+      "label": "TreasureIsland",
+      "room": "Bay_Treasure_Island",
+      "id": 1258,
+      "name": "door_fastTravelExit",
+      "x": 268.99,
+      "y": 58.18,
+      "active": false,
+      "parent": "Scene States/Sink/Ocean Parent Return/submersible_outer"
+    }
+  ]
+}

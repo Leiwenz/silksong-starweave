@@ -1,0 +1,4624 @@
+{
+  "Abyss_03": [
+    {
+      "group": "Lava",
+      "ids": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          -16.4,
+          25.7,
+          60.9
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Abyss_09": [
+    {
+      "group": "Lava Dock Low",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          53.9,
+          63.1,
+          624.7
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Lava Dock Low",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          3.5,
+          12.7,
+          602.0
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Lava Dock Low",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          12.9,
+          20.7,
+          696.0
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Lava Dock Low",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          14.1,
+          23.3,
+          655.2
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Lava Dock Low",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          19.5,
+          40.6,
+          344.3
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Lava Dock Low",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          40.8,
+          48.6,
+          793.9
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Lava Dock Low",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          54.1,
+          61.9,
+          711.6
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Lava Dock Low",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          4.7,
+          24.6,
+          293.8
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Lava Dock Low",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          9.2,
+          17.0,
+          802.9
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Lava Dock Low",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          34.3,
+          55.5,
+          542.4
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Lava Dock Low",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          9.1,
+          17.6,
+          209.6
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Lava Dock Low",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          9.3,
+          17.0,
+          825.3
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Lava Dock Low",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          3.8,
+          24.9,
+          542.4
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Lava Dock Low",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          40.8,
+          48.6,
+          896.7
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Lava Dock Low",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          48.9,
+          58.1,
+          662.2
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Lava Dock Low",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          10.0,
+          17.8,
+          890.8
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Lava Dock Low",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          40.8,
+          48.6,
+          829.3
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Lava Dock Low",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          80.0,
+          214.7,
+          339.0
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Aqueduct_01": [
+    {
+      "group": "Swamp Aqueduct High",
+      "ids": [
+        52,
+        54,
+        55,
+        56
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          40.3,
+          318.8,
+          1.4
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Aqueduct_03": [
+    {
+      "group": "Swamp Aqueduct Low",
+      "ids": [
+        52,
+        54,
+        55,
+        56
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          7.8,
+          243.3,
+          1.4
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Aqueduct_04": [
+    {
+      "group": "Swamp Aqueduct Low",
+      "ids": [
+        52,
+        54,
+        55,
+        56
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -2.6,
+          114.4,
+          7.0
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Aqueduct_05": [
+    {
+      "group": "Swamp Aqueduct High",
+      "ids": [
+        52,
+        54,
+        55,
+        56
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          12.9,
+          40.3,
+          4.9
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "White Lake",
+      "ids": [
+        57,
+        58,
+        59
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          189.0,
+          328.0,
+          4.1
+        ]
+      ],
+      "initiallyActive": false
+    }
+  ],
+  "Aqueduct_05_festival": [
+    {
+      "group": "White Lake",
+      "ids": [
+        57,
+        58,
+        59
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          189.0,
+          328.0,
+          4.1
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Aqueduct_06": [
+    {
+      "group": "Swamp Aqueduct High",
+      "ids": [
+        52,
+        54,
+        55,
+        56
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          90.7,
+          150.2,
+          3.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Aqueduct_08": [
+    {
+      "group": "Swamp Aqueduct Low",
+      "ids": [
+        52,
+        54,
+        55,
+        56
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -11.7,
+          55.3,
+          0.4
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Arborium_05": [
+    {
+      "group": "Memorium Shellwood",
+      "ids": [
+        37,
+        38,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          17.5,
+          27.6,
+          5.0
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Memorium Shellwood",
+      "ids": [
+        37,
+        38,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          79.7,
+          128.3,
+          4.9
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Memorium Shellwood",
+      "ids": [
+        37,
+        38,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          42.8,
+          52.9,
+          5.0
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Arborium_09": [
+    {
+      "group": "Memorium Verdania",
+      "ids": [
+        24,
+        60
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          38.3,
+          63.4,
+          77.8
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_01": [
+    {
+      "group": "Bay Left",
+      "ids": [
+        2,
+        3
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -98.0,
+          63.6,
+          5.1
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Bay Town",
+      "ids": [
+        2,
+        3,
+        5
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          64.3,
+          1500.0,
+          5.1
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_03": [
+    {
+      "group": "Bay Left",
+      "ids": [
+        2,
+        3
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -9.4,
+          35.7,
+          16.1
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_04": [
+    {
+      "group": "Bay Left",
+      "ids": [
+        2,
+        3
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          138.1,
+          183.2,
+          5.3
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          14.7,
+          33.8,
+          3.0
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          88.4,
+          107.6,
+          3.0
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Bay Left",
+      "ids": [
+        2,
+        3
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          227.9,
+          251.0,
+          6.3
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_05": [
+    {
+      "group": "White Lake Descent",
+      "ids": [
+        57,
+        58,
+        59
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          50.0,
+          94.8,
+          83.6
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "White Lake Descent",
+      "ids": [
+        57,
+        58,
+        59
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          52.7,
+          66.7,
+          54.4
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "White Lake Descent",
+      "ids": [
+        57,
+        58,
+        59
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          4.1,
+          59.6,
+          116.1
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "White Lake Descent",
+      "ids": [
+        57,
+        58,
+        59
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          20.6,
+          40.2,
+          57.3
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "White Lake Descent",
+      "ids": [
+        57,
+        58,
+        59
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          102.0,
+          112.0,
+          54.9
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "White Lake Descent",
+      "ids": [
+        57,
+        58,
+        59
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -0.7,
+          13.3,
+          52.1
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_06": [
+    {
+      "group": "Swamp Bilewater Pens Outer",
+      "ids": [
+        51,
+        52,
+        53
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          8.2,
+          75.2,
+          5.9
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Cave_01": [
+    {
+      "group": "Bay Kelp Entrance",
+      "ids": [
+        2,
+        15,
+        16,
+        17,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -1.3,
+          39.4,
+          26.8
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Bay Kelp Upper",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          81.1,
+          121.7,
+          25.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Cave_02": [
+    {
+      "group": "Bay Kelp East",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          60.1,
+          169.3,
+          6.7
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Cave_03": [
+    {
+      "group": "Bay Kelp West",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          121.7,
+          150.7,
+          1.1
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Bay Kelp West",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          37.1,
+          91.7,
+          2.9
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Cave_04": [
+    {
+      "group": "Bay Kelp Upper",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          112.8,
+          185.8,
+          0.5
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Cave_05": [
+    {
+      "group": "Bay Kelp Upper",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          36.6,
+          65.6,
+          22.9
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Bay Kelp Upper",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          9.6,
+          27.4,
+          39.6
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Bay Kelp Upper",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          67.8,
+          96.8,
+          12.0
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Bay Kelp Upper",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          142.8,
+          192.3,
+          20.2
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Cave_06": [
+    {
+      "group": "Bay Kelp West",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          3.8,
+          58.4,
+          1.1
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Cave_07": [
+    {
+      "group": "Bay Kelp Lower",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          61.6,
+          112.4,
+          3.1
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Bay Kelp Lower",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          99.2,
+          150.0,
+          35.9
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Cave_08": [
+    {
+      "group": "Bay Kelp West",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          70.9,
+          135.0,
+          10.6
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Bay Kelp West",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -24.1,
+          35.5,
+          10.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Cave_10": [
+    {
+      "group": "Bay Kelp Deep",
+      "ids": [
+        20,
+        21,
+        22
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          12.8,
+          63.6,
+          6.6
+        ]
+      ],
+      "initiallyActive": false
+    }
+  ],
+  "Bay_Cave_11": [
+    {
+      "group": "Bay Kelp East",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          55.7,
+          75.8,
+          36.0
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Bay Kelp East",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          0.1,
+          12.1,
+          28.8
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Bay Kelp East",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          80.5,
+          114.1,
+          43.7
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Bay Kelp East",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          18.5,
+          48.2,
+          3.9
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Cave_12": [
+    {
+      "group": "Bay Kelp Lower",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          2.4,
+          50.2,
+          7.0
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Bay Kelp Lower",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          31.1,
+          62.8,
+          55.5
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Bay Kelp Lower",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -15.3,
+          21.7,
+          31.7
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Bay Kelp Lower",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          1.4,
+          17.3,
+          97.0
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Cave_Sub": [
+    {
+      "group": "Bay Kelp Lower",
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -8.7,
+          42.1,
+          7.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Fort_01": [
+    {
+      "group": "Bay Fort",
+      "ids": [
+        2,
+        3,
+        4
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -2417.0,
+          2835.0,
+          3.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Fort_02": [
+    {
+      "group": "Bay Fort Inside",
+      "ids": [
+        2,
+        3
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -5.4,
+          61.7,
+          10.3
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Fort_07": [
+    {
+      "group": "Bay Fort",
+      "ids": [
+        2,
+        3,
+        4
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -2417.0,
+          2835.0,
+          3.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Island": [
+    {
+      "group": "Bay Blue Island Right",
+      "ids": [
+        12,
+        13,
+        14
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          267.9,
+          306.2,
+          3.6
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Bay Blue Island",
+      "ids": [
+        12,
+        13,
+        14
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          373.3,
+          2110.2,
+          3.6
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Bay Blue Island Left",
+      "ids": [
+        12,
+        13,
+        14
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -1105.9,
+          237.1,
+          3.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Island_Basement": [
+    {
+      "group": "Bay Blue Island Basement",
+      "ids": [
+        12,
+        13,
+        14
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          268.7,
+          356.5,
+          4.2
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Island_Basement_03": [
+    {
+      "group": "Bay Blue Island Basement",
+      "ids": [
+        12,
+        13,
+        14
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -321.6,
+          55.1,
+          4.2
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Bay Blue Island Basement",
+      "ids": [
+        12,
+        13,
+        14
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          94.8,
+          471.5,
+          4.2
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Island_Clam": [
+    {
+      "group": "Bay Clam",
+      "ids": [
+        5,
+        6,
+        11
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -2417.0,
+          2835.0,
+          3.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Island_Pillars": [
+    {
+      "group": "Bay Pillars",
+      "ids": [
+        1,
+        7,
+        11
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -2399.1,
+          2852.9,
+          4.2
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Island_Tavern": [
+    {
+      "group": "Bay Tavern",
+      "ids": [
+        1,
+        2,
+        6
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -2417.0,
+          2835.0,
+          3.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Island_Test": [
+    {
+      "group": "Bay Reef Mid",
+      "ids": [
+        8,
+        9,
+        10
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          292.0,
+          597.6,
+          3.6
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Bay Reef Right",
+      "ids": [
+        8,
+        9,
+        10
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          724.6,
+          2140.8,
+          3.6
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Bay Reef Left",
+      "ids": [
+        8,
+        9,
+        10
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -1605.1,
+          290.3,
+          3.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Island_Twins": [
+    {
+      "group": "Bay Twins",
+      "ids": [
+        1,
+        2,
+        3
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -2417.0,
+          2835.0,
+          3.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Mansion": [
+    {
+      "group": "Bay Mansion",
+      "ids": [
+        3,
+        4,
+        7,
+        12
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -2417.0,
+          2835.0,
+          3.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Mansion_Basement": [
+    {
+      "group": "Bay Mansion Basement",
+      "ids": [
+        12
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          2.9,
+          43.6,
+          14.8
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Bay Mansion Basement",
+      "ids": [
+        12
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          66.4,
+          107.0,
+          14.8
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Open_Sea": [
+    {
+      "group": "Bay Open Sea",
+      "ids": [
+        4
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -2417.0,
+          2835.0,
+          3.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Raft": [
+    {
+      "group": "Bay Raft",
+      "ids": [
+        4,
+        12
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -2417.0,
+          2835.0,
+          3.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bay_Treasure_Island": [
+    {
+      "group": "Bay Treasure Island",
+      "ids": [
+        4,
+        11,
+        12
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -2417.0,
+          2835.0,
+          52.2
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bone_02": [
+    {
+      "group": "Lava Marrow Left",
+      "ids": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          13.0,
+          147.8,
+          2.7
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bone_09": [
+    {
+      "group": "Lava Marrow Right",
+      "ids": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          28.1,
+          162.8,
+          0.5
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bone_16": [
+    {
+      "group": "Lava Marrow Left",
+      "ids": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          9.9,
+          144.6,
+          7.7
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bone_East_01": [
+    {
+      "group": "Lava Dock High",
+      "ids": [
+        26,
+        27,
+        28,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          -31.2,
+          103.6,
+          2.8
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bone_East_02": [
+    {
+      "group": "Lava Fields Left",
+      "ids": [
+        25,
+        28,
+        30,
+        31
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          -8.3,
+          331.4,
+          1.1
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bone_East_02b": [
+    {
+      "group": "Lava Fields Left",
+      "ids": [
+        25,
+        28,
+        30,
+        31
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          -8.3,
+          323.8,
+          0.7
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bone_East_07": [
+    {
+      "group": "Lava Fields Left",
+      "ids": [
+        25,
+        28,
+        30,
+        31
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          -33.4,
+          101.3,
+          4.0
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bone_East_08": [
+    {
+      "group": "Lava Fields_Mid",
+      "ids": [
+        28,
+        31,
+        44
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          2.4,
+          157.4,
+          4.0
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bone_East_09": [
+    {
+      "group": "Lava Fields_Mid",
+      "ids": [
+        28,
+        31,
+        44
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          -13.4,
+          121.4,
+          2.9
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bone_East_12": [
+    {
+      "group": "Lava Dock High",
+      "ids": [
+        26,
+        27,
+        28,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          70.7,
+          119.4,
+          2.4
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bone_East_14": [
+    {
+      "group": "Lava Fields Right",
+      "ids": [
+        28,
+        31,
+        44
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          -5.2,
+          380.2,
+          4.9
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bone_East_14b": [
+    {
+      "group": "Lava Fields Right",
+      "ids": [
+        28,
+        31,
+        44
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          -145.1,
+          240.3,
+          4.1
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Lava Fields Right",
+      "ids": [
+        28,
+        31,
+        44
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          256.3,
+          641.7,
+          4.1
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Bone_East_LavaChallenge": [
+    {
+      "group": "Lava Fields_Mid",
+      "ids": [
+        28,
+        31,
+        44
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          -20.0,
+          114.7,
+          1.3
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Lava Fields_Mid",
+      "ids": [
+        28,
+        31,
+        44
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          -34.9,
+          99.8,
+          1.4
+        ]
+      ],
+      "initiallyActive": false
+    }
+  ],
+  "Bonegrave": [
+    {
+      "group": "Bonegrave",
+      "ids": [
+        23,
+        24,
+        25
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          243.7,
+          277.5,
+          4.0
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Crawl_02": [
+    {
+      "group": "Moss Crawl",
+      "ids": [
+        23,
+        24,
+        25
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -27.8,
+          39.2,
+          0.7
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Dock_02": [
+    {
+      "group": "Lava Dock Mid",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          35.0,
+          203.4,
+          1.5
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Dock_02b": [
+    {
+      "group": "Lava Dock Mid",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          -20.0,
+          148.4,
+          0.9
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Dock_03c": [
+    {
+      "group": "Lava Dock Mid",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          27.2,
+          161.9,
+          1.3
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Dock_03d": [
+    {
+      "group": "Lava",
+      "ids": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          27.2,
+          161.9,
+          1.5
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Dock_04": [
+    {
+      "group": "Lava Dock Mid",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          -1.2,
+          29.1,
+          2.7
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Dock_05": [
+    {
+      "group": "Lava",
+      "ids": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          107.3,
+          174.7,
+          3.3
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Dock_08": [
+    {
+      "group": "Lava",
+      "ids": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          70.7,
+          119.4,
+          2.4
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Dock_09": [
+    {
+      "group": "Lava",
+      "ids": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          -18.0,
+          116.7,
+          5.1
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Dock_11": [
+    {
+      "group": "Lava Dock Low",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          34.9,
+          49.1,
+          0.3
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Dock_12": [
+    {
+      "group": "Lava Dock Low",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          -16.0,
+          118.7,
+          17.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Dock_13": [
+    {
+      "group": "Lava Dock Low",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          -39.9,
+          94.9,
+          1.7
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Dock_15": [
+    {
+      "group": "Lava Dock Low",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          -37.5,
+          97.2,
+          3.1
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Dock_16": [
+    {
+      "group": "Lava Marrow Right",
+      "ids": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          -20.4,
+          114.3,
+          3.5
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Dust_02": [
+    {
+      "group": "Swamp Sinners Low",
+      "ids": [
+        49,
+        50,
+        52
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -22.0,
+          45.1,
+          1.2
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Dust_04": [
+    {
+      "group": "Swamp Sinners Mid",
+      "ids": [
+        49,
+        50,
+        52
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -3.8,
+          34.7,
+          18.3
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Sinners Mid",
+      "ids": [
+        49,
+        50,
+        52
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          36.3,
+          74.9,
+          20.8
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Dust_05": [
+    {
+      "group": "Swamp Sinners High",
+      "ids": [
+        49,
+        50,
+        52
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -2.9,
+          141.9,
+          1.7
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Sinners High",
+      "ids": [
+        49,
+        50,
+        52
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          310.5,
+          365.2,
+          8.5
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Dust_06": [
+    {
+      "group": "Swamp Sinners High",
+      "ids": [
+        49,
+        50,
+        52
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -3.7,
+          30.7,
+          8.8
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Dust_09": [
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          0.6,
+          39.8,
+          30.3
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          11.9,
+          176.7,
+          3.1
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Dust_10": [
+    {
+      "group": "Swamp Sinners Mid",
+      "ids": [
+        49,
+        50,
+        52
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          127.4,
+          158.2,
+          34.6
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Sinners Mid",
+      "ids": [
+        49,
+        50,
+        52
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          97.8,
+          121.3,
+          7.1
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Sinners Mid",
+      "ids": [
+        49,
+        50,
+        52
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          100.3,
+          116.9,
+          40.1
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Dust_11": [
+    {
+      "group": "Swamp Sinners Low",
+      "ids": [
+        49,
+        50,
+        52
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          12.7,
+          47.1,
+          10.4
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Dust_Barb": [
+    {
+      "group": "Swamp Sinners Low",
+      "ids": [
+        49,
+        50,
+        52
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -22.0,
+          45.1,
+          1.3
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Greymoor_03": [
+    {
+      "group": "Greymoor High",
+      "ids": [
+        33,
+        34,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          12.4,
+          46.9,
+          7.1
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Greymoor_08": [
+    {
+      "group": "Greymoor Low",
+      "ids": [
+        33,
+        34,
+        35,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          107.1,
+          161.9,
+          0.7
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Greymoor_12": [
+    {
+      "group": "Greymoor High",
+      "ids": [
+        33,
+        34,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          69.8,
+          136.9,
+          2.5
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Greymoor_13": [
+    {
+      "group": "Greymoor High",
+      "ids": [
+        33,
+        34,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          102.5,
+          132.9,
+          2.1
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Greymoor High",
+      "ids": [
+        33,
+        34,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          48.8,
+          79.3,
+          2.1
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Greymoor_15": [
+    {
+      "group": "Greymoor Craw",
+      "ids": [
+        33,
+        34,
+        35
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -1.5,
+          84.0,
+          6.0
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Greymoor_15b": [
+    {
+      "group": "Greymoor Craw",
+      "ids": [
+        33,
+        34,
+        35
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          60.5,
+          212.2,
+          6.0
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Greymoor_16": [
+    {
+      "group": "Greymoor Low",
+      "ids": [
+        33,
+        34,
+        35,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          31.5,
+          89.7,
+          3.9
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Greymoor_21": [
+    {
+      "group": "Greymoor Low",
+      "ids": [
+        33,
+        34,
+        35,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          9.7,
+          67.4,
+          6.1
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Greymoor_24": [
+    {
+      "group": "Greymoor High",
+      "ids": [
+        33,
+        34,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          18.8,
+          39.4,
+          8.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Hang_02": [
+    {
+      "group": "Citadel Towers Low",
+      "ids": [
+        41,
+        42
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          25.6,
+          125.2,
+          32.7
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Citadel Towers Low",
+      "ids": [
+        41,
+        42
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          1.8,
+          33.3,
+          1.5
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Hang_03": [
+    {
+      "group": "Citadel Towers Low",
+      "ids": [
+        41,
+        42
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          0.6,
+          31.6,
+          3.3
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Hang_09": [
+    {
+      "group": "Citadel Towers High",
+      "ids": [
+        41,
+        42
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          85.2,
+          95.6,
+          28.6
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Citadel Towers High",
+      "ids": [
+        41,
+        42
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          20.9,
+          88.0,
+          12.2
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Hang_10": [
+    {
+      "group": "Citadel Towers Low",
+      "ids": [
+        41,
+        42
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -26.7,
+          104.9,
+          3.3
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Hang_13": [
+    {
+      "group": "Citadel Towers High",
+      "ids": [
+        41,
+        42
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          22.8,
+          120.2,
+          30.1
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Citadel Towers High",
+      "ids": [
+        41,
+        42
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          62.7,
+          159.7,
+          63.9
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Citadel Towers High",
+      "ids": [
+        41,
+        42
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -25.0,
+          42.1,
+          0.5
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Peak_02": [
+    {
+      "group": "Peak Low",
+      "ids": [
+        46,
+        47
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -36.1,
+          65.1,
+          3.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Peak_04": [
+    {
+      "group": "Peak Mid",
+      "ids": [
+        46,
+        47
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          119.9,
+          352.5,
+          10.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Peak_05c": [
+    {
+      "group": "Peak Mid",
+      "ids": [
+        46,
+        47
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          194.3,
+          263.8,
+          24.1
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Peak_05e": [
+    {
+      "group": "Peak High",
+      "ids": [
+        46,
+        47,
+        48
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          63.2,
+          132.8,
+          39.4
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Peak Mid",
+      "ids": [
+        46,
+        47
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          20.3,
+          89.8,
+          3.4
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Peak_06": [
+    {
+      "group": "Peak Core",
+      "ids": [
+        46,
+        47,
+        48
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          2.3,
+          56.8,
+          2.4
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Room_CrowCourt_02": [
+    {
+      "group": "Greymoor Craw Room",
+      "ids": [
+        34,
+        35
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          55.4,
+          73.7,
+          70.9
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Greymoor Craw Room",
+      "ids": [
+        34,
+        35
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -53.5,
+          13.6,
+          17.7
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Room_Forge": [
+    {
+      "group": "Lava Dock Mid",
+      "ids": [
+        28,
+        29,
+        30
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          107.3,
+          174.7,
+          4.0
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_01": [
+    {
+      "group": "Swamp Bilewater High",
+      "ids": [
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          27.7,
+          73.0,
+          1.8
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_02": [
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          5.3,
+          62.6,
+          19.9
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_03": [
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          35.8,
+          55.1,
+          9.0
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          45.7,
+          62.1,
+          28.0
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          11.1,
+          26.1,
+          14.1
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          78.4,
+          98.3,
+          5.9
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_04": [
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          6.4,
+          76.1,
+          3.1
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_04b": [
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          70.2,
+          89.6,
+          58.5
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          95.6,
+          123.0,
+          48.6
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          158.2,
+          174.0,
+          48.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_05": [
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          39.0,
+          69.2,
+          1.9
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          161.2,
+          206.5,
+          31.3
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          78.8,
+          109.0,
+          9.8
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          118.0,
+          163.2,
+          9.8
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_08": [
+    {
+      "group": "Swamp Bilewater Pens Outer",
+      "ids": [
+        51,
+        52,
+        53
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          47.9,
+          103.2,
+          1.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_09": [
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          33.4,
+          141.8,
+          50.2
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_10": [
+    {
+      "group": "Swamp Bilewater High",
+      "ids": [
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          160.8,
+          196.5,
+          0.9
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater High",
+      "ids": [
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          154.6,
+          176.9,
+          24.2
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater High",
+      "ids": [
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          119.1,
+          130.3,
+          3.4
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater High",
+      "ids": [
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          173.7,
+          203.4,
+          41.4
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater High",
+      "ids": [
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          80.8,
+          116.6,
+          36.6
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater High",
+      "ids": [
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          20.9,
+          56.6,
+          13.1
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater High",
+      "ids": [
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          140.1,
+          151.5,
+          0.9
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater High",
+      "ids": [
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          74.3,
+          86.7,
+          3.4
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_11": [
+    {
+      "group": "Swamp Bilewater Pens Outer",
+      "ids": [
+        51,
+        52,
+        53
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -23.4,
+          43.6,
+          4.4
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_12": [
+    {
+      "group": "Swamp Bilewater High",
+      "ids": [
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -0.6,
+          178.4,
+          9.6
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater High",
+      "ids": [
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          183.7,
+          200.0,
+          4.2
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_13": [
+    {
+      "group": "Swamp Bilewater Pens",
+      "ids": [
+        53
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -92.8,
+          323.0,
+          13.3
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater Pens",
+      "ids": [
+        53
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          142.5,
+          350.4,
+          37.5
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_15": [
+    {
+      "group": "Swamp Bilewater High",
+      "ids": [
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          0.1,
+          55.0,
+          4.2
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_16": [
+    {
+      "group": "Swamp Bilewater High",
+      "ids": [
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          48.0,
+          83.7,
+          5.1
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater High",
+      "ids": [
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          13.0,
+          28.2,
+          2.1
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_18": [
+    {
+      "group": "Swamp Bilewater High",
+      "ids": [
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -34.4,
+          144.8,
+          6.9
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_19": [
+    {
+      "group": "Swamp Bilewater High",
+      "ids": [
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          9.0,
+          76.1,
+          4.5
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_20": [
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          189.4,
+          228.1,
+          6.3
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          105.1,
+          123.4,
+          25.5
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          174.8,
+          195.1,
+          45.3
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -0.8,
+          12.5,
+          1.0
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          14.2,
+          96.0,
+          1.0
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          137.0,
+          171.3,
+          25.5
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_21": [
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          61.8,
+          81.2,
+          0.5
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          6.2,
+          25.5,
+          0.8
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_22": [
+    {
+      "group": "Swamp Bilewater High",
+      "ids": [
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -10.6,
+          56.5,
+          4.2
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_24": [
+    {
+      "group": "Shakra Master Cave",
+      "ids": [
+        57,
+        59
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          249.9,
+          298.1,
+          4.1
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Shakra Master Cave Outer",
+      "ids": [
+        57,
+        59
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          152.2,
+          213.0,
+          4.1
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Shakra Master Cave Outer",
+      "ids": [
+        57,
+        59
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          217.1,
+          243.7,
+          10.0
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_27": [
+    {
+      "group": "Swamp Bilewater Pens Outer",
+      "ids": [
+        51,
+        52,
+        53
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          159.7,
+          197.2,
+          5.4
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater Pens Outer",
+      "ids": [
+        51,
+        52,
+        53
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          68.4,
+          105.9,
+          5.4
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_28": [
+    {
+      "group": "Swamp Bilewater Low",
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          46.8,
+          58.7,
+          1.9
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shadow_Weavehome": [
+    {
+      "group": "Swamp Bilewater Weavehome Salt",
+      "ids": [
+        2,
+        3,
+        40
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          140.9,
+          186.0,
+          34.0
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Swamp Bilewater Weavehome",
+      "ids": [
+        40,
+        51,
+        52
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          19.8,
+          110.3,
+          34.2
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shellwood_01": [
+    {
+      "group": "Shellwood Low",
+      "ids": [
+        37,
+        38,
+        39,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          20.4,
+          97.5,
+          1.8
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shellwood_02": [
+    {
+      "group": "Shellwood Low",
+      "ids": [
+        37,
+        38,
+        39,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          5.9,
+          73.3,
+          2.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shellwood_04b": [
+    {
+      "group": "Shellwood Low",
+      "ids": [
+        37,
+        38,
+        39,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          87.9,
+          207.1,
+          1.4
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shellwood_11": [
+    {
+      "group": "Shellwood High",
+      "ids": [
+        38,
+        39,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          56.6,
+          85.4,
+          5.2
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shellwood_13": [
+    {
+      "group": "Shellwood High",
+      "ids": [
+        38,
+        39,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          16.1,
+          49.0,
+          1.8
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shellwood_14": [
+    {
+      "group": "Shellwood High",
+      "ids": [
+        38,
+        39,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -17.2,
+          49.8,
+          1.8
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shellwood_16": [
+    {
+      "group": "Shellwood Low",
+      "ids": [
+        37,
+        38,
+        39,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -14.3,
+          52.8,
+          0.8
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shellwood_18": [
+    {
+      "group": "Shellwood High",
+      "ids": [
+        38,
+        39,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          103.6,
+          120.9,
+          4.8
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shellwood_19": [
+    {
+      "group": "Shellwood High",
+      "ids": [
+        38,
+        39,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          28.1,
+          41.2,
+          2.5
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shellwood_20": [
+    {
+      "group": "Shellwood High",
+      "ids": [
+        38,
+        39,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          14.8,
+          81.8,
+          4.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shellwood_25": [
+    {
+      "group": "Shellwood Under",
+      "ids": [
+        37,
+        38,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          207.4,
+          239.2,
+          7.8
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Shellwood Under",
+      "ids": [
+        37,
+        38,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          257.7,
+          289.5,
+          7.9
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Shellwood Under",
+      "ids": [
+        37,
+        38,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          79.2,
+          125.8,
+          10.8
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Shellwood_26": [
+    {
+      "group": "Shellwood High",
+      "ids": [
+        38,
+        39,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          9.8,
+          39.5,
+          95.9
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Shellwood High",
+      "ids": [
+        38,
+        39,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          33.0,
+          85.8,
+          55.0
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Slab_03": [
+    {
+      "group": "Slab",
+      "ids": [
+        45,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          -5.0,
+          27.6,
+          1.6
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Slab_07": [
+    {
+      "group": "Slab",
+      "ids": [
+        45,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          14.8,
+          81.9,
+          2.9
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Slab_12": [
+    {
+      "group": "Slab",
+      "ids": [
+        45,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          9.0,
+          42.5,
+          12.0
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Sprintmaster_Cave": [
+    {
+      "group": "Sprintmaster Cave",
+      "ids": [
+        32,
+        57
+      ],
+      "water": "shallow",
+      "bounds": [
+        [
+          89.5,
+          181.6,
+          6.3
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Tut_02": [
+    {
+      "group": "Moss",
+      "ids": [
+        23,
+        24,
+        25
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          5.5,
+          58.4,
+          8.5
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Under_13": [
+    {
+      "group": "Lava Cauldron",
+      "ids": [
+        43,
+        44
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          -20.6,
+          114.2,
+          7.0
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Under_18": [
+    {
+      "group": "Lava Cauldron Core",
+      "ids": [
+        43,
+        44
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          -2.2,
+          132.6,
+          8.4
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Under_19": [
+    {
+      "group": "Lava Cauldron",
+      "ids": [
+        43,
+        44
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          2.0,
+          172.4,
+          7.0
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Under_19b": [
+    {
+      "group": "Lava Cauldron",
+      "ids": [
+        43,
+        44
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          86.8,
+          122.0,
+          4.1
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Weave_03": [
+    {
+      "group": "Moss Weave Low",
+      "ids": [
+        24,
+        40
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          24.9,
+          63.7,
+          3.4
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Moss Weave Low",
+      "ids": [
+        24,
+        40
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          208.1,
+          253.7,
+          2.2
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Moss Weave Low",
+      "ids": [
+        24,
+        40
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          113.4,
+          133.9,
+          0.4
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Weave_05b": [
+    {
+      "group": "Lava Marrow Weave",
+      "ids": [
+        25,
+        27,
+        28,
+        29
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          151.4,
+          286.2,
+          0.3
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Weave_07": [
+    {
+      "group": "Moss Weave Low",
+      "ids": [
+        24,
+        40
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          0.8,
+          37.0,
+          100.9
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Weave_08": [
+    {
+      "group": "Lava",
+      "ids": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "water": "lava",
+      "bounds": [
+        [
+          28.5,
+          163.2,
+          3.8
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Weave_11": [
+    {
+      "group": "Moss Weave",
+      "ids": [
+        23,
+        24,
+        25,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          4.6,
+          23.3,
+          2.5
+        ]
+      ],
+      "initiallyActive": true
+    },
+    {
+      "group": "Moss Weave",
+      "ids": [
+        23,
+        24,
+        25,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          78.4,
+          91.4,
+          2.0
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Wisp_02": [
+    {
+      "group": "Greymoor Wisp",
+      "ids": [
+        33,
+        36,
+        49
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          88.3,
+          149.5,
+          9.7
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ],
+  "Wisp_07": [
+    {
+      "group": "Swamp Sinners High",
+      "ids": [
+        49,
+        50,
+        52
+      ],
+      "water": "water",
+      "bounds": [
+        [
+          221.1,
+          288.2,
+          2.9
+        ]
+      ],
+      "initiallyActive": true
+    }
+  ]
+}

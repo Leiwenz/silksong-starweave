@@ -1,0 +1,839 @@
+scene	object	x	y	enabledAtLoad	reference	asset
+Abyss_05	Abyss Water Control	0.0	0.0	1	Cursed	tools/crestitems.bundle
+Abyss_07	Abyss Water Control	0.0	0.0	1	Cursed	tools/crestitems.bundle
+Abyss_08	Abyss Water Control	0.0	0.0	1	Cursed	tools/crestitems.bundle
+Abyss_08	Shrine Weaver Ability	86.91	9.86	1	Thread Sphere	tools/toolitems.bundle
+Abyss_08	Shrine Weaver Ability	86.91	9.86	1	Silk Charge	tools/toolitems.bundle
+Abyss_08	Shrine Weaver Ability	86.91	9.86	1	Silk Spear	tools/toolitems.bundle
+Ant_03	Flea Rescue Cage	43.3	70.24	1	FleasCollected Target	questsystem/proxies.bundle
+Ant_03	Flea Rescue Cage	43.3	70.24	1	FleasCollected Target	questsystem/proxies.bundle
+Ant_03	Flea Rescue Activation	43.11	69.96	0	FleasCollected Target	questsystem/proxies.bundle
+Ant_03	Flea Rescue Activation	43.11	69.96	0	FleasCollected Target	questsystem/proxies.bundle
+Ant_19	Music Control	11.97	37.17	1	Warrior	tools/crestitems.bundle
+Ant_19	Crest Get Shrine	20.27	34.35	1	Seafarer	tools/crestitems.bundle
+Ant_19	Crest Get Shrine	20.27	34.35	1	Hunter_v3	tools/crestitems.bundle
+Ant_19	Crest Get Shrine	20.27	34.35	1	Witch	tools/crestitems.bundle
+Ant_19	Crest Get Shrine	20.27	34.35	1	Toolmaster	tools/crestitems.bundle
+Ant_19	Crest Get Shrine	20.27	34.35	1	Warrior	tools/crestitems.bundle
+Ant_19	Crest Get Shrine	20.27	34.35	1	Spell	tools/crestitems.bundle
+Ant_19	Crest Get Shrine	20.27	34.35	1	Reaper	tools/crestitems.bundle
+Ant_19	Crest Get Shrine	20.27	34.35	1	Wanderer	tools/crestitems.bundle
+Ant_19	Crest Get Shrine	20.27	34.35	1	Seafarer_v2	tools/crestitems.bundle
+Ant_20	Chapel Door Control	16.43	6.1	1	Witch	tools/crestitems.bundle
+Ant_20	Chapel Door Control	16.43	6.1	1	Toolmaster	tools/crestitems.bundle
+Ant_20	Chapel Door Control	16.43	6.1	1	Warrior	tools/crestitems.bundle
+Ant_20	Chapel Door Control	16.43	6.1	1	Spell	tools/crestitems.bundle
+Ant_20	Chapel Door Control	16.43	6.1	1	Reaper	tools/crestitems.bundle
+Ant_20	Chapel Door Control	16.43	6.1	1	Wanderer	tools/crestitems.bundle
+Ant_21	ant_item_string	44.78	76.93	1	Curve Claws	tools/toolitems.bundle
+Ant_Merchant	Ant Merchant	15.37	16.87	0	Ant Merchant Curve Claws Tool	shopitems.bundle
+Ant_Merchant	Ant Merchant	15.37	16.87	0	Ant Merchant Shard Pouch	shopitems.bundle
+Ant_Merchant	Ant Merchant	15.37	16.87	0	Ant Merchant Fractured Mask Tool	shopitems.bundle
+Aqueduct_01	Swamp Barnacle (4)	206.62	36.39	1	Poison Pouch	tools/toolitems.bundle
+Aqueduct_01	Swamp Barnacle (4)	206.62	36.39	1	Weighted Anklet	tools/toolitems.bundle
+Aqueduct_01	Swamp Barnacle (5)	220.06	20.99	1	Poison Pouch	tools/toolitems.bundle
+Aqueduct_01	Swamp Barnacle (5)	220.06	20.99	1	Weighted Anklet	tools/toolitems.bundle
+Aqueduct_01	Swamp Barnacle (1)	168.4	37.73	1	Poison Pouch	tools/toolitems.bundle
+Aqueduct_01	Swamp Barnacle (1)	168.4	37.73	1	Weighted Anklet	tools/toolitems.bundle
+Aqueduct_01	Swamp Barnacle (3)	126.77	19.16	1	Poison Pouch	tools/toolitems.bundle
+Aqueduct_01	Swamp Barnacle (3)	126.77	19.16	1	Weighted Anklet	tools/toolitems.bundle
+Aqueduct_01	Swamp Barnacle (2)	253.47	24.33	1	Poison Pouch	tools/toolitems.bundle
+Aqueduct_01	Swamp Barnacle (2)	253.47	24.33	1	Weighted Anklet	tools/toolitems.bundle
+Aqueduct_01	Hatchling Self Damager	126.77	19.16	0	Cogwork Flier	tools/toolitems.bundle
+Aqueduct_01	Hatchling Self Damager	253.47	24.33	0	Cogwork Flier	tools/toolitems.bundle
+Aqueduct_01	Hatchling Self Damager	206.62	36.39	0	Cogwork Flier	tools/toolitems.bundle
+Aqueduct_01	Hatchling Self Damager	220.06	20.99	0	Cogwork Flier	tools/toolitems.bundle
+Aqueduct_01	Hatchling Self Damager	168.4	37.73	0	Cogwork Flier	tools/toolitems.bundle
+Aqueduct_02	Swamp Barnacle (1)	6.73	61.88	1	Poison Pouch	tools/toolitems.bundle
+Aqueduct_02	Swamp Barnacle (1)	6.73	61.88	1	Weighted Anklet	tools/toolitems.bundle
+Aqueduct_02	Swamp Barnacle	21.49	90.4	1	Poison Pouch	tools/toolitems.bundle
+Aqueduct_02	Swamp Barnacle	21.49	90.4	1	Weighted Anklet	tools/toolitems.bundle
+Aqueduct_02	Hatchling Self Damager	21.49	90.4	0	Cogwork Flier	tools/toolitems.bundle
+Aqueduct_02	Hatchling Self Damager	6.73	61.88	0	Cogwork Flier	tools/toolitems.bundle
+Aqueduct_03	Swamp Barnacle (1)	206.3	41.58	1	Poison Pouch	tools/toolitems.bundle
+Aqueduct_03	Swamp Barnacle (1)	206.3	41.58	1	Weighted Anklet	tools/toolitems.bundle
+Aqueduct_03	Swamp Barnacle (7)	192.04	25.97	1	Poison Pouch	tools/toolitems.bundle
+Aqueduct_03	Swamp Barnacle (7)	192.04	25.97	1	Weighted Anklet	tools/toolitems.bundle
+Aqueduct_03	Swamp Barnacle (6)	57.68	21.19	1	Poison Pouch	tools/toolitems.bundle
+Aqueduct_03	Swamp Barnacle (6)	57.68	21.19	1	Weighted Anklet	tools/toolitems.bundle
+Aqueduct_03	Swamp Barnacle (3)	114.4	41.9	1	Poison Pouch	tools/toolitems.bundle
+Aqueduct_03	Swamp Barnacle (3)	114.4	41.9	1	Weighted Anklet	tools/toolitems.bundle
+Aqueduct_03	Hatchling Self Damager	114.4	41.9	0	Cogwork Flier	tools/toolitems.bundle
+Aqueduct_03	Hatchling Self Damager	206.3	41.58	0	Cogwork Flier	tools/toolitems.bundle
+Aqueduct_03	Hatchling Self Damager	192.04	25.97	0	Cogwork Flier	tools/toolitems.bundle
+Aqueduct_03	Hatchling Self Damager	57.68	21.19	0	Cogwork Flier	tools/toolitems.bundle
+Aqueduct_04	Swamp Barnacle (2)	146.65	45.39	1	Poison Pouch	tools/toolitems.bundle
+Aqueduct_04	Swamp Barnacle (2)	146.65	45.39	1	Weighted Anklet	tools/toolitems.bundle
+Aqueduct_04	Swamp Barnacle	101.28	56.89	1	Poison Pouch	tools/toolitems.bundle
+Aqueduct_04	Swamp Barnacle	101.28	56.89	1	Weighted Anklet	tools/toolitems.bundle
+Aqueduct_04	Swamp Barnacle (3)	64.87	55.98	1	Poison Pouch	tools/toolitems.bundle
+Aqueduct_04	Swamp Barnacle (3)	64.87	55.98	1	Weighted Anklet	tools/toolitems.bundle
+Aqueduct_04	Hatchling Self Damager	64.87	55.98	0	Cogwork Flier	tools/toolitems.bundle
+Aqueduct_04	Hatchling Self Damager	146.65	45.39	0	Cogwork Flier	tools/toolitems.bundle
+Aqueduct_04	Hatchling Self Damager	101.28	56.89	0	Cogwork Flier	tools/toolitems.bundle
+Aqueduct_05_caravan	Caravan Lech	131.06	9.43	1	Save the Fleas	questsystem/quests.bundle
+Aqueduct_05_caravan	Caravan Troup Member Short Pot	105.99	9.41	1	Flea Brew	tools/toolitems.bundle
+Aqueduct_05_caravan	Caravan Troupe Hunter	153.77	10.08	1	FleasCollected Target	questsystem/proxies.bundle
+Aqueduct_05_caravan	Caravan Troupe Leader Fleatopia NPC	123.04	9.85	1	FleasCollected Target	questsystem/proxies.bundle
+Aqueduct_05_caravan	Caravan Troupe Leader Fleatopia NPC	123.04	9.85	1	Flea Charm	tools/toolitems.bundle
+Aqueduct_05_caravan	Caravan Troupe Leader Fleatopia NPC	123.04	9.85	1	Courier Delivery Fleatopia	questsystem/quests.bundle
+Aqueduct_05_festival	Caravan_States	127.27	7.78	1	Flea Games	questsystem/quests.bundle
+Aqueduct_05_festival	Flea Games Host NPC	156.01	11.45	1	Courier Delivery Fleatopia	questsystem/quests.bundle
+Aqueduct_05_festival	Flea Games Host NPC	200.91	7.54	1	Courier Delivery Fleatopia	questsystem/quests.bundle
+Aqueduct_05_festival	Flea Games Host NPC	179.14	9.02	1	Courier Delivery Fleatopia	questsystem/quests.bundle
+Aqueduct_05_festival	Caravan Troupe Leader Festival Intro	153.69	11.41	0	Flea Games Pre	questsystem/quests.bundle
+Aqueduct_05_festival	Caravan Troupe Leader Festival Intro	153.69	11.41	0	Flea Games	questsystem/quests.bundle
+Aqueduct_05_festival	Refill Inspect	117.79	8.05	1	Flea Brew	tools/toolitems.bundle
+Aqueduct_06	Swamp Barnacle (5)	18.08	117.16	1	Poison Pouch	tools/toolitems.bundle
+Aqueduct_06	Swamp Barnacle (5)	18.08	117.16	1	Weighted Anklet	tools/toolitems.bundle
+Aqueduct_06	Swamp Barnacle (2)	6.05	65.44	1	Poison Pouch	tools/toolitems.bundle
+Aqueduct_06	Swamp Barnacle (2)	6.05	65.44	1	Weighted Anklet	tools/toolitems.bundle
+Aqueduct_06	Swamp Barnacle (3)	34.93	87.41	1	Poison Pouch	tools/toolitems.bundle
+Aqueduct_06	Swamp Barnacle (3)	34.93	87.41	1	Weighted Anklet	tools/toolitems.bundle
+Aqueduct_06	Swamp Barnacle (4)	26.08	100.54	1	Poison Pouch	tools/toolitems.bundle
+Aqueduct_06	Swamp Barnacle (4)	26.08	100.54	1	Weighted Anklet	tools/toolitems.bundle
+Aqueduct_06	Swamp Barnacle	38.85	39.84	1	Poison Pouch	tools/toolitems.bundle
+Aqueduct_06	Swamp Barnacle	38.85	39.84	1	Weighted Anklet	tools/toolitems.bundle
+Aqueduct_06	Hatchling Self Damager	38.85	39.84	0	Cogwork Flier	tools/toolitems.bundle
+Aqueduct_06	Hatchling Self Damager	18.08	117.16	0	Cogwork Flier	tools/toolitems.bundle
+Aqueduct_06	Hatchling Self Damager	6.05	65.44	0	Cogwork Flier	tools/toolitems.bundle
+Aqueduct_06	Hatchling Self Damager	34.93	87.41	0	Cogwork Flier	tools/toolitems.bundle
+Aqueduct_06	Hatchling Self Damager	26.08	100.54	0	Cogwork Flier	tools/toolitems.bundle
+Aqueduct_07	Swamp Barnacle (1)	25.59	17.28	1	Poison Pouch	tools/toolitems.bundle
+Aqueduct_07	Swamp Barnacle (1)	25.59	17.28	1	Weighted Anklet	tools/toolitems.bundle
+Aqueduct_07	Swamp Barnacle	9.59	35.02	1	Poison Pouch	tools/toolitems.bundle
+Aqueduct_07	Swamp Barnacle	9.59	35.02	1	Weighted Anklet	tools/toolitems.bundle
+Aqueduct_07	Hatchling Self Damager	9.59	35.02	0	Cogwork Flier	tools/toolitems.bundle
+Aqueduct_07	Hatchling Self Damager	25.59	17.28	0	Cogwork Flier	tools/toolitems.bundle
+Aqueduct_08	Swamp Barnacle (1)	24.48	14.87	1	Poison Pouch	tools/toolitems.bundle
+Aqueduct_08	Swamp Barnacle (1)	24.48	14.87	1	Weighted Anklet	tools/toolitems.bundle
+Aqueduct_08	Hatchling Self Damager	24.48	14.87	0	Cogwork Flier	tools/toolitems.bundle
+Arborium_08	Giant Flea Cage	33.73	38.76	1	FleasCollected Target	questsystem/proxies.bundle
+Arborium_08	Giant Flea	33.65	34.55	0	FleasCollected Target	questsystem/proxies.bundle
+Arborium_09	Silk Spool	19.04	33.07	1	Silk Spool	collectables/fakecollectables.bundle
+Aspid_01	Geo Small Persistent	17.42	6.25	1	Magnetite Dice	tools/toolitems.bundle
+Aspid_01	Geo Small Persistent	17.42	6.25	1	Rosary Magnet	tools/toolitems.bundle
+Aspid_01	Geo Small Persistent (2)	11.08	6.25	1	Magnetite Dice	tools/toolitems.bundle
+Aspid_01	Geo Small Persistent (2)	11.08	6.25	1	Rosary Magnet	tools/toolitems.bundle
+Aspid_01	Geo Small Persistent (1)	15.19	6.25	1	Magnetite Dice	tools/toolitems.bundle
+Aspid_01	Geo Small Persistent (1)	15.19	6.25	1	Rosary Magnet	tools/toolitems.bundle
+Aspid_01	Aspid Collector	50.04	17.09	0	FleasCollected Target	questsystem/proxies.bundle
+Aspid_01	Aspid Collector (2)	26.71	22.31	0	FleasCollected Target	questsystem/proxies.bundle
+Aspid_01	Aspid Collector (2)	55.9	28.01	0	FleasCollected Target	questsystem/proxies.bundle
+Aspid_01	Aspid Collector (1)	40.61	16.43	1	FleasCollected Target	questsystem/proxies.bundle
+Aspid_01	Aspid Collector (3)	27.45	33.74	0	FleasCollected Target	questsystem/proxies.bundle
+Bay_01_boss	Crest Get Shrine	124.78	11.96	0	Seafarer	tools/crestitems.bundle
+Bay_01_boss	Crest Get Shrine	124.78	11.96	0	Hunter_v3	tools/crestitems.bundle
+Bay_01_boss	Crest Get Shrine	124.78	11.96	0	Witch	tools/crestitems.bundle
+Bay_01_boss	Crest Get Shrine	124.78	11.96	0	Toolmaster	tools/crestitems.bundle
+Bay_01_boss	Crest Get Shrine	124.78	11.96	0	Warrior	tools/crestitems.bundle
+Bay_01_boss	Crest Get Shrine	124.78	11.96	0	Spell	tools/crestitems.bundle
+Bay_01_boss	Crest Get Shrine	124.78	11.96	0	Reaper	tools/crestitems.bundle
+Bay_01_boss	Crest Get Shrine	124.78	11.96	0	Wanderer	tools/crestitems.bundle
+Bay_01_boss	Crest Get Shrine	124.78	11.96	0	Seafarer_v2	tools/crestitems.bundle
+Bay_02	Crest Get Shrine	206.06	168.27	0	Seafarer	tools/crestitems.bundle
+Bay_02	Crest Get Shrine	206.06	168.27	0	Hunter_v3	tools/crestitems.bundle
+Bay_02	Crest Get Shrine	206.06	168.27	0	Witch	tools/crestitems.bundle
+Bay_02	Crest Get Shrine	206.06	168.27	0	Toolmaster	tools/crestitems.bundle
+Bay_02	Crest Get Shrine	206.06	168.27	0	Warrior	tools/crestitems.bundle
+Bay_02	Crest Get Shrine	206.06	168.27	0	Spell	tools/crestitems.bundle
+Bay_02	Crest Get Shrine	206.06	168.27	0	Reaper	tools/crestitems.bundle
+Bay_02	Crest Get Shrine	206.06	168.27	0	Wanderer	tools/crestitems.bundle
+Bay_02	Crest Get Shrine	206.06	168.27	0	Seafarer_v2	tools/crestitems.bundle
+Bay_Armada	Pirate_Cannon_Mounted (3)	702.11	6.37	1	Spell	tools/crestitems.bundle
+Bay_Armada	Pirate_Cannon_Mounted (2)	178.37	15.94	0	Spell	tools/crestitems.bundle
+Bay_Armada	Pirate_Cannon_Mounted (4)	178.35	15.93	1	Spell	tools/crestitems.bundle
+Bay_Armada	Pirate_Cannon_Mounted (3)	460.07	18.81	1	Spell	tools/crestitems.bundle
+Bay_Cave_05	Clam Goomba	100.22	42.45	1	Poison Pouch	tools/toolitems.bundle
+Bay_Cave_05	Clam Goomba (1)	89.78	50.53	1	Poison Pouch	tools/toolitems.bundle
+Bay_Fort_01	Pirate_Cannon_Mounted (5)	312.51	77.05	0	Spell	tools/crestitems.bundle
+Bay_Fort_06	Pirate_Cannon_Mounted (5)	313.32	17.35	1	Spell	tools/crestitems.bundle
+Bay_Fort_06	Pirate_Cannon_Mounted (1)	381.84	34.61	1	Spell	tools/crestitems.bundle
+Bay_Fort_06	Pirate_Cannon_Mounted (2)	375.15	102.33	1	Spell	tools/crestitems.bundle
+Bay_Fort_06	Pirate_Cannon_Mounted (5)	308.99	17.35	0	Spell	tools/crestitems.bundle
+Bay_Fort_06	Pirate_Cannon_Mounted (4)	380.56	60.34	1	Spell	tools/crestitems.bundle
+Bay_Fort_06	Pirate_Cannon_Mounted	386.0	78.23	1	Spell	tools/crestitems.bundle
+Bay_Fort_08	Crest Get Shrine	57.05	38.15	1	Seafarer	tools/crestitems.bundle
+Bay_Fort_08	Crest Get Shrine	57.05	38.15	1	Hunter_v3	tools/crestitems.bundle
+Bay_Fort_08	Crest Get Shrine	57.05	38.15	1	Witch	tools/crestitems.bundle
+Bay_Fort_08	Crest Get Shrine	57.05	38.15	1	Toolmaster	tools/crestitems.bundle
+Bay_Fort_08	Crest Get Shrine	57.05	38.15	1	Warrior	tools/crestitems.bundle
+Bay_Fort_08	Crest Get Shrine	57.05	38.15	1	Spell	tools/crestitems.bundle
+Bay_Fort_08	Crest Get Shrine	57.05	38.15	1	Reaper	tools/crestitems.bundle
+Bay_Fort_08	Crest Get Shrine	57.05	38.15	1	Wanderer	tools/crestitems.bundle
+Bay_Fort_08	Crest Get Shrine	57.05	38.15	1	Seafarer_v2	tools/crestitems.bundle
+Bay_Fort_10	Pirate_Cannon_Cart Variant (1)	31.03	151.79	1	Spell	tools/crestitems.bundle
+Bay_Fort_10	Pirate_Cannon_Mounted (1)	74.0	92.32	1	Spell	tools/crestitems.bundle
+Bay_Fort_10	Pirate_Cannon_Mounted	22.77	6.21	1	Spell	tools/crestitems.bundle
+Bay_Fort_11	Pirate_Cannon_Cart Variant	32.2	4.8	1	Spell	tools/crestitems.bundle
+Bay_Fort_12	Geo Small Persistent	47.88	53.29	0	Magnetite Dice	tools/toolitems.bundle
+Bay_Fort_12	Geo Small Persistent	47.88	53.29	0	Rosary Magnet	tools/toolitems.bundle
+Bay_Fort_12	Geo Small Persistent (1)	46.72	53.29	0	Magnetite Dice	tools/toolitems.bundle
+Bay_Fort_12	Geo Small Persistent (1)	46.72	53.29	0	Rosary Magnet	tools/toolitems.bundle
+Bay_Fort_12	Geo Small Persistent (2)	41.2	53.29	0	Magnetite Dice	tools/toolitems.bundle
+Bay_Fort_12	Geo Small Persistent (2)	41.2	53.29	0	Rosary Magnet	tools/toolitems.bundle
+Bay_Fort_12	Geo Small Persistent (3)	44.29	53.29	0	Magnetite Dice	tools/toolitems.bundle
+Bay_Fort_12	Geo Small Persistent (3)	44.29	53.29	0	Rosary Magnet	tools/toolitems.bundle
+Bay_Fort_12	Bay Smeebug	47.3	54.82	0	Seafarer	tools/crestitems.bundle
+Bay_Fort_12	Bay Smeebug (Working)	52.71	54.82	0	Seafarer	tools/crestitems.bundle
+Bay_Island_Clam	Clam Goomba (2)	398.09	128.11	1	Poison Pouch	tools/toolitems.bundle
+Bay_Island_Clam	Clam Goomba	385.76	9.39	1	Poison Pouch	tools/toolitems.bundle
+Bay_Island_Clam	Clam Goomba (5)	309.7	143.2	1	Poison Pouch	tools/toolitems.bundle
+Bay_Island_Clam	Clam Goomba (4)	382.18	49.11	1	Poison Pouch	tools/toolitems.bundle
+Bay_Island_Clam	Clam Goomba (3)	384.01	20.82	1	Poison Pouch	tools/toolitems.bundle
+Bay_Island_Clam	Clam Air (1)	362.76	58.87	1	Poison Pouch	tools/toolitems.bundle
+Bay_Island_Clam	Clam Air (2)	371.6	103.14	1	Poison Pouch	tools/toolitems.bundle
+Bay_Island_Clam	Clam Air (5)	396.05	53.4	1	Poison Pouch	tools/toolitems.bundle
+Bay_Island_Clam	Clam Air (3)	306.28	46.84	1	Poison Pouch	tools/toolitems.bundle
+Bay_Island_Clam	Clam Air (4)	301.7	85.2	1	Poison Pouch	tools/toolitems.bundle
+Bay_Island_Clam	Clam Air (6)	326.8	109.82	1	Poison Pouch	tools/toolitems.bundle
+Bay_Island_Clam	Clam Ground (2)	319.25	70.48	1	Poison Pouch	tools/toolitems.bundle
+Bay_Island_Clam	Clam Ground (1)	390.04	30.48	1	Poison Pouch	tools/toolitems.bundle
+Bay_Island_Clam	Clam Ground	358.8	7.03	1	Poison Pouch	tools/toolitems.bundle
+Bay_Island_Clam	Clam Air	335.44	30.47	1	Poison Pouch	tools/toolitems.bundle
+Bay_Island_Twins	Geo Small Persistent	162.14	82.28	1	Magnetite Dice	tools/toolitems.bundle
+Bay_Island_Twins	Geo Small Persistent	162.14	82.28	1	Rosary Magnet	tools/toolitems.bundle
+Bay_Island_Twins	Geo Small Persistent (1)	162.81	82.28	1	Magnetite Dice	tools/toolitems.bundle
+Bay_Island_Twins	Geo Small Persistent (1)	162.81	82.28	1	Rosary Magnet	tools/toolitems.bundle
+Bay_Island_Twins	Geo Small Persistent (2)	165.89	82.28	1	Magnetite Dice	tools/toolitems.bundle
+Bay_Island_Twins	Geo Small Persistent (2)	165.89	82.28	1	Rosary Magnet	tools/toolitems.bundle
+Bay_Mansion_Interior	Bay Mansion Attendant	361.08	42.62	1	Linecaster	tools/toolitems.bundle
+Bay_Shop	Bay Shopkeeper	18.39	8.52	1	Bay Shopkeeper Stock	shopitems.bundle
+Bay_Treasure_Island	Crest Get Shrine Return	300.13	57.84	0	Seafarer	tools/crestitems.bundle
+Bay_Treasure_Island	Crest Get Shrine Return	300.13	57.84	0	Hunter_v3	tools/crestitems.bundle
+Bay_Treasure_Island	Crest Get Shrine Return	300.13	57.84	0	Witch	tools/crestitems.bundle
+Bay_Treasure_Island	Crest Get Shrine Return	300.13	57.84	0	Toolmaster	tools/crestitems.bundle
+Bay_Treasure_Island	Crest Get Shrine Return	300.13	57.84	0	Warrior	tools/crestitems.bundle
+Bay_Treasure_Island	Crest Get Shrine Return	300.13	57.84	0	Spell	tools/crestitems.bundle
+Bay_Treasure_Island	Crest Get Shrine Return	300.13	57.84	0	Reaper	tools/crestitems.bundle
+Bay_Treasure_Island	Crest Get Shrine Return	300.13	57.84	0	Wanderer	tools/crestitems.bundle
+Bay_Treasure_Island	Crest Get Shrine Return	300.13	57.84	0	Seafarer_v2	tools/crestitems.bundle
+Bay_Treasure_Island	Crest Get Shrine	295.0	57.78	0	Seafarer	tools/crestitems.bundle
+Bay_Treasure_Island	Crest Get Shrine	295.0	57.78	0	Hunter_v3	tools/crestitems.bundle
+Bay_Treasure_Island	Crest Get Shrine	295.0	57.78	0	Witch	tools/crestitems.bundle
+Bay_Treasure_Island	Crest Get Shrine	295.0	57.78	0	Toolmaster	tools/crestitems.bundle
+Bay_Treasure_Island	Crest Get Shrine	295.0	57.78	0	Warrior	tools/crestitems.bundle
+Bay_Treasure_Island	Crest Get Shrine	295.0	57.78	0	Spell	tools/crestitems.bundle
+Bay_Treasure_Island	Crest Get Shrine	295.0	57.78	0	Reaper	tools/crestitems.bundle
+Bay_Treasure_Island	Crest Get Shrine	295.0	57.78	0	Wanderer	tools/crestitems.bundle
+Bay_Treasure_Island	Crest Get Shrine	295.0	57.78	0	Seafarer_v2	tools/crestitems.bundle
+Belltown	Pilgrim Fisher NPC Walker	42.2	-20.4	1	Linecaster	tools/toolitems.bundle
+Belltown	Belltown Shop NPC	55.43	7.88	0	Bellhart Stock	shopitems.bundle
+Belltown	Belltown Shop NPC	55.43	7.88	0	Cursed	tools/crestitems.bundle
+Belltown	Belltown Greeter NPC	76.7	8.0	0	Bellhart Stock	shopitems.bundle
+Belltown	Couriers Quest Giver	44.74	21.34	0	Cursed	tools/crestitems.bundle
+Belltown	Couriers Quest Giver	44.74	21.34	0	Courier Delivery Fleatopia	questsystem/quests.bundle
+Belltown_04	Flea Rescue Generic	10.85	89.68	1	FleasCollected Target	questsystem/proxies.bundle
+Belltown_04	Flea Rescue Activation	10.85	89.68	0	FleasCollected Target	questsystem/proxies.bundle
+Belltown_04	Quest Bell Dropper (6)	13.22	79.08	1	Magnetite Dice	tools/toolitems.bundle
+Belltown_04	Quest Bell Dropper (3)	74.04	53.05	1	Magnetite Dice	tools/toolitems.bundle
+Belltown_04	Quest Bell Dropper (5)	18.51	93.58	1	Magnetite Dice	tools/toolitems.bundle
+Belltown_04	Quest Bell Dropper (2)	31.58	35.11	1	Magnetite Dice	tools/toolitems.bundle
+Belltown_04	Quest Bell Dropper (1)	64.99	12.62	1	Magnetite Dice	tools/toolitems.bundle
+Belltown_04	Quest Bell Dropper (4)	64.8	70.27	1	Magnetite Dice	tools/toolitems.bundle
+Belltown_04	Flea Rescue Activation	10.85	89.68	0	FleasCollected Target	questsystem/proxies.bundle
+Belltown_04	Quest Bell Dropper	70.03	24.49	1	Magnetite Dice	tools/toolitems.bundle
+Belltown_04	Flea Rescue Generic	10.85	89.68	1	FleasCollected Target	questsystem/proxies.bundle
+Belltown_07	Pilgrim Fisher NPC Walker	42.2	-20.4	1	Linecaster	tools/toolitems.bundle
+Belltown_basement_03	Bell Hermit	94.69	103.89	1	Cursed	tools/crestitems.bundle
+Belltown_basement_03	Bell Hermit	94.69	103.89	1	Snare Soul Bell Hermit	collectables/collectableitems.bundle
+Belltown_basement_03	Quest Bell Dropper (5)	74.75	41.17	1	Magnetite Dice	tools/toolitems.bundle
+Belltown_basement_03	Quest Bell Dropper	95.43	121.12	1	Magnetite Dice	tools/toolitems.bundle
+Belltown_basement_03	Quest Bell Dropper (3)	104.0	85.08	1	Magnetite Dice	tools/toolitems.bundle
+Belltown_basement_03	Quest Bell Dropper (4)	96.94	55.09	1	Magnetite Dice	tools/toolitems.bundle
+Belltown_basement_03	Quest Bell Dropper (6)	95.08	28.38	1	Magnetite Dice	tools/toolitems.bundle
+Belltown_basement_03	Quest Bell Dropper (1)	89.98	95.09	1	Magnetite Dice	tools/toolitems.bundle
+Belltown_basement_03	Quest Bell Dropper (2)	73.0	85.07	1	Magnetite Dice	tools/toolitems.bundle
+Belltown_Room_doctor	Doctor Fly	25.87	10.32	1	Witch	tools/crestitems.bundle
+Belltown_Room_pinsmith	Plinney Inside	25.81	8.36	1	Pale_Oil	collectables/collectableitems.bundle
+Bellway_Aqueduct	Caravan Troupe Hunter Wild	71.01	63.12	1	FleasCollected Target	questsystem/proxies.bundle
+Bellway_Peak_02	Geo Small Persistent (1)	26.56	24.36	1	Magnetite Dice	tools/toolitems.bundle
+Bellway_Peak_02	Geo Small Persistent (1)	26.56	24.36	1	Rosary Magnet	tools/toolitems.bundle
+Bellway_Peak_02	Geo Small Persistent (3)	31.16	10.29	1	Magnetite Dice	tools/toolitems.bundle
+Bellway_Peak_02	Geo Small Persistent (3)	31.16	10.29	1	Rosary Magnet	tools/toolitems.bundle
+Bellway_Peak_02	Geo Small Persistent (2)	33.01	10.29	1	Magnetite Dice	tools/toolitems.bundle
+Bellway_Peak_02	Geo Small Persistent (2)	33.01	10.29	1	Rosary Magnet	tools/toolitems.bundle
+Bone_01	Geo Small Persistent (3)	118.34	6.41	1	Magnetite Dice	tools/toolitems.bundle
+Bone_01	Geo Small Persistent (3)	118.34	6.41	1	Rosary Magnet	tools/toolitems.bundle
+Bone_01	Geo Small Persistent (4)	114.88	6.41	1	Magnetite Dice	tools/toolitems.bundle
+Bone_01	Geo Small Persistent (4)	114.88	6.41	1	Rosary Magnet	tools/toolitems.bundle
+Bone_01b	Aspid Collector	17.24	65.41	0	FleasCollected Target	questsystem/proxies.bundle
+Bone_01b	Aspid Collector (1)	20.77	73.76	0	FleasCollected Target	questsystem/proxies.bundle
+Bone_01b	Aspid Collector (3)	28.06	72.56	0	FleasCollected Target	questsystem/proxies.bundle
+Bone_01c	Geo Small Persistent (1)	139.71	6.41	1	Magnetite Dice	tools/toolitems.bundle
+Bone_01c	Geo Small Persistent (1)	139.71	6.41	1	Rosary Magnet	tools/toolitems.bundle
+Bone_01c	Geo Small Persistent (2)	138.77	6.41	1	Magnetite Dice	tools/toolitems.bundle
+Bone_01c	Geo Small Persistent (2)	138.77	6.41	1	Rosary Magnet	tools/toolitems.bundle
+Bone_01c	Geo Med Persistent	143.94	6.33	1	Magnetite Dice	tools/toolitems.bundle
+Bone_01c	Geo Med Persistent	143.94	6.33	1	Rosary Magnet	tools/toolitems.bundle
+Bone_02	Geo Small Persistent	142.4	33.32	1	Magnetite Dice	tools/toolitems.bundle
+Bone_02	Geo Small Persistent	142.4	33.32	1	Rosary Magnet	tools/toolitems.bundle
+Bone_02	Geo Small Persistent (1)	140.4	33.32	1	Magnetite Dice	tools/toolitems.bundle
+Bone_02	Geo Small Persistent (1)	140.4	33.32	1	Rosary Magnet	tools/toolitems.bundle
+Bone_04	Geo Small Persistent (6)	61.37	3.33	1	Magnetite Dice	tools/toolitems.bundle
+Bone_04	Geo Small Persistent (6)	61.37	3.33	1	Rosary Magnet	tools/toolitems.bundle
+Bone_04	Geo Small Persistent (2)	11.28	2.53	1	Magnetite Dice	tools/toolitems.bundle
+Bone_04	Geo Small Persistent (2)	11.28	2.53	1	Rosary Magnet	tools/toolitems.bundle
+Bone_04	Geo Small Persistent	12.0	2.31	1	Magnetite Dice	tools/toolitems.bundle
+Bone_04	Geo Small Persistent	12.0	2.31	1	Rosary Magnet	tools/toolitems.bundle
+Bone_04	Geo Small Persistent (1)	12.65	2.3	1	Magnetite Dice	tools/toolitems.bundle
+Bone_04	Geo Small Persistent (1)	12.65	2.3	1	Rosary Magnet	tools/toolitems.bundle
+Bone_04	Geo Small Persistent (3)	14.07	2.31	1	Magnetite Dice	tools/toolitems.bundle
+Bone_04	Geo Small Persistent (3)	14.07	2.31	1	Rosary Magnet	tools/toolitems.bundle
+Bone_04	Geo Small Persistent (4)	14.86	2.31	1	Magnetite Dice	tools/toolitems.bundle
+Bone_04	Geo Small Persistent (4)	14.86	2.31	1	Rosary Magnet	tools/toolitems.bundle
+Bone_04	Geo Small Persistent (5)	62.22	3.33	1	Magnetite Dice	tools/toolitems.bundle
+Bone_04	Geo Small Persistent (5)	62.22	3.33	1	Rosary Magnet	tools/toolitems.bundle
+Bone_05	Silk Heart	86.12	3.95	0	Silk Heart	collectables/fakecollectables.bundle
+Bone_05_boss	Silk Heart	85.28	8.81	0	Silk Heart	collectables/fakecollectables.bundle
+Bone_05b	Aspid Collector (5)	60.18	25.08	1	FleasCollected Target	questsystem/proxies.bundle
+Bone_05b	Aspid Collector	5.54	22.25	1	FleasCollected Target	questsystem/proxies.bundle
+Bone_06	Flea Rescue Branches	101.34	24.44	1	FleasCollected Target	questsystem/proxies.bundle
+Bone_06	Flea Rescue Branches	101.34	24.44	1	FleasCollected Target	questsystem/proxies.bundle
+Bone_06	Flea Rescue Activation	100.25	24.48	0	FleasCollected Target	questsystem/proxies.bundle
+Bone_06	Flea Rescue Activation	100.25	24.48	0	FleasCollected Target	questsystem/proxies.bundle
+Bone_10	Geo Small Persistent (1)	94.91	44.44	1	Magnetite Dice	tools/toolitems.bundle
+Bone_10	Geo Small Persistent (1)	94.91	44.44	1	Rosary Magnet	tools/toolitems.bundle
+Bone_10	Geo Small Persistent	96.21	44.44	1	Magnetite Dice	tools/toolitems.bundle
+Bone_10	Geo Small Persistent	96.21	44.44	1	Rosary Magnet	tools/toolitems.bundle
+Bone_10	Caravan Lech	47.66	16.54	0	Save the Fleas	questsystem/quests.bundle
+Bone_10	Caravan Troupe Leader Bone NPC	38.39	16.94	0	FleasCollected Target	questsystem/proxies.bundle
+Bone_10	Caravan Troupe Leader Bone NPC	38.39	16.94	0	Save the Fleas Pre	questsystem/quests.bundle
+Bone_10	Caravan Troupe Leader Bone NPC	38.39	16.94	0	Save the Fleas	questsystem/quests.bundle
+Bone_10	Caravan Troupe Hunter	56.05	17.12	0	FleasCollected Target	questsystem/proxies.bundle
+Bone_11	Aspid Collector	14.34	12.54	1	FleasCollected Target	questsystem/proxies.bundle
+Bone_11b	Silk Spool	31.37	7.24	1	Silk Spool	collectables/fakecollectables.bundle
+Bone_12	Ladybug Craft Pickup	23.04	5.35	0	Tool Metal	collectables/collectableitems.bundle
+Bone_12	Ladybug Craft Pickup	23.04	5.35	0	Tool Pouch Pickup	collectables/fakecollectables.bundle
+Bone_14	Geo Small Persistent (1)	115.35	7.18	1	Magnetite Dice	tools/toolitems.bundle
+Bone_14	Geo Small Persistent (1)	115.35	7.18	1	Rosary Magnet	tools/toolitems.bundle
+Bone_14	Geo Small Persistent (2)	113.94	7.18	1	Magnetite Dice	tools/toolitems.bundle
+Bone_14	Geo Small Persistent (2)	113.94	7.18	1	Rosary Magnet	tools/toolitems.bundle
+Bone_14	Geo Small Persistent	118.65	7.18	1	Magnetite Dice	tools/toolitems.bundle
+Bone_14	Geo Small Persistent	118.65	7.18	1	Rosary Magnet	tools/toolitems.bundle
+Bone_19	Geo Small Persistent	32.21	6.24	1	Magnetite Dice	tools/toolitems.bundle
+Bone_19	Geo Small Persistent	32.21	6.24	1	Rosary Magnet	tools/toolitems.bundle
+Bone_19	Geo Small Persistent (1)	33.63	6.24	1	Magnetite Dice	tools/toolitems.bundle
+Bone_19	Geo Small Persistent (1)	33.63	6.24	1	Rosary Magnet	tools/toolitems.bundle
+Bone_19	Geo Small Persistent (2)	28.81	2.19	1	Magnetite Dice	tools/toolitems.bundle
+Bone_19	Geo Small Persistent (2)	28.81	2.19	1	Rosary Magnet	tools/toolitems.bundle
+Bone_East_04c	Slab Fly Large Cage	45.42	6.74	0	Shakra Ring	tools/toolitems.bundle
+Bone_East_05	Shrine Weaver Ability	100.03	13.27	1	Thread Sphere	tools/toolitems.bundle
+Bone_East_05	Shrine Weaver Ability	100.03	13.27	1	Silk Charge	tools/toolitems.bundle
+Bone_East_05	Shrine Weaver Ability	100.03	13.27	1	Silk Spear	tools/toolitems.bundle
+Bone_East_05	Flea Rescue Barrel	31.39	38.56	1	FleasCollected Target	questsystem/proxies.bundle
+Bone_East_05	Flea Rescue Activation	31.39	38.98	0	FleasCollected Target	questsystem/proxies.bundle
+Bone_East_05	Flea Rescue Activation	31.39	38.98	0	FleasCollected Target	questsystem/proxies.bundle
+Bone_East_05	Flea Rescue Barrel	31.39	38.56	1	FleasCollected Target	questsystem/proxies.bundle
+Bone_East_08	Silk Heart	80.97	15.6	0	Silk Heart	collectables/fakecollectables.bundle
+Bone_East_10	Rosary Thief (1)	70.3	4.57	1	Thief Charm	tools/toolitems.bundle
+Bone_East_10	Rosary Thief	66.63	4.57	1	Thief Charm	tools/toolitems.bundle
+Bone_East_10_Church	Flea Rescue BlackSilk	181.08	24.45	0	FleasCollected Target	questsystem/proxies.bundle
+Bone_East_10_Church	Flea Rescue Sleeping	181.61	23.19	0	FleasCollected Target	questsystem/proxies.bundle
+Bone_East_10_Church	Flea Rescue Activation	181.08	24.45	0	FleasCollected Target	questsystem/proxies.bundle
+Bone_East_10_Church	Flea Rescue BlackSilk	181.08	24.45	0	FleasCollected Target	questsystem/proxies.bundle
+Bone_East_10_Church	Flea Rescue Activation	181.08	24.45	0	FleasCollected Target	questsystem/proxies.bundle
+Bone_East_10_Church	Flea Rescue Sleeping	181.61	23.19	0	FleasCollected Target	questsystem/proxies.bundle
+Bone_East_10_Room	Geo Small Persistent (3)	61.1	12.28	0	Magnetite Dice	tools/toolitems.bundle
+Bone_East_10_Room	Geo Small Persistent (3)	61.1	12.28	0	Rosary Magnet	tools/toolitems.bundle
+Bone_East_10_Room	Geo Small Persistent (1)	60.2	12.28	0	Magnetite Dice	tools/toolitems.bundle
+Bone_East_10_Room	Geo Small Persistent (1)	60.2	12.28	0	Rosary Magnet	tools/toolitems.bundle
+Bone_East_10_Room	Geo Small Persistent	56.72	12.28	0	Magnetite Dice	tools/toolitems.bundle
+Bone_East_10_Room	Geo Small Persistent	56.72	12.28	0	Rosary Magnet	tools/toolitems.bundle
+Bone_East_10_Room	Rosary Thief	58.63	13.46	0	Thief Charm	tools/toolitems.bundle
+Bone_East_10_Room	Pilgrims Rest Shop	44.1	13.85	0	Pilgrims Rest Stock	shopitems.bundle
+Bone_East_13	Silk Spool	41.74	26.62	1	Silk Spool	collectables/fakecollectables.bundle
+Bone_East_17b	Flea Rescue Cage	86.11	30.18	1	FleasCollected Target	questsystem/proxies.bundle
+Bone_East_17b	Flea Rescue Cage	86.11	30.18	1	FleasCollected Target	questsystem/proxies.bundle
+Bone_East_17b	Flea Rescue Activation	85.92	29.9	0	FleasCollected Target	questsystem/proxies.bundle
+Bone_East_17b	Flea Rescue Activation	85.92	29.9	0	FleasCollected Target	questsystem/proxies.bundle
+Bone_East_18b	Bone Hunter Trapper	172.21	8.89	1	Cursed	tools/crestitems.bundle
+Bone_East_18b	Bone Hunter Trapper	172.21	8.89	1	Warrior	tools/crestitems.bundle
+Bone_East_18b	Bone Hunter Trapper	172.21	8.89	1	Witch	tools/crestitems.bundle
+Bone_East_20	Heart Piece	95.13	12.18	1	Heart Piece	collectables/fakecollectables.bundle
+Bone_East_22	Target Sequence	0.0	0.0	0	Curve Claws	tools/toolitems.bundle
+Bone_East_22	Mottled Ant Child NPC Hiding	38.56	6.11	0	Curve Claws	tools/toolitems.bundle
+Bone_East_22	Mottled Ant Child NPC	46.69	5.5	0	Curve Claws	tools/toolitems.bundle
+Bone_East_LavaChallenge	Heart Piece (1)	23.47	277.85	1	Heart Piece	collectables/fakecollectables.bundle
+Bone_East_Umbrella	Seamstress	27.63	8.37	1	Pinstress Tool	tools/toolitems.bundle
+Bonegrave	Chapel Door Control	197.73	8.96	1	Witch	tools/crestitems.bundle
+Bonegrave	Chapel Door Control	197.73	8.96	1	Toolmaster	tools/crestitems.bundle
+Bonegrave	Chapel Door Control	197.73	8.96	1	Warrior	tools/crestitems.bundle
+Bonegrave	Chapel Door Control	197.73	8.96	1	Spell	tools/crestitems.bundle
+Bonegrave	Chapel Door Control	197.73	8.96	1	Reaper	tools/crestitems.bundle
+Bonegrave	Chapel Door Control	197.73	8.96	1	Wanderer	tools/crestitems.bundle
+Bonegrave	Geo Small Persistent (3)	216.19	6.31	0	Magnetite Dice	tools/toolitems.bundle
+Bonegrave	Geo Small Persistent (3)	216.19	6.31	0	Rosary Magnet	tools/toolitems.bundle
+Bonegrave	Geo Small Persistent (5)	226.18	6.31	0	Magnetite Dice	tools/toolitems.bundle
+Bonegrave	Geo Small Persistent (5)	226.18	6.31	0	Rosary Magnet	tools/toolitems.bundle
+Bonegrave	Geo Small Persistent (4)	221.93	6.31	0	Magnetite Dice	tools/toolitems.bundle
+Bonegrave	Geo Small Persistent (4)	221.93	6.31	0	Rosary Magnet	tools/toolitems.bundle
+Bonegrave	Geo Small Persistent	274.05	71.38	1	Magnetite Dice	tools/toolitems.bundle
+Bonegrave	Geo Small Persistent	274.05	71.38	1	Rosary Magnet	tools/toolitems.bundle
+Bonegrave	Geo Small Persistent (1)	272.53	71.38	1	Magnetite Dice	tools/toolitems.bundle
+Bonegrave	Geo Small Persistent (1)	272.53	71.38	1	Rosary Magnet	tools/toolitems.bundle
+Bonegrave	Geo Small Persistent (2)	222.92	6.31	0	Magnetite Dice	tools/toolitems.bundle
+Bonegrave	Geo Small Persistent (2)	222.92	6.31	0	Rosary Magnet	tools/toolitems.bundle
+Bonegrave	Aspid Collector (4)	252.64	42.33	1	FleasCollected Target	questsystem/proxies.bundle
+Bonegrave	Aspid Collector (2)	289.12	63.78	1	FleasCollected Target	questsystem/proxies.bundle
+Bonetown	Churchkeeper	71.98	8.31	1	Snare Soul Churchkeeper	collectables/collectableitems.bundle
+Bonetown	Churchkeeper	71.98	8.31	1	Cursed	tools/crestitems.bundle
+Bonetown	Geo Small Persistent (2)	214.97	79.24	1	Magnetite Dice	tools/toolitems.bundle
+Bonetown	Geo Small Persistent (2)	214.97	79.24	1	Rosary Magnet	tools/toolitems.bundle
+Bonetown	Geo Small Persistent (3)	226.25	79.31	1	Magnetite Dice	tools/toolitems.bundle
+Bonetown	Geo Small Persistent (3)	226.25	79.31	1	Rosary Magnet	tools/toolitems.bundle
+Bonetown	Geo Small Persistent (1)	216.23	79.24	1	Magnetite Dice	tools/toolitems.bundle
+Bonetown	Geo Small Persistent (1)	216.23	79.24	1	Rosary Magnet	tools/toolitems.bundle
+Bonetown	Rosary Thief (2)	281.71	7.56	0	Thief Charm	tools/toolitems.bundle
+Bonetown	Rosary Thief	279.65	7.56	0	Thief Charm	tools/toolitems.bundle
+Bonetown	Rosary Thief (1)	283.82	7.56	0	Thief Charm	tools/toolitems.bundle
+Bonetown	Aspid Collector (3)	282.34	49.3	0	FleasCollected Target	questsystem/proxies.bundle
+Bonetown	Aspid Collector	287.09	59.4	0	FleasCollected Target	questsystem/proxies.bundle
+Bonetown	Aspid Collector (1)	234.24	61.79	0	FleasCollected Target	questsystem/proxies.bundle
+Bonetown	Bonechurch_Shop	277.1	8.04	0	Bonebottom Peddler Stock	shopitems.bundle
+Bonetown	Geo Med Persistent	220.68	79.39	1	Magnetite Dice	tools/toolitems.bundle
+Bonetown	Geo Med Persistent	220.68	79.39	1	Rosary Magnet	tools/toolitems.bundle
+Chapel_Wanderer	Music Control	9.03	37.17	1	Wanderer	tools/crestitems.bundle
+Chapel_Wanderer	Geo Small Persistent (2)	35.74	122.23	1	Magnetite Dice	tools/toolitems.bundle
+Chapel_Wanderer	Geo Small Persistent (2)	35.74	122.23	1	Rosary Magnet	tools/toolitems.bundle
+Chapel_Wanderer	Geo Small Persistent	37.66	122.23	1	Magnetite Dice	tools/toolitems.bundle
+Chapel_Wanderer	Geo Small Persistent	37.66	122.23	1	Rosary Magnet	tools/toolitems.bundle
+Chapel_Wanderer	Geo Small Persistent (1)	44.77	122.23	0	Magnetite Dice	tools/toolitems.bundle
+Chapel_Wanderer	Geo Small Persistent (1)	44.77	122.23	0	Rosary Magnet	tools/toolitems.bundle
+Chapel_Wanderer	Geo Small Persistent (3)	29.0	117.21	1	Magnetite Dice	tools/toolitems.bundle
+Chapel_Wanderer	Geo Small Persistent (3)	29.0	117.21	1	Rosary Magnet	tools/toolitems.bundle
+Chapel_Wanderer	Crest Get Shrine	43.87	59.8	1	Seafarer	tools/crestitems.bundle
+Chapel_Wanderer	Crest Get Shrine	43.87	59.8	1	Hunter_v3	tools/crestitems.bundle
+Chapel_Wanderer	Crest Get Shrine	43.87	59.8	1	Witch	tools/crestitems.bundle
+Chapel_Wanderer	Crest Get Shrine	43.87	59.8	1	Toolmaster	tools/crestitems.bundle
+Chapel_Wanderer	Crest Get Shrine	43.87	59.8	1	Warrior	tools/crestitems.bundle
+Chapel_Wanderer	Crest Get Shrine	43.87	59.8	1	Spell	tools/crestitems.bundle
+Chapel_Wanderer	Crest Get Shrine	43.87	59.8	1	Reaper	tools/crestitems.bundle
+Chapel_Wanderer	Crest Get Shrine	43.87	59.8	1	Wanderer	tools/crestitems.bundle
+Chapel_Wanderer	Crest Get Shrine	43.87	59.8	1	Seafarer_v2	tools/crestitems.bundle
+Cog_07	Silk Spool	83.57	16.28	1	Silk Spool	collectables/fakecollectables.bundle
+Cog_10	Song Knight Sleeping	62.41	47.21	1	Cog Heart Pieces	collectables/collectableitems.bundle
+Coral_19	Geo Small Persistent	258.49	43.25	1	Magnetite Dice	tools/toolitems.bundle
+Coral_19	Geo Small Persistent	258.49	43.25	1	Rosary Magnet	tools/toolitems.bundle
+Coral_19	Geo Small Persistent (2)	260.08	43.25	1	Magnetite Dice	tools/toolitems.bundle
+Coral_19	Geo Small Persistent (2)	260.08	43.25	1	Rosary Magnet	tools/toolitems.bundle
+Coral_19	Geo Small Persistent (1)	259.4	43.25	1	Magnetite Dice	tools/toolitems.bundle
+Coral_19	Geo Small Persistent (1)	259.4	43.25	1	Rosary Magnet	tools/toolitems.bundle
+Coral_19b	Heart Piece	74.86	109.02	1	Heart Piece	collectables/fakecollectables.bundle
+Coral_24	Flea Rescue Generic	36.43	46.07	1	FleasCollected Target	questsystem/proxies.bundle
+Coral_24	Flea Rescue Activation	36.43	46.07	0	FleasCollected Target	questsystem/proxies.bundle
+Coral_24	Flea Rescue Activation	36.43	46.07	0	FleasCollected Target	questsystem/proxies.bundle
+Coral_24	Flea Rescue Generic	36.43	46.07	1	FleasCollected Target	questsystem/proxies.bundle
+Coral_33	Play Point	22.61	60.11	0	Magnetite Dice	tools/toolitems.bundle
+Coral_35	Flea Rescue Sleeping	6.47	143.09	1	FleasCollected Target	questsystem/proxies.bundle
+Coral_35	Flea Rescue Sleeping	6.47	143.09	1	FleasCollected Target	questsystem/proxies.bundle
+Coral_39	Coral Warrior Grey	126.11	8.44	1	Cursed	tools/crestitems.bundle
+Coral_39	Coral Warrior Grey	126.11	8.44	1	Warrior	tools/crestitems.bundle
+Coral_39	Coral Warrior Grey	126.11	8.44	1	Witch	tools/crestitems.bundle
+Coral_42	Rosary Thief	48.78	4.79	1	Thief Charm	tools/toolitems.bundle
+Coral_42	Thief NPC Shop	24.99	21.43	1	Grindle Stock	shopitems.bundle
+Coral_42	Rosary Thief Crowd	33.86	19.73	1	Thief Charm	tools/toolitems.bundle
+Coral_42	Rosary Thief Crowd (1)	21.96	19.84	1	Thief Charm	tools/toolitems.bundle
+Coral_42	Rosary Thief Crowd (3)	25.68	20.17	1	Thief Charm	tools/toolitems.bundle
+Coral_42	Rosary Thief Crowd (4)	31.85	18.31	1	Thief Charm	tools/toolitems.bundle
+Coral_42	Rosary Thief Crowd (2)	20.97	22.36	1	Thief Charm	tools/toolitems.bundle
+Coral_42	Rosary Thief Crowd (5)	44.74	20.59	1	Thief Charm	tools/toolitems.bundle
+Coral_Judge_Arena	Caravan Lech	17.7	24.35	0	Save the Fleas	questsystem/quests.bundle
+Coral_Judge_Arena	Caravan Troup Member Short Pot	39.84	24.34	0	Flea Brew	tools/toolitems.bundle
+Coral_Judge_Arena	Caravan Troupe Hunter	47.3	25.13	0	FleasCollected Target	questsystem/proxies.bundle
+Coral_Judge_Arena	Caravan Troupe Leader Judge NPC	29.38	24.92	0	FleasCollected Target	questsystem/proxies.bundle
+Coral_Tower_01	Breaker	80.87	7.72	1	Conch Drill	tools/toolitems.bundle
+Cradle_03	Silk Boss	50.61	138.94	1	Cursed	tools/crestitems.bundle
+Cradle_03_Destroyed	Silk Needle Spell Get	49.44	133.4	1	Silk Boss Needle	tools/toolitems.bundle
+Crawl_02	Heart Piece	22.23	4.84	1	Heart Piece	collectables/fakecollectables.bundle
+Crawl_05	Shrine Weaver Ability	22.85	16.25	1	Thread Sphere	tools/toolitems.bundle
+Crawl_05	Shrine Weaver Ability	22.85	16.25	1	Silk Charge	tools/toolitems.bundle
+Crawl_05	Shrine Weaver Ability	22.85	16.25	1	Silk Spear	tools/toolitems.bundle
+Crawl_06	Flea Rescue	77.35	28.11	0	FleasCollected Target	questsystem/proxies.bundle
+Crawl_06	Aspid Collector (3)	77.11	29.61	1	FleasCollected Target	questsystem/proxies.bundle
+Crawl_06	Aspid Collector (1)	82.11	19.72	1	FleasCollected Target	questsystem/proxies.bundle
+Crawl_06	Flea Rescue	77.35	28.11	0	FleasCollected Target	questsystem/proxies.bundle
+Dock_01	Geo Small Persistent	9.06	24.25	1	Magnetite Dice	tools/toolitems.bundle
+Dock_01	Geo Small Persistent	9.06	24.25	1	Rosary Magnet	tools/toolitems.bundle
+Dock_01	Geo Small Persistent (1)	7.49	24.25	1	Magnetite Dice	tools/toolitems.bundle
+Dock_01	Geo Small Persistent (1)	7.49	24.25	1	Rosary Magnet	tools/toolitems.bundle
+Dock_01	Geo Med Persistent	9.83	24.31	1	Magnetite Dice	tools/toolitems.bundle
+Dock_01	Geo Med Persistent	9.83	24.31	1	Rosary Magnet	tools/toolitems.bundle
+Dock_03c	Silk Spool	131.06	55.95	1	Silk Spool	collectables/fakecollectables.bundle
+Dock_03d	Flea Rescue Sleeping	101.53	68.15	1	FleasCollected Target	questsystem/proxies.bundle
+Dock_03d	Flea Rescue Sleeping	101.53	68.15	1	FleasCollected Target	questsystem/proxies.bundle
+Dock_08	Heart Piece	50.17	22.04	1	Heart Piece	collectables/fakecollectables.bundle
+Dock_16	Flea Rescue BlackSilk	52.43	22.69	1	FleasCollected Target	questsystem/proxies.bundle
+Dock_16	Flea Rescue Sleeping	50.92	20.28	1	FleasCollected Target	questsystem/proxies.bundle
+Dock_16	Flea Rescue Activation	52.43	22.69	0	FleasCollected Target	questsystem/proxies.bundle
+Dock_16	Flea Rescue BlackSilk	52.43	22.69	1	FleasCollected Target	questsystem/proxies.bundle
+Dock_16	Flea Rescue Activation	52.43	22.69	0	FleasCollected Target	questsystem/proxies.bundle
+Dock_16	Flea Rescue Sleeping	50.92	20.28	1	FleasCollected Target	questsystem/proxies.bundle
+Dust_09	Flea Rescue Branches	5.34	35.02	1	FleasCollected Target	questsystem/proxies.bundle
+Dust_09	Flea Rescue Branches	5.34	35.02	1	FleasCollected Target	questsystem/proxies.bundle
+Dust_09	Flea Rescue Activation	6.43	35.06	0	FleasCollected Target	questsystem/proxies.bundle
+Dust_09	Flea Rescue Activation	6.43	35.06	0	FleasCollected Target	questsystem/proxies.bundle
+Dust_12	Flea Rescue Sleeping	26.1	3.58	1	FleasCollected Target	questsystem/proxies.bundle
+Dust_12	Flea Rescue Sleeping	26.1	3.58	1	FleasCollected Target	questsystem/proxies.bundle
+Greymoor_02	Silk Spool	30.44	138.69	1	Silk Spool	collectables/fakecollectables.bundle
+Greymoor_04	Geo Small Persistent (4)	7.97	25.26	1	Magnetite Dice	tools/toolitems.bundle
+Greymoor_04	Geo Small Persistent (4)	7.97	25.26	1	Rosary Magnet	tools/toolitems.bundle
+Greymoor_04	Geo Small Persistent (1)	31.14	35.14	1	Magnetite Dice	tools/toolitems.bundle
+Greymoor_04	Geo Small Persistent (1)	31.14	35.14	1	Rosary Magnet	tools/toolitems.bundle
+Greymoor_04	Geo Small Persistent (2)	6.21	25.22	1	Magnetite Dice	tools/toolitems.bundle
+Greymoor_04	Geo Small Persistent (2)	6.21	25.22	1	Rosary Magnet	tools/toolitems.bundle
+Greymoor_04	Geo Small Persistent (3)	7.05	25.26	1	Magnetite Dice	tools/toolitems.bundle
+Greymoor_04	Geo Small Persistent (3)	7.05	25.26	1	Rosary Magnet	tools/toolitems.bundle
+Greymoor_04	Geo Small Persistent (5)	5.63	25.18	1	Magnetite Dice	tools/toolitems.bundle
+Greymoor_04	Geo Small Persistent (5)	5.63	25.18	1	Rosary Magnet	tools/toolitems.bundle
+Greymoor_04	Geo Small Persistent	30.13	35.14	1	Magnetite Dice	tools/toolitems.bundle
+Greymoor_04	Geo Small Persistent	30.13	35.14	1	Rosary Magnet	tools/toolitems.bundle
+Greymoor_05	Slab Fly Large Cage	60.61	7.2	0	Shakra Ring	tools/toolitems.bundle
+Greymoor_06	Flea Rescue Sleeping	25.47	139.12	1	FleasCollected Target	questsystem/proxies.bundle
+Greymoor_06	Flea Rescue Sleeping	25.47	139.12	1	FleasCollected Target	questsystem/proxies.bundle
+Greymoor_07	Garmond Scene	0.0	0.0	0	Save the Fleas	questsystem/quests.bundle
+Greymoor_08_caravan	Caravan Troupe Leader Greymoor NPC	37.95	5.03	1	FleasCollected Target	questsystem/proxies.bundle
+Greymoor_08_caravan	Caravan Lech	73.66	4.46	1	Save the Fleas	questsystem/quests.bundle
+Greymoor_08_caravan	Caravan Troup Member Short Greymoor	29.68	4.36	1	Flea Brew	tools/toolitems.bundle
+Greymoor_08_caravan	Caravan Troupe Hunter	83.84	5.18	1	FleasCollected Target	questsystem/proxies.bundle
+Greymoor_11	Geo Small Persistent (1)	62.73	50.19	1	Magnetite Dice	tools/toolitems.bundle
+Greymoor_11	Geo Small Persistent (1)	62.73	50.19	1	Rosary Magnet	tools/toolitems.bundle
+Greymoor_11	Geo Small Persistent	61.83	50.19	1	Magnetite Dice	tools/toolitems.bundle
+Greymoor_11	Geo Small Persistent	61.83	50.19	1	Rosary Magnet	tools/toolitems.bundle
+Greymoor_15	Geo Small Persistent	62.1	24.17	1	Magnetite Dice	tools/toolitems.bundle
+Greymoor_15	Geo Small Persistent	62.1	24.17	1	Rosary Magnet	tools/toolitems.bundle
+Greymoor_15	Geo Small Persistent (1)	59.91	24.17	1	Magnetite Dice	tools/toolitems.bundle
+Greymoor_15	Geo Small Persistent (1)	59.91	24.17	1	Rosary Magnet	tools/toolitems.bundle
+Greymoor_15b	Geo Small Persistent	181.69	98.32	1	Magnetite Dice	tools/toolitems.bundle
+Greymoor_15b	Geo Small Persistent	181.69	98.32	1	Rosary Magnet	tools/toolitems.bundle
+Greymoor_15b	Geo Small Persistent (3)	172.55	98.26	1	Magnetite Dice	tools/toolitems.bundle
+Greymoor_15b	Geo Small Persistent (3)	172.55	98.26	1	Rosary Magnet	tools/toolitems.bundle
+Greymoor_15b	Geo Small Persistent (1)	175.06	98.32	1	Magnetite Dice	tools/toolitems.bundle
+Greymoor_15b	Geo Small Persistent (1)	175.06	98.32	1	Rosary Magnet	tools/toolitems.bundle
+Greymoor_15b	Geo Small Persistent (2)	171.71	98.26	1	Magnetite Dice	tools/toolitems.bundle
+Greymoor_15b	Geo Small Persistent (2)	171.71	98.26	1	Rosary Magnet	tools/toolitems.bundle
+Greymoor_15b	Flea Rescue Barrel	178.99	53.55	1	FleasCollected Target	questsystem/proxies.bundle
+Greymoor_15b	Flea Rescue Activation	178.99	53.97	0	FleasCollected Target	questsystem/proxies.bundle
+Greymoor_15b	Flea Rescue Activation	178.99	53.97	0	FleasCollected Target	questsystem/proxies.bundle
+Greymoor_15b	Flea Rescue Barrel	178.99	53.55	1	FleasCollected Target	questsystem/proxies.bundle
+Greymoor_16	Geo Small Persistent (4)	164.18	12.26	1	Magnetite Dice	tools/toolitems.bundle
+Greymoor_16	Geo Small Persistent (4)	164.18	12.26	1	Rosary Magnet	tools/toolitems.bundle
+Greymoor_16	Geo Small Persistent (6)	158.19	12.33	1	Magnetite Dice	tools/toolitems.bundle
+Greymoor_16	Geo Small Persistent (6)	158.19	12.33	1	Rosary Magnet	tools/toolitems.bundle
+Greymoor_16	Geo Small Persistent (5)	158.88	12.33	1	Magnetite Dice	tools/toolitems.bundle
+Greymoor_16	Geo Small Persistent (5)	158.88	12.33	1	Rosary Magnet	tools/toolitems.bundle
+Greymoor_16	Geo Small Persistent (3)	162.98	12.26	1	Magnetite Dice	tools/toolitems.bundle
+Greymoor_16	Geo Small Persistent (3)	162.98	12.26	1	Rosary Magnet	tools/toolitems.bundle
+Greymoor_16	Geo Small Persistent (2)	162.23	12.26	1	Magnetite Dice	tools/toolitems.bundle
+Greymoor_16	Geo Small Persistent (2)	162.23	12.26	1	Rosary Magnet	tools/toolitems.bundle
+Greymoor_16	Geo Med Persistent (1)	156.88	12.39	1	Magnetite Dice	tools/toolitems.bundle
+Greymoor_16	Geo Med Persistent (1)	156.88	12.39	1	Rosary Magnet	tools/toolitems.bundle
+Greymoor_16	Geo Med Persistent	159.76	12.39	1	Magnetite Dice	tools/toolitems.bundle
+Greymoor_16	Geo Med Persistent	159.76	12.39	1	Rosary Magnet	tools/toolitems.bundle
+Greymoor_20b	Chapel Door Control	16.43	6.1	1	Witch	tools/crestitems.bundle
+Greymoor_20b	Chapel Door Control	16.43	6.1	1	Toolmaster	tools/crestitems.bundle
+Greymoor_20b	Chapel Door Control	16.43	6.1	1	Warrior	tools/crestitems.bundle
+Greymoor_20b	Chapel Door Control	16.43	6.1	1	Spell	tools/crestitems.bundle
+Greymoor_20b	Chapel Door Control	16.43	6.1	1	Reaper	tools/crestitems.bundle
+Greymoor_20b	Chapel Door Control	16.43	6.1	1	Wanderer	tools/crestitems.bundle
+Greymoor_20c	Music Control	9.03	37.17	1	Reaper	tools/crestitems.bundle
+Greymoor_20c	Crest Get Shrine	37.77	74.97	1	Seafarer	tools/crestitems.bundle
+Greymoor_20c	Crest Get Shrine	37.77	74.97	1	Hunter_v3	tools/crestitems.bundle
+Greymoor_20c	Crest Get Shrine	37.77	74.97	1	Witch	tools/crestitems.bundle
+Greymoor_20c	Crest Get Shrine	37.77	74.97	1	Toolmaster	tools/crestitems.bundle
+Greymoor_20c	Crest Get Shrine	37.77	74.97	1	Warrior	tools/crestitems.bundle
+Greymoor_20c	Crest Get Shrine	37.77	74.97	1	Spell	tools/crestitems.bundle
+Greymoor_20c	Crest Get Shrine	37.77	74.97	1	Reaper	tools/crestitems.bundle
+Greymoor_20c	Crest Get Shrine	37.77	74.97	1	Wanderer	tools/crestitems.bundle
+Greymoor_20c	Crest Get Shrine	37.77	74.97	1	Seafarer_v2	tools/crestitems.bundle
+Greymoor_22	Shrine Weaver Ability	39.82	36.49	1	Thread Sphere	tools/toolitems.bundle
+Greymoor_22	Shrine Weaver Ability	39.82	36.49	1	Silk Charge	tools/toolitems.bundle
+Greymoor_22	Shrine Weaver Ability	39.82	36.49	1	Silk Spear	tools/toolitems.bundle
+Greymoor_24	Caravan Lech Strung Up	76.09	15.68	0	FleasCollected Target	questsystem/proxies.bundle
+Halfway_01	HH Bartender	31.29	6.02	1	Cursed	tools/crestitems.bundle
+Hang_03_top	Silk Spool	14.79	160.62	1	Silk Spool	collectables/fakecollectables.bundle
+Hang_04	City Merchant Scavenge Generic	33.65	5.1	0	City Merchant Stock	shopitems.bundle
+Hang_06_bank	Geo Small Persistent (1)	84.17	13.32	1	Magnetite Dice	tools/toolitems.bundle
+Hang_06_bank	Geo Small Persistent (1)	84.17	13.32	1	Rosary Magnet	tools/toolitems.bundle
+Hang_06_bank	Geo Small Persistent (5)	36.32	12.65	1	Magnetite Dice	tools/toolitems.bundle
+Hang_06_bank	Geo Small Persistent (5)	36.32	12.65	1	Rosary Magnet	tools/toolitems.bundle
+Hang_06_bank	Geo Small Persistent (6)	77.82	24.26	0	Magnetite Dice	tools/toolitems.bundle
+Hang_06_bank	Geo Small Persistent (6)	77.82	24.26	0	Rosary Magnet	tools/toolitems.bundle
+Hang_06_bank	Geo Small Persistent (4)	42.68	12.26	1	Magnetite Dice	tools/toolitems.bundle
+Hang_06_bank	Geo Small Persistent (4)	42.68	12.26	1	Rosary Magnet	tools/toolitems.bundle
+Hang_06_bank	Geo Small Persistent (3)	41.61	12.26	1	Magnetite Dice	tools/toolitems.bundle
+Hang_06_bank	Geo Small Persistent (3)	41.61	12.26	1	Rosary Magnet	tools/toolitems.bundle
+Hang_06_bank	Geo Small Persistent (11)	73.41	5.23	1	Magnetite Dice	tools/toolitems.bundle
+Hang_06_bank	Geo Small Persistent (11)	73.41	5.23	1	Rosary Magnet	tools/toolitems.bundle
+Hang_06_bank	Geo Small Persistent (10)	74.53	5.23	1	Magnetite Dice	tools/toolitems.bundle
+Hang_06_bank	Geo Small Persistent (10)	74.53	5.23	1	Rosary Magnet	tools/toolitems.bundle
+Hang_06_bank	Geo Small Persistent	84.27	24.26	0	Magnetite Dice	tools/toolitems.bundle
+Hang_06_bank	Geo Small Persistent	84.27	24.26	0	Rosary Magnet	tools/toolitems.bundle
+Hang_06_bank	Geo Small Persistent (7)	78.55	24.26	0	Magnetite Dice	tools/toolitems.bundle
+Hang_06_bank	Geo Small Persistent (7)	78.55	24.26	0	Rosary Magnet	tools/toolitems.bundle
+Hang_06_bank	Rosary Thief	89.29	26.13	0	Thief Charm	tools/toolitems.bundle
+Hang_09	Craft Pickup	71.1	35.71	1	Tool Metal	collectables/collectableitems.bundle
+Hang_09	Craft Pickup	71.1	35.71	1	Cogwork Flier	tools/toolitems.bundle
+Library_01	Flea Rescue CitadelCage	48.4	90.0	1	FleasCollected Target	questsystem/proxies.bundle
+Library_01	Flea Rescue Activation	48.54	88.83	0	FleasCollected Target	questsystem/proxies.bundle
+Library_01	Flea Rescue Activation	48.54	88.83	0	FleasCollected Target	questsystem/proxies.bundle
+Library_01	Flea Rescue CitadelCage	48.4	90.0	1	FleasCollected Target	questsystem/proxies.bundle
+Library_03	City Merchant Scavenge Generic	21.41	32.11	1	City Merchant Stock	shopitems.bundle
+Library_05	Heart Piece	16.84	71.22	0	Heart Piece	collectables/fakecollectables.bundle
+Library_08	Librarian	72.73	33.15	1	Librarian Melody Cylinder	collectables/relics.bundle
+Library_08	Librarian	29.49	11.73	1	Librarian Melody Cylinder	collectables/relics.bundle
+Library_08	Librarian	47.54	27.62	1	Librarian Melody Cylinder	collectables/relics.bundle
+Library_09	Flea Rescue Sleeping	126.79	99.82	1	FleasCollected Target	questsystem/proxies.bundle
+Library_09	Flea Rescue Sleeping	126.79	99.82	1	FleasCollected Target	questsystem/proxies.bundle
+Library_11b	Silk Spool	23.08	7.95	1	Silk Spool	collectables/fakecollectables.bundle
+Library_13	Tormented Trobbio TrapdoorWatch	0.0	0.0	1	Dazzle Bind Upgraded	tools/toolitems.bundle
+Memory_Coral_Tower	Coral King	60.72	554.26	1	Coral Heart	collectables/collectableitems.bundle
+Memory_First_Sinner	Memory Control	0.0	0.0	1	Silk Bomb	tools/toolitems.bundle
+Memory_Red	Memory Control	0.0	0.0	1	Hunter	tools/crestitems.bundle
+Mosstown_01	Geo Small Persistent (2)	126.95	22.25	1	Magnetite Dice	tools/toolitems.bundle
+Mosstown_01	Geo Small Persistent (2)	126.95	22.25	1	Rosary Magnet	tools/toolitems.bundle
+Mosstown_01	Geo Small Persistent (3)	46.56	22.29	1	Magnetite Dice	tools/toolitems.bundle
+Mosstown_01	Geo Small Persistent (3)	46.56	22.29	1	Rosary Magnet	tools/toolitems.bundle
+Mosstown_01	Geo Small Persistent (1)	127.64	22.25	1	Magnetite Dice	tools/toolitems.bundle
+Mosstown_01	Geo Small Persistent (1)	127.64	22.25	1	Rosary Magnet	tools/toolitems.bundle
+Mosstown_01	Geo Small Persistent	128.78	22.25	1	Magnetite Dice	tools/toolitems.bundle
+Mosstown_01	Geo Small Persistent	128.78	22.25	1	Rosary Magnet	tools/toolitems.bundle
+Mosstown_01	Aspid Collector	108.73	13.73	0	FleasCollected Target	questsystem/proxies.bundle
+Mosstown_02	Shrine Weaver Ability	86.94	52.31	1	Thread Sphere	tools/toolitems.bundle
+Mosstown_02	Shrine Weaver Ability	86.94	52.31	1	Silk Charge	tools/toolitems.bundle
+Mosstown_02	Shrine Weaver Ability	86.94	52.31	1	Silk Spear	tools/toolitems.bundle
+Mosstown_02	Aspid Collector (2)	16.66	49.32	0	FleasCollected Target	questsystem/proxies.bundle
+Mosstown_02	Aspid Collector	110.18	37.99	1	FleasCollected Target	questsystem/proxies.bundle
+Mosstown_02c	Hero Burner	46.71	3.53	1	Mosscreep Tool 2	tools/toolitems.bundle
+Mosstown_02c	Hero Burner	46.71	3.53	1	Mosscreep Tool 1	tools/toolitems.bundle
+Mosstown_02c	Moss Creep NPC	45.71	5.67	1	Mosscreep Tool 2	tools/toolitems.bundle
+Mosstown_02c	Moss Creep NPC	45.71	5.67	1	Mosscreep Tool 1	tools/toolitems.bundle
+Mosstown_03	Aspid Collector (3)	28.16	55.67	1	FleasCollected Target	questsystem/proxies.bundle
+Mosstown_03	Aspid Collector (2)	6.71	46.72	1	FleasCollected Target	questsystem/proxies.bundle
+Organ_01	Phantom	77.44	104.24	1	Parry	tools/toolitems.bundle
+Organ_01	Phantom	77.44	104.24	1	Cursed	tools/crestitems.bundle
+Organ_01	Phantom	77.44	104.24	1	Warrior	tools/crestitems.bundle
+Organ_01	Phantom	77.44	104.24	1	Witch	tools/crestitems.bundle
+Peak_01	Geo Small Persistent (1)	85.52	146.21	1	Magnetite Dice	tools/toolitems.bundle
+Peak_01	Geo Small Persistent (1)	85.52	146.21	1	Rosary Magnet	tools/toolitems.bundle
+Peak_01	Geo Small Persistent (2)	84.74	146.21	1	Magnetite Dice	tools/toolitems.bundle
+Peak_01	Geo Small Persistent (2)	84.74	146.21	1	Rosary Magnet	tools/toolitems.bundle
+Peak_01	Geo Small Persistent (3)	82.59	146.21	1	Magnetite Dice	tools/toolitems.bundle
+Peak_01	Geo Small Persistent (3)	82.59	146.21	1	Rosary Magnet	tools/toolitems.bundle
+Peak_01	Geo Small Persistent	87.73	146.21	1	Magnetite Dice	tools/toolitems.bundle
+Peak_01	Geo Small Persistent	87.73	146.21	1	Rosary Magnet	tools/toolitems.bundle
+Peak_01	Silk Spool	84.44	192.71	1	Silk Spool	collectables/fakecollectables.bundle
+Peak_04c	Heart Piece	67.63	27.43	1	Heart Piece	collectables/fakecollectables.bundle
+Peak_05c	Flea Rescue Activation	246.66	115.87	0	FleasCollected Target	questsystem/proxies.bundle
+Peak_05c	Flea Rescue Activation	246.66	115.87	0	FleasCollected Target	questsystem/proxies.bundle
+Peak_06	Heart Piece	28.12	226.3	1	Heart Piece	collectables/fakecollectables.bundle
+Peak_12	Webshot Scene	18.08	7.21	1	Tool Metal	collectables/collectableitems.bundle
+Peak_12	Webshot Scene	18.08	7.21	1	WebShot Weaver	tools/toolitems.bundle
+Room_Forge	Forge Daughter	114.19	34.54	1	Forgedaughter Stock	shopitems.bundle
+Room_Forge	Forge Daughter	114.19	34.54	1	Tool Metal	collectables/collectableitems.bundle
+Room_Witch	Wood Witch	16.78	8.36	1	Poison Pouch	tools/toolitems.bundle
+Shadow_10	Flea Rescue Branches	79.64	42.24	1	FleasCollected Target	questsystem/proxies.bundle
+Shadow_10	Flea Rescue Branches	79.64	42.24	1	FleasCollected Target	questsystem/proxies.bundle
+Shadow_10	Flea Rescue Activation	80.73	42.28	0	FleasCollected Target	questsystem/proxies.bundle
+Shadow_10	Flea Rescue Activation	80.73	42.28	0	FleasCollected Target	questsystem/proxies.bundle
+Shadow_13	Heart Piece	309.27	63.56	1	Heart Piece	collectables/fakecollectables.bundle
+Shadow_18	Swamp Shaman	68.71	-9.34	1	Weighted Anklet	tools/toolitems.bundle
+Shadow_18	Swamp Shaman	68.71	-9.34	1	Poison Pouch	tools/toolitems.bundle
+Shadow_18	Swallow Damager	68.71	-9.34	0	Pimpilo	tools/toolitems.bundle
+Shadow_21	Slab Fly Large Cage	99.12	13.17	1	Shakra Ring	tools/toolitems.bundle
+Shadow_28	Rosary Thief (2)	41.46	21.58	0	Thief Charm	tools/toolitems.bundle
+Shadow_28	Rosary Thief	31.97	21.58	0	Thief Charm	tools/toolitems.bundle
+Shadow_28	Rosary Thief	24.21	21.58	0	Thief Charm	tools/toolitems.bundle
+Shadow_28	Flea Rescue Scared	30.76	21.72	0	FleasCollected Target	questsystem/proxies.bundle
+Shadow_28	Rosary Thief Crowd	35.12	20.43	0	Thief Charm	tools/toolitems.bundle
+Shadow_28	Flea Rescue Scared	30.76	21.72	0	FleasCollected Target	questsystem/proxies.bundle
+Shellgrave	Geo Small Persistent	55.48	9.29	1	Magnetite Dice	tools/toolitems.bundle
+Shellgrave	Geo Small Persistent	55.48	9.29	1	Rosary Magnet	tools/toolitems.bundle
+Shellgrave	Geo Small Persistent (1)	57.58	9.29	1	Magnetite Dice	tools/toolitems.bundle
+Shellgrave	Geo Small Persistent (1)	57.58	9.29	1	Rosary Magnet	tools/toolitems.bundle
+Shellwood_01	Pilgrim Fisher NPC Walker	109.5	-20.4	1	Linecaster	tools/toolitems.bundle
+Shellwood_03	Flea Rescue Branches	24.21	49.01	1	FleasCollected Target	questsystem/proxies.bundle
+Shellwood_03	Flea Rescue Branches	24.21	49.01	1	FleasCollected Target	questsystem/proxies.bundle
+Shellwood_03	Flea Rescue Activation	25.3	49.08	0	FleasCollected Target	questsystem/proxies.bundle
+Shellwood_03	Flea Rescue Activation	25.3	49.08	0	FleasCollected Target	questsystem/proxies.bundle
+Shellwood_10	Shrine Weaver Ability	40.59	79.24	1	Thread Sphere	tools/toolitems.bundle
+Shellwood_10	Shrine Weaver Ability	40.59	79.24	1	Silk Charge	tools/toolitems.bundle
+Shellwood_10	Shrine Weaver Ability	40.59	79.24	1	Silk Spear	tools/toolitems.bundle
+Shellwood_11	Geo Small Persistent (1)	60.66	20.27	1	Magnetite Dice	tools/toolitems.bundle
+Shellwood_11	Geo Small Persistent (1)	60.66	20.27	1	Rosary Magnet	tools/toolitems.bundle
+Shellwood_11	Geo Small Persistent	59.59	20.27	1	Magnetite Dice	tools/toolitems.bundle
+Shellwood_11	Geo Small Persistent	59.59	20.27	1	Rosary Magnet	tools/toolitems.bundle
+Shellwood_14	Heart Piece	127.89	12.67	1	Heart Piece	collectables/fakecollectables.bundle
+Shellwood_25b	door_curseSequenceEnd	20.18	5.41	1	Cursed	tools/crestitems.bundle
+Slab_03	Thief NPC Slab Hopaway 2	24.22	174.59	0	Cloakless	tools/crestitems.bundle
+Slab_03	Audio Loop Slab_16 flies distant	-12.11	247.33	1	Cloakless	tools/crestitems.bundle
+Slab_06	Geo Small Persistent	88.8	26.27	1	Magnetite Dice	tools/toolitems.bundle
+Slab_06	Geo Small Persistent	88.8	26.27	1	Rosary Magnet	tools/toolitems.bundle
+Slab_06	Flea Rescue Sleeping	84.49	28.08	1	FleasCollected Target	questsystem/proxies.bundle
+Slab_06	Flea Rescue Sleeping	84.49	28.08	1	FleasCollected Target	questsystem/proxies.bundle
+Slab_07	Rosary Thief (2)	38.1	28.68	1	Thief Charm	tools/toolitems.bundle
+Slab_07	Rosary Thief	51.12	28.66	1	Thief Charm	tools/toolitems.bundle
+Slab_10b	Shrine First Weaver NPC	38.49	9.52	0	Thread Sphere	tools/toolitems.bundle
+Slab_10b	Shrine First Weaver NPC	38.49	9.52	0	Silk Bomb	tools/toolitems.bundle
+Slab_10b	Shrine First Weaver NPC	38.49	9.52	0	Silk Charge	tools/toolitems.bundle
+Slab_10b	Shrine First Weaver NPC	38.49	9.52	0	Silk Spear	tools/toolitems.bundle
+Slab_14	Thief NPC Slab Hopaway	85.75	3.61	1	Cloakless	tools/crestitems.bundle
+Slab_16	Event Control	0.0	0.0	1	Cloakless	tools/crestitems.bundle
+Slab_16	Start Inspect	25.46	30.02	1	Cloakless	tools/crestitems.bundle
+Slab_16	Audio Loop Slab_16 flies distant	79.54	21.25	1	Cloakless	tools/crestitems.bundle
+Slab_17	Heart Piece	19.24	69.74	0	Heart Piece	collectables/fakecollectables.bundle
+Slab_20	Thief NPC Slab Saferoom	27.96	9.45	1	Cloakless	tools/crestitems.bundle
+Slab_22	Music Control	0.0	0.0	1	Cloakless	tools/crestitems.bundle
+Slab_Cell	Flea Slab Cage	53.52	12.58	1	FleasCollected Target	questsystem/proxies.bundle
+Slab_Cell	Flea Rescue Activation	53.51	8.31	0	FleasCollected Target	questsystem/proxies.bundle
+Slab_Cell	Flea Rescue Activation	53.51	8.31	0	FleasCollected Target	questsystem/proxies.bundle
+Song_01b	Geo Small Persistent (1)	14.19	3.24	1	Magnetite Dice	tools/toolitems.bundle
+Song_01b	Geo Small Persistent (1)	14.19	3.24	1	Rosary Magnet	tools/toolitems.bundle
+Song_01b	Geo Small Persistent	13.46	3.2	1	Magnetite Dice	tools/toolitems.bundle
+Song_01b	Geo Small Persistent	13.46	3.2	1	Rosary Magnet	tools/toolitems.bundle
+Song_01b	Geo Med Persistent	15.51	3.3	1	Magnetite Dice	tools/toolitems.bundle
+Song_01b	Geo Med Persistent	15.51	3.3	1	Rosary Magnet	tools/toolitems.bundle
+Song_07	Geo Small Persistent	5.06	4.25	1	Magnetite Dice	tools/toolitems.bundle
+Song_07	Geo Small Persistent	5.06	4.25	1	Rosary Magnet	tools/toolitems.bundle
+Song_07	Geo Med Persistent	5.85	4.33	1	Magnetite Dice	tools/toolitems.bundle
+Song_07	Geo Med Persistent	5.85	4.33	1	Rosary Magnet	tools/toolitems.bundle
+Song_09	Heart Piece	41.56	43.85	1	Heart Piece	collectables/fakecollectables.bundle
+Song_11	Flea Rescue Sleeping	50.28	164.15	1	FleasCollected Target	questsystem/proxies.bundle
+Song_11	Flea Rescue Sleeping	50.28	164.15	1	FleasCollected Target	questsystem/proxies.bundle
+Song_14	Flea Rescue CitadelCage	61.6	10.01	1	FleasCollected Target	questsystem/proxies.bundle
+Song_14	Flea Rescue Activation	61.74	8.84	0	FleasCollected Target	questsystem/proxies.bundle
+Song_14	Flea Rescue Activation	61.74	8.84	0	FleasCollected Target	questsystem/proxies.bundle
+Song_14	Flea Rescue CitadelCage	61.6	10.01	1	FleasCollected Target	questsystem/proxies.bundle
+Song_19_entrance	Silk Spool	21.12	94.9	1	Silk Spool	collectables/fakecollectables.bundle
+Song_24	Rosary Thief	41.43	17.57	0	Thief Charm	tools/toolitems.bundle
+Song_24	Rosary Thief (1)	45.43	17.57	0	Thief Charm	tools/toolitems.bundle
+Song_Enclave	Enclave Caretaker	59.92	7.64	0	Snare Soul Churchkeeper	collectables/collectableitems.bundle
+Song_Enclave	Enclave Caretaker	59.92	7.64	0	Snare Soul Swamp Bug	collectables/collectableitems.bundle
+Song_Enclave	Enclave Caretaker	59.92	7.64	0	Snare Soul Bell Hermit	collectables/collectableitems.bundle
+Song_Enclave	Enclave Caretaker	59.92	7.64	0	Silk Snare	tools/toolitems.bundle
+Song_Enclave	City Merchant Enclave	78.99	8.14	0	City Merchant Stock	shopitems.bundle
+Song_Enclave	City Merchant Enclave	101.47	7.59	0	City Merchant Stock	shopitems.bundle
+Song_Tower_01	Silk Heart	54.61	106.97	0	Silk Heart	collectables/fakecollectables.bundle
+Tut_04	Snail Shamans Set	47.96	6.74	0	Flower Heart	collectables/collectableitems.bundle
+Tut_04	Snail Shamans Set	47.96	6.74	0	Coral Heart	collectables/collectableitems.bundle
+Tut_04	Snail Shamans Set	47.96	6.74	0	Hunter Heart	collectables/collectableitems.bundle
+Tut_04	Snail Shamans Set	47.96	6.74	0	Spell	tools/crestitems.bundle
+Tut_04	Snail Shamans Set	47.96	6.74	0	Clover Heart	collectables/collectableitems.bundle
+Tut_04	Crest Get Shrine	47.37	6.24	0	Seafarer	tools/crestitems.bundle
+Tut_04	Crest Get Shrine	47.37	6.24	0	Hunter_v3	tools/crestitems.bundle
+Tut_04	Crest Get Shrine	47.37	6.24	0	Witch	tools/crestitems.bundle
+Tut_04	Crest Get Shrine	47.37	6.24	0	Toolmaster	tools/crestitems.bundle
+Tut_04	Crest Get Shrine	47.37	6.24	0	Warrior	tools/crestitems.bundle
+Tut_04	Crest Get Shrine	47.37	6.24	0	Spell	tools/crestitems.bundle
+Tut_04	Crest Get Shrine	47.37	6.24	0	Reaper	tools/crestitems.bundle
+Tut_04	Crest Get Shrine	47.37	6.24	0	Wanderer	tools/crestitems.bundle
+Tut_04	Crest Get Shrine	47.37	6.24	0	Seafarer_v2	tools/crestitems.bundle
+Tut_05	Memory Control	0.0	0.0	0	Toolmaster	tools/crestitems.bundle
+Tut_05	Memory Control	0.0	0.0	0	Warrior	tools/crestitems.bundle
+Tut_05	Memory Control	0.0	0.0	0	Spell	tools/crestitems.bundle
+Tut_05	Memory Control	0.0	0.0	0	Reaper	tools/crestitems.bundle
+Tut_05	Memory Control	0.0	0.0	0	Wanderer	tools/crestitems.bundle
+Tut_05	Memory Control	0.0	0.0	0	Cursed	tools/crestitems.bundle
+Tut_05	Music Control	253.72	118.77	1	Spell	tools/crestitems.bundle
+Tut_05	Crest Get Shrine	283.69	58.4	1	Seafarer	tools/crestitems.bundle
+Tut_05	Crest Get Shrine	283.69	58.4	1	Hunter_v3	tools/crestitems.bundle
+Tut_05	Crest Get Shrine	283.69	58.4	1	Witch	tools/crestitems.bundle
+Tut_05	Crest Get Shrine	283.69	58.4	1	Toolmaster	tools/crestitems.bundle
+Tut_05	Crest Get Shrine	283.69	58.4	1	Warrior	tools/crestitems.bundle
+Tut_05	Crest Get Shrine	283.69	58.4	1	Spell	tools/crestitems.bundle
+Tut_05	Crest Get Shrine	283.69	58.4	1	Reaper	tools/crestitems.bundle
+Tut_05	Crest Get Shrine	283.69	58.4	1	Wanderer	tools/crestitems.bundle
+Tut_05	Crest Get Shrine	283.69	58.4	1	Seafarer_v2	tools/crestitems.bundle
+Under_10	Silk Spool	22.22	9.43	1	Silk Spool	collectables/fakecollectables.bundle
+Under_16	Geo Small Persistent (2)	30.97	27.22	1	Magnetite Dice	tools/toolitems.bundle
+Under_16	Geo Small Persistent (2)	30.97	27.22	1	Rosary Magnet	tools/toolitems.bundle
+Under_16	Geo Small Persistent	32.56	27.22	1	Magnetite Dice	tools/toolitems.bundle
+Under_16	Geo Small Persistent	32.56	27.22	1	Rosary Magnet	tools/toolitems.bundle
+Under_17	Architect NPC	76.82	27.17	1	Toolmaster	tools/crestitems.bundle
+Under_17	Architect NPC	76.82	27.17	1	Cogwork Saw	tools/toolitems.bundle
+Under_17	Architect NPC	76.82	27.17	1	Brolly Spike	tools/toolitems.bundle
+Under_17	Architect NPC	76.82	27.17	1	Scuttlebrace	tools/toolitems.bundle
+Under_17	Architect NPC	76.82	27.17	1	Cog Heart Pieces	collectables/collectableitems.bundle
+Under_17	Architect NPC	76.82	27.17	1	Architect Stock	shopitems.bundle
+Under_17	Architect Shrine Door	26.29	36.08	1	Toolmaster	tools/crestitems.bundle
+Under_18	Shrine Weaver Ability	26.35	13.23	1	Thread Sphere	tools/toolitems.bundle
+Under_18	Shrine Weaver Ability	26.35	13.23	1	Silk Charge	tools/toolitems.bundle
+Under_18	Shrine Weaver Ability	26.35	13.23	1	Silk Spear	tools/toolitems.bundle
+Under_20	Music Control	9.03	37.17	1	Toolmaster	tools/crestitems.bundle
+Under_20	Crest Get Shrine	30.52	10.19	1	Seafarer	tools/crestitems.bundle
+Under_20	Crest Get Shrine	30.52	10.19	1	Hunter_v3	tools/crestitems.bundle
+Under_20	Crest Get Shrine	30.52	10.19	1	Witch	tools/crestitems.bundle
+Under_20	Crest Get Shrine	30.52	10.19	1	Toolmaster	tools/crestitems.bundle
+Under_20	Crest Get Shrine	30.52	10.19	1	Warrior	tools/crestitems.bundle
+Under_20	Crest Get Shrine	30.52	10.19	1	Spell	tools/crestitems.bundle
+Under_20	Crest Get Shrine	30.52	10.19	1	Reaper	tools/crestitems.bundle
+Under_20	Crest Get Shrine	30.52	10.19	1	Wanderer	tools/crestitems.bundle
+Under_20	Crest Get Shrine	30.52	10.19	1	Seafarer_v2	tools/crestitems.bundle
+Under_21	Flea Rescue Barrel	9.34	15.69	1	FleasCollected Target	questsystem/proxies.bundle
+Under_21	Flea Rescue Activation	9.34	16.11	0	FleasCollected Target	questsystem/proxies.bundle
+Under_21	Flea Rescue Activation	9.34	16.11	0	FleasCollected Target	questsystem/proxies.bundle
+Under_21	Flea Rescue Barrel	9.34	15.69	1	FleasCollected Target	questsystem/proxies.bundle
+Under_23	Flea Rescue Barrel	18.23	23.4	1	FleasCollected Target	questsystem/proxies.bundle
+Under_23	Flea Rescue Activation	18.23	23.82	0	FleasCollected Target	questsystem/proxies.bundle
+Under_23	Flea Rescue Activation	18.23	23.82	0	FleasCollected Target	questsystem/proxies.bundle
+Under_23	Flea Rescue Barrel	18.23	23.4	1	FleasCollected Target	questsystem/proxies.bundle
+Ward_01	Silk Spool	28.7	7.39	1	Silk Spool	collectables/fakecollectables.bundle
+Ward_02	Silk Heart	50.76	14.0	0	Silk Heart	collectables/fakecollectables.bundle
+Weave_05b	Heart Piece	159.07	28.71	1	Heart Piece	collectables/fakecollectables.bundle
+Weave_10	Crest Upgrade Shrine	79.11	10.93	1	Silk Snare	tools/toolitems.bundle
+Weave_10	Crest Upgrade Shrine	79.11	10.93	1	Cursed	tools/crestitems.bundle
+Weave_10	Crest Upgrade Shrine	79.11	10.93	1	Hunter_v2	tools/crestitems.bundle
+Weave_10	Crest Upgrade Shrine	79.11	10.93	1	Hunter_v3	tools/crestitems.bundle
+Weave_11	Silk Spool	13.3	15.09	1	Silk Spool	collectables/fakecollectables.bundle
+Wisp_02	Wisp Flame Lantern (1)	117.4	29.78	1	Wisp Lantern	tools/toolitems.bundle
+Wisp_02	Wisp Flame Lantern (1)	117.4	29.78	1	Witch	tools/crestitems.bundle
+Wisp_02	Wisp Flame Lantern (1)	117.4	29.78	1	Toolmaster	tools/crestitems.bundle
+Wisp_02	Wisp Flame Lantern (1)	117.4	29.78	1	Warrior	tools/crestitems.bundle
+Wisp_02	Wisp Flame Lantern (1)	117.4	29.78	1	Spell	tools/crestitems.bundle
+Wisp_02	Wisp Flame Lantern (1)	117.4	29.78	1	Reaper	tools/crestitems.bundle
+Wisp_02	Wisp Flame Lantern (1)	117.4	29.78	1	Cursed	tools/crestitems.bundle
+Wisp_02	Wisp Flame Lantern	118.76	20.54	1	Wisp Lantern	tools/toolitems.bundle
+Wisp_02	Wisp Flame Lantern	118.76	20.54	1	Witch	tools/crestitems.bundle
+Wisp_02	Wisp Flame Lantern	118.76	20.54	1	Toolmaster	tools/crestitems.bundle
+Wisp_02	Wisp Flame Lantern	118.76	20.54	1	Warrior	tools/crestitems.bundle
+Wisp_02	Wisp Flame Lantern	118.76	20.54	1	Spell	tools/crestitems.bundle
+Wisp_02	Wisp Flame Lantern	118.76	20.54	1	Reaper	tools/crestitems.bundle
+Wisp_02	Wisp Flame Lantern	118.76	20.54	1	Cursed	tools/crestitems.bundle
+Wisp_06	Craft Pickup	20.02	4.46	1	Tool Metal	collectables/collectableitems.bundle
+Wisp_06	Craft Pickup	20.02	4.46	1	Pimpilo	tools/toolitems.bundle
+Wisp_07	Wisp Flame Lantern (2)	180.92	24.29	1	Wisp Lantern	tools/toolitems.bundle
+Wisp_07	Wisp Flame Lantern (2)	180.92	24.29	1	Witch	tools/crestitems.bundle
+Wisp_07	Wisp Flame Lantern (2)	180.92	24.29	1	Toolmaster	tools/crestitems.bundle
+Wisp_07	Wisp Flame Lantern (2)	180.92	24.29	1	Warrior	tools/crestitems.bundle
+Wisp_07	Wisp Flame Lantern (2)	180.92	24.29	1	Spell	tools/crestitems.bundle
+Wisp_07	Wisp Flame Lantern (2)	180.92	24.29	1	Reaper	tools/crestitems.bundle
+Wisp_07	Wisp Flame Lantern (2)	180.92	24.29	1	Cursed	tools/crestitems.bundle
+Wisp_07	Wisp Flame Lantern (1)	161.05	25.38	0	Wisp Lantern	tools/toolitems.bundle
+Wisp_07	Wisp Flame Lantern (1)	161.05	25.38	0	Witch	tools/crestitems.bundle
+Wisp_07	Wisp Flame Lantern (1)	161.05	25.38	0	Toolmaster	tools/crestitems.bundle
+Wisp_07	Wisp Flame Lantern (1)	161.05	25.38	0	Warrior	tools/crestitems.bundle
+Wisp_07	Wisp Flame Lantern (1)	161.05	25.38	0	Spell	tools/crestitems.bundle
+Wisp_07	Wisp Flame Lantern (1)	161.05	25.38	0	Reaper	tools/crestitems.bundle
+Wisp_07	Wisp Flame Lantern (1)	161.05	25.38	0	Cursed	tools/crestitems.bundle
+Wisp_07	Heart Piece	251.41	24.9	1	Heart Piece	collectables/fakecollectables.bundle
+Wisp_08	Wisp Flame Lantern	15.97	60.28	1	Wisp Lantern	tools/toolitems.bundle
+Wisp_08	Wisp Flame Lantern	15.97	60.28	1	Witch	tools/crestitems.bundle
+Wisp_08	Wisp Flame Lantern	15.97	60.28	1	Toolmaster	tools/crestitems.bundle
+Wisp_08	Wisp Flame Lantern	15.97	60.28	1	Warrior	tools/crestitems.bundle
+Wisp_08	Wisp Flame Lantern	15.97	60.28	1	Spell	tools/crestitems.bundle
+Wisp_08	Wisp Flame Lantern	15.97	60.28	1	Reaper	tools/crestitems.bundle
+Wisp_08	Wisp Flame Lantern	15.97	60.28	1	Cursed	tools/crestitems.bundle
+Wisp_08	Wisp Flame Lantern (1)	12.17	26.81	1	Wisp Lantern	tools/toolitems.bundle
+Wisp_08	Wisp Flame Lantern (1)	12.17	26.81	1	Witch	tools/crestitems.bundle
+Wisp_08	Wisp Flame Lantern (1)	12.17	26.81	1	Toolmaster	tools/crestitems.bundle
+Wisp_08	Wisp Flame Lantern (1)	12.17	26.81	1	Warrior	tools/crestitems.bundle
+Wisp_08	Wisp Flame Lantern (1)	12.17	26.81	1	Spell	tools/crestitems.bundle
+Wisp_08	Wisp Flame Lantern (1)	12.17	26.81	1	Reaper	tools/crestitems.bundle
+Wisp_08	Wisp Flame Lantern (1)	12.17	26.81	1	Cursed	tools/crestitems.bundle
+Wisp_08	Wisp Flame Lantern (2)	18.56	100.37	1	Wisp Lantern	tools/toolitems.bundle
+Wisp_08	Wisp Flame Lantern (2)	18.56	100.37	1	Witch	tools/crestitems.bundle
+Wisp_08	Wisp Flame Lantern (2)	18.56	100.37	1	Toolmaster	tools/crestitems.bundle
+Wisp_08	Wisp Flame Lantern (2)	18.56	100.37	1	Warrior	tools/crestitems.bundle
+Wisp_08	Wisp Flame Lantern (2)	18.56	100.37	1	Spell	tools/crestitems.bundle
+Wisp_08	Wisp Flame Lantern (2)	18.56	100.37	1	Reaper	tools/crestitems.bundle
+Wisp_08	Wisp Flame Lantern (2)	18.56	100.37	1	Cursed	tools/crestitems.bundle

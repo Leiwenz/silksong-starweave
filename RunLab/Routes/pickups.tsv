@@ -1,0 +1,244 @@
+scene	object	x	y	enabledAtLoad	item	asset	parents
+Abandoned_town	Collectable Item Pickup	359.31	6.25	0	Memento Surface	collectables/collectableitems.bundle	
+Abandoned_town	Collectable Item Pickup	357.2	6.2	1	Memento Surface	collectables/collectableitems.bundle	Memory Group/abandoned_town_memento_dropper/collectable item fall
+Abyss_04	Collectable Item Pickup	98.24	50.34	1	Ancient Egg Abyss Middle	collectables/relics.bundle	
+Abyss_08	Collectable Item Pickup	157.55	90.54	1	Farsight	collectables/collectableitems.bundle	
+Abyss_12	Get Map Inspect	13.94	26.83	1	Abyss Map	collectables/fakecollectables.bundle	weaver_harp_sign_map
+Ant_04_left	Collectable Item Pickup	85.02	26.99	0	Rosary_Set_Medium	collectables/collectableitems.bundle	ant_item_string/Item Holder
+Ant_08	Collectable Item Pickup	44.85	24.93	0	Vintage Nectar	collectables/collectableitems.bundle	Battle Scene/End Scene
+Ant_20	Collectable Item Pickup	147.39	13.79	0	Crest Socket Unlocker	collectables/collectableitems.bundle	Enemy Break Cage (2)/Corpse
+Ant_21	Collectable Item Pickup	44.78	76.93	0	Curve Claws	tools/toolitems.bundle	ant_item_string/Item Holder
+Ant_Merchant	Collectable Item Pickup	20.9	15.19	0	Fractured Mask	tools/toolitems.bundle	_NPCs/Ant Merchant States/Ant Merchant Dead
+Ant_Queen	Collectable Item Pickup	32.82	20.17	0	Hunter Heart	collectables/collectableitems.bundle	Memory Group/gone
+Aqueduct_01	Collectable Item Pickup	256.19	14.67	1	Rosary_Set_Frayed	collectables/collectableitems.bundle	
+Aqueduct_04	Collectable Item Pickup Slab Key	7.37	38.67	0	Slab Key C	collectables/fakecollectables.bundle	Breakable_cage
+Aqueduct_05	Collectable Item Pickup - Tool Metal	326.85	17.69	0	Tool Metal	collectables/collectableitems.bundle	tool_metal_deposit scene/tool_metal_deposit
+Aqueduct_05_festival	Collectable Item Pickup Reward 2	152.78	16.24	0	Rosary_Set_Medium	collectables/collectableitems.bundle	Caravan_States/Flea Festival Outro/Flea Festival Pinata/Item Reward 2
+Aqueduct_05_festival	Collectable Item Pickup Reward 1	154.04	15.98	0	Rosary_Set_Small	collectables/collectableitems.bundle	Caravan_States/Flea Festival Outro/Flea Festival Pinata/Item Reward 1
+Aqueduct_05_festival	Collectable Item Pickup Reward 3	153.11	15.32	0	Pale_Oil	collectables/collectableitems.bundle	Caravan_States/Flea Festival Outro/Flea Festival Pinata/Item Reward Final
+Aqueduct_05_festival	Collectable Item Pickup Reward 1	154.04	15.98	0	Rosary_Set_Small	collectables/collectableitems.bundle	Caravan_States/Flea Festival/Flea Festival Pinata Inert/Item Reward 1
+Aqueduct_05_festival	Collectable Item Pickup Reward 1	154.04	15.98	0	Rosary_Set_Small	collectables/collectableitems.bundle	Caravan_States/Flea_Festival_Intro/Flea Festival Pinata Inert/Item Reward 1
+Aqueduct_05_festival	Collectable Item Pickup Reward 2	152.78	16.24	0	Rosary_Set_Medium	collectables/collectableitems.bundle	Caravan_States/Flea Festival/Flea Festival Pinata Inert/Item Reward 2
+Aqueduct_05_festival	Collectable Item Pickup Reward 2	152.78	16.24	0	Rosary_Set_Medium	collectables/collectableitems.bundle	Caravan_States/Flea_Festival_Intro/Flea Festival Pinata Inert/Item Reward 2
+Aqueduct_05_festival	Collectable Item Pickup Reward 3	153.11	15.32	0	Pale_Oil	collectables/collectableitems.bundle	Caravan_States/Flea Festival/Flea Festival Pinata Inert/Item Reward Final
+Aqueduct_05_festival	Collectable Item Pickup Reward 3	153.11	15.32	0	Pale_Oil	collectables/collectableitems.bundle	Caravan_States/Flea_Festival_Intro/Flea Festival Pinata Inert/Item Reward Final
+Aqueduct_06	Collectable Item Pickup	126.24	8.43	1	Maggot Charm	tools/toolitems.bundle	
+Aqueduct_07	Aqueduct Map Inspect	28.93	28.98	1	Aqueduct Map	collectables/fakecollectables.bundle	
+Arborium_05	Collectable Item Pickup	3.95	7.27	1	Crest Socket Unlocker	collectables/collectableitems.bundle	
+Arborium_07	Collectable Item Pickup Materium	103.38	11.11	1	Materium	collectables/collectableitems.bundle	
+Arborium_07	Collectable Item Pickup Battle	154.27	10.54	0	Lightning Rod	tools/toolitems.bundle	Battle Scene/End Scene
+Arborium_10	Collectable Item Pickup	17.81	5.7	1	Cog Heart Pieces	collectables/collectableitems.bundle	Music Box Sequence - EDITED/music_box_reward_pillar/Collectable Holder
+Arborium_11	Collectable Item Pickup	211.22	10.27	1	Shard Pouch	collectables/collectableitems.bundle	
+Aspid_01	Collectable Item Pickup (2)	63.31	65.26	1	Seal Chit Aspid_01	collectables/relics.bundle	
+Bay_02	Collectable Item Pickup Egg (4)	75.62	9.24	1	Bay Gull Egg	collectables/collectableitems.bundle	
+Bay_02	Collectable Item Pickup Egg (1)	108.45	63.55	1	Bay Gull Egg	collectables/collectableitems.bundle	
+Bay_02	Collectable Item Pickup Egg	16.02	135.99	1	Bay Gull Egg	collectables/collectableitems.bundle	
+Bay_02	Collectable Item Pickup Egg (3)	172.91	172.74	1	Bay Gull Egg	collectables/collectableitems.bundle	
+Bay_02	Collectable Item Pickup Egg (2)	127.92	131.68	1	Bay Gull Egg	collectables/collectableitems.bundle	barncale_net_mini (1)/Art Parent/Art/plat/Tilt Art
+Bay_02	Collectable Item Pickup Egg (5)	168.34	173.3	1	Bay Gull Egg	collectables/collectableitems.bundle	
+Bay_02	Collectable Item Pickup	25.1	42.26	1	Rosary_Set_Medium	collectables/collectableitems.bundle	
+Bay_06	Collectable Item Pickup	40.56	78.21	1	Fishing Hook	collectables/collectableitems.bundle	
+Bay_Cave_05	Collectable Item Pickup	59.11	59.37	1	Rosary_Set_Huge_Pearl	collectables/collectableitems.bundle	
+Bay_Cave_07	Collectable Item Pickup Snag	41.48	65.25	0	Psalm Cylinder Bay Kelp Caves	collectables/relics.bundle	Linecaster Snaggable Pickup
+Bay_Cave_08	Bay Kelp Cave Map Inspect	37.86	17.13	1	Bay Kelp Cave Map	collectables/fakecollectables.bundle	Map Battle Scene
+Bay_Cave_10	Pickup Return	52.79	11.45	0	Deep Pearl	tools/toolitems.bundle	Boss Scene
+Bay_Cave_11	Collectable Item Pickup Return	170.37	51.79	1	Bay Wayfinder Stone	collectables/collectableitems.bundle	Battle Return Scene
+Bay_Fort_07	Collectable Item Pickup	6.63	10.28	0	Crest Socket Unlocker	collectables/collectableitems.bundle	Armada Vehicles/Departed
+Bay_Fort_07	Collectable Item Pickup	104.6	55.22	1	Bone Record Bay Fort	collectables/relics.bundle	
+Bay_Fort_10	Collectable Item Pickup	75.77	119.27	1	Shard Pouch	collectables/collectableitems.bundle	
+Bay_Fort_11	Collectable Item Pickup	127.14	26.29	1	Dustpilo	tools/toolitems.bundle	
+Bay_Fort_11	Inspect	14.31	22.22	1	Bay Fort Map	collectables/fakecollectables.bundle	Bay Hanging Map Inspect Variant
+Bay_Fort_Sub	Collectable Item Pickup	12.51	7.2	1	Crest Socket Unlocker	collectables/collectableitems.bundle	
+Bay_Island	Collectable Item Pickup	270.76	29.38	1	Rosary_Set_Small	collectables/collectableitems.bundle	
+Bay_Island_Clam	Collectable Item Pickup	430.1	6.79	1	Fishing Hook	collectables/collectableitems.bundle	
+Bay_Island_Lab	Collectable Item Pickup	30.73	6.6	1	Bay Island Lab Key	collectables/collectableitems.bundle	
+Bay_Island_Lab	Inspect	27.94	17.61	1	Blue Island Map	collectables/fakecollectables.bundle	Map Inspect
+Bay_Island_Pillars	Collectable Item Pickup	110.42	175.09	1	Giant Gull Remains	collectables/collectableitems.bundle	Boss Scene
+Bay_Island_Test	Collectable Item Pickup Fishing Hook	301.42	9.41	1	Fishing Hook	collectables/collectableitems.bundle	
+Bay_Island_Test	Collectable Item Pickup	517.06	25.99	0	Shard Pouch	collectables/collectableitems.bundle	ant_item_string/Item Holder
+Bay_Island_Test	Collectable Item Pickup Brig Key	704.64	8.43	0	Fort Cell Key	collectables/collectableitems.bundle	airship states/present/End Scene
+Bay_Island_Twins	Collectable Item Pickup	193.15	47.95	1	Fishing Hook	collectables/collectableitems.bundle	
+Bay_Mansion	Collectable Item Pickup	355.71	98.97	1	Rosary_Set_Large	collectables/collectableitems.bundle	
+Bay_Mansion_Basement	Collectable Item Pickup	113.41	19.73	1	Seal Chit Bay Mansion Basement	collectables/relics.bundle	
+Bay_Mansion_Interior_top	Collectable Item Pickup (1)	410.44	84.73	1	Mansion Locket	collectables/fakecollectables.bundle	Lure Collectables
+Bay_Mansion_Interior_top	Collectable Item Pickup (2) No Plasmium	410.44	84.73	1	Mansion Locket	collectables/fakecollectables.bundle	Lure Collectables
+Bay_Ship_01	Map Inspect	252.67	116.47	0	BayGalleonMap	collectables/fakecollectables.bundle	Scene Control/Initial/map_collectable
+Bay_Ship_01	Map Inspect	252.67	116.47	0	BayGalleonMap	collectables/fakecollectables.bundle	Base/map_collectable
+Bay_Ship_06	Map Inspect	252.67	116.47	1	BayGalleonMap	collectables/fakecollectables.bundle	map_collectable
+Bay_Ship_08	Map Inspect	252.67	116.47	0	BayGalleonMap	collectables/fakecollectables.bundle	Scene Control/Initial/map_collectable
+Bellshrine_Coral	Collectable Item Pickup	28.32	16.54	1	Simple Key	collectables/collectableitems.bundle	
+Belltown	Collectable Item Pickup	59.17	66.17	1	Crest Socket Unlocker	collectables/collectableitems.bundle	
+Belltown_04	Collectable Item Pickup Child	70.18	21.13	1	Shiny Bell Goomba	questsystem/quests.bundle	Quest Bell Dropper/Drop Bell/Silver
+Belltown_04	Collectable Item Pickup Child	65.14	9.26	1	Shiny Bell Goomba	questsystem/quests.bundle	Quest Bell Dropper (1)/Drop Bell/Silver
+Belltown_04	Collectable Item Pickup Child	64.95	66.91	1	Shiny Bell Goomba	questsystem/quests.bundle	Quest Bell Dropper (4)/Drop Bell/Silver
+Belltown_04	Collectable Item Pickup Child	31.73	31.75	1	Shiny Bell Goomba	questsystem/quests.bundle	Quest Bell Dropper (2)/Drop Bell/Silver
+Belltown_04	Collectable Item Pickup Child	74.19	49.69	1	Shiny Bell Goomba	questsystem/quests.bundle	Quest Bell Dropper (3)/Drop Bell/Silver
+Belltown_04	Collectable Item Pickup Child	13.37	75.72	1	Shiny Bell Goomba	questsystem/quests.bundle	Quest Bell Dropper (6)/Drop Bell/Silver
+Belltown_04	Collectable Item Pickup Child	18.66	90.22	1	Shiny Bell Goomba	questsystem/quests.bundle	Quest Bell Dropper (5)/Drop Bell/Silver
+Belltown_08	Lantern Item	54.55	11.31	0	Wisp Lantern	tools/toolitems.bundle	Boss Scene
+Belltown_basement_03	Collectable Item Pickup Child	90.13	91.73	1	Shiny Bell Goomba	questsystem/quests.bundle	Quest Bell Dropper (1)/Drop Bell/Silver
+Belltown_basement_03	Collectable Item Pickup Child	73.15	81.71	1	Shiny Bell Goomba	questsystem/quests.bundle	Quest Bell Dropper (2)/Drop Bell/Silver
+Belltown_basement_03	Collectable Item Pickup Child	104.15	81.72	1	Shiny Bell Goomba	questsystem/quests.bundle	Quest Bell Dropper (3)/Drop Bell/Silver
+Belltown_basement_03	Collectable Item Pickup Child	95.23	25.02	1	Shiny Bell Goomba	questsystem/quests.bundle	Quest Bell Dropper (6)/Drop Bell/Silver
+Belltown_basement_03	Collectable Item Pickup Child	97.09	51.73	1	Shiny Bell Goomba	questsystem/quests.bundle	Quest Bell Dropper (4)/Drop Bell/Silver
+Belltown_basement_03	Collectable Item Pickup Child	95.58	117.76	1	Shiny Bell Goomba	questsystem/quests.bundle	Quest Bell Dropper/Drop Bell/Silver
+Belltown_basement_03	Collectable Item Pickup Child	74.9	37.81	1	Shiny Bell Goomba	questsystem/quests.bundle	Quest Bell Dropper (5)/Drop Bell/Silver
+Belltown_Room_shellwood	Collectable Item Pickup	37.02	7.07	1	Harpoon	tools/toolitems.bundle	
+Bellway_08	Memento Pickup	71.81	12.14	0	Memento Garmond	collectables/collectableitems.bundle	Zaza Beckon NPC
+Bellway_City	Collectable Item Pickup	67.57	24.29	1	Crest Socket Unlocker	collectables/collectableitems.bundle	
+Bellway_Peak_02	Collectable Item Pickup	94.1	9.5	0	Revenge Crystal	tools/toolitems.bundle	
+Bone_07	Collectable Item Pickup - Tool Metal	39.51	4.98	0	Tool Metal	collectables/collectableitems.bundle	Explode Sequence/tool_metal_deposit
+Bone_10	Collectable Item Pickup Locket	18.81	16.25	0	Crest Socket Unlocker	collectables/collectableitems.bundle	Black Thread States Thread Only Variant/Black Thread World/Rock Rollers Quest Not Completed
+Bone_10	Collectable Item Pickup	98.98	41.32	1	Rosary_Set_Frayed	collectables/collectableitems.bundle	
+Bone_12	Collectable Item Pickup Pin	41.13	27.81	1	Straight Pin	tools/toolitems.bundle	
+Bone_15	Collectable Item Pickup	66.35	13.63	1	Skull King Fragment	collectables/collectableitems.bundle	Boss Scene/Corpse/Chunk
+Bone_15	Collectable Item Pickup	98.58	13.64	0	Skull King Fragment	collectables/collectableitems.bundle	Boss Scene
+Bone_17	Collectable Item Pickup	12.7	6.48	1	Bone Necklace	tools/toolitems.bundle	
+Bone_18	Collectable Item Pickup	38.15	20.51	1	Crest Socket Unlocker	collectables/collectableitems.bundle	Quest Scene/Final Encounter/Battle Scene
+Bone_18	Collectable Item Pickup	38.15	20.51	0	Crest Socket Unlocker	collectables/collectableitems.bundle	Black Thread States/Black Thread World/Battle Scene
+Bone_East_01	Collectable Item Pickup	38.31	72.3	1	Shard Pouch	collectables/collectableitems.bundle	Demo Gate (2)
+Bone_East_04b	Collectable Item Pickup	6.46	87.19	1	Rosary_Set_Frayed	collectables/collectableitems.bundle	
+Bone_East_07	Collectable Item Pickup	13.5	111.33	1	Weighted Anklet	tools/toolitems.bundle	Mort Death Scene
+Bone_East_08_boss_beastfly	Collectable Item Pickup	81.45	6.35	0	Beastfly Remains	collectables/collectableitems.bundle	Boss Scene Beastfly/Beastfly States/Defeated/Item Chunk
+Bone_East_14	Collectable Item Pickup (1)	42.21	40.57	1	Bone Record Bone_East_14	collectables/relics.bundle	
+Bone_East_14	Collectable Item Pickup	13.82	7.46	1	Rosary_Set_Small	collectables/collectableitems.bundle	
+Bone_East_18b	Collectable Item Pickup	107.47	19.25	0	Ant Trapper Item	collectables/collectableitems.bundle	ant_item_string/Item Holder
+Bone_East_22	Collectable Item Pickup	46.03	4.81	1	Curve Claws Upgraded	tools/toolitems.bundle	
+Bone_East_24	Collectable Item Pickup	248.93	67.4	0	Rosary_Set_Huge_White	collectables/collectableitems.bundle	ant_item_string/Item Holder
+Bone_East_25	Collectable Item Pickup	151.95	6.35	1	Crest Socket Unlocker	collectables/collectableitems.bundle	
+Bone_East_Weavehome	Collectable Item Pickup	51.32	63.31	1	Weaver Record Sprint_Challenge	collectables/relics.bundle	
+Bone_East_Weavehome	Collectable Item Pickup	124.24	90.55	1	Sprintmaster	tools/toolitems.bundle	Weaver Speed Challenge/Weaver Challenge Reward/stand/holder
+Bonetown	Collectable Item Pickup	132.73	62.52	1	Weaver Totem Bonetown_upper_room	collectables/relics.bundle	
+Clover_01	Collectable Item Pickup	118.69	7.2	0	Clover Heart	collectables/collectableitems.bundle	Memory Scene Control/Memory Scene After
+Clover_20	Collectable Item Pickup	133.55	16.47	1	Clover Map	collectables/fakecollectables.bundle	
+Cog_07	Collectable Item Pickup	0.0	0.0	0	Pristine Core	collectables/collectableitems.bundle	Battle Scene Test/Battle Scene/Wave 2 - Item/Item Placer
+Cog_10	Collectable Item Pickup	6.78	44.67	1	Shard Pouch	collectables/collectableitems.bundle	
+Cog_Bench	Collectable Item Pickup Child	26.26	29.04	1	Cog Map	collectables/fakecollectables.bundle	Group
+Coral_02	Collectable Item Pickup (1)	202.32	43.56	1	Crest Socket Unlocker	collectables/collectableitems.bundle	
+Coral_03	Collectable Item Pickup	38.64	5.53	1	Rosary_Set_Frayed	collectables/collectableitems.bundle	
+Coral_23	Collectable Item Pickup	90.74	50.4	1	Crest Socket Unlocker	collectables/collectableitems.bundle	GameObject (3)
+Coral_29	Collectable Item Pickup	174.18	31.62	0	Zap Imbuement	tools/toolitems.bundle	Boss Scene/Zap Core Enemy
+Coral_29	Collectable Item Pickup	175.79	23.21	1	Zap Imbuement	tools/toolitems.bundle	Boss Scene
+Coral_32	Collectable Item Pickup - Tool Metal	74.84	9.64	0	Tool Metal	collectables/collectableitems.bundle	tool_metal_deposit
+Coral_33	Collectable Item Pickup	20.21	60.29	0	Magnetite Dice	tools/toolitems.bundle	Black Thread States/Normal World/Dice Game Control/Dice Game Corpse
+Coral_33	Memento Pickup	34.73	60.26	0	Memento Garmond	collectables/collectableitems.bundle	Black Thread States/Black Thread World/Garmond Scenes/Garmond Defeated Scene
+Coral_33	Memento Pickup	53.75	62.32	0	Memento Garmond	collectables/collectableitems.bundle	Black Thread States/Black Thread World/Garmond Scenes/Garmond Black Threaded Scene/Zaza Beckon NPC
+Coral_35	Memento Pickup	23.43	25.25	0	Memento Garmond	collectables/collectableitems.bundle	Zaza Beckon NPC
+Coral_36	Shell Shard Collectable Item Pickup Instant	20.05	48.57	0	Great Shard	collectables/collectableitems.bundle	
+Coral_39	Pit Pickup	102.27	3.93	0	Grey Memento	collectables/collectableitems.bundle	Coral Warrior Item Spitter
+Coral_39	Collectable Item Pickup	126.16	6.43	1	Grey Memento	collectables/collectableitems.bundle	
+Coral_41	Collectable Item Pickup	7.12	36.44	1	Coral Ingredient	collectables/collectableitems.bundle	Group
+Coral_43	Memento Pickup	101.09	5.29	0	Memento Garmond	collectables/collectableitems.bundle	Zaza Beckon NPC
+Coral_Tower_01	Collectable Item Pickup Stand	80.87	7.31	1	Conch Drill	tools/toolitems.bundle	Memory Group/Collectible Item Pickup Scene
+Coral_Tower_01	Collectable Item Pickup Heart	82.58	6.37	0	Coral Heart	collectables/collectableitems.bundle	Memory Group/after
+Coral_Tower_01	Collectable Item Pickup Fling	80.87	7.61	0	Conch Drill	tools/toolitems.bundle	Memory Group/Collectible Item Pickup Scene
+Coral_Tower_01	Collectable Item Pickup Heart	80.88	10.11	0	Coral Heart	collectables/collectableitems.bundle	Memory Group/after/GK_collapse
+Crawl_01	Collectable Item Pickup - Satchel	54.5	85.1	0	Shell Satchel	tools/toolitems.bundle	Tool Conditions
+Crawl_01	Collectable Item Pickup - Purse	54.5	85.1	0	Dead Mans Purse	tools/toolitems.bundle	Tool Conditions
+Crawl_02	Collectable Item Pickup	3.14	142.37	1	Rosary_Set_Frayed	collectables/collectableitems.bundle	
+Crawl_09	Collectable Item Pickup	130.49	3.34	1	Crest Socket Unlocker	collectables/collectableitems.bundle	
+Dock_02	Collectable Item Pickup	38.79	3.52	1	Shard Pouch	collectables/collectableitems.bundle	
+Dock_02b	Collectable Item Pickup	26.57	103.54	1	Flintstone	tools/toolitems.bundle	
+Dock_03	Collectable Item Pickup	7.7	81.89	0	Tool Metal	collectables/collectableitems.bundle	City Shard Chest/Item
+Dock_03b	Collectable Item Pickup	154.09	107.46	1	Bell Bind	tools/toolitems.bundle	
+Dock_11	Collectable Item Pickup	100.63	6.28	1	Great Shard	collectables/collectableitems.bundle	
+Dock_13	Collectable Item Pickup	15.26	3.29	1	Crest Socket Unlocker	collectables/collectableitems.bundle	
+Dust_01	Collectable Item Pickup	76.43	2.72	1	Rosary_Set_Frayed	collectables/collectableitems.bundle	
+Dust_06	Collectable Item SimpleKey	6.01	179.63	0	Simple Key	collectables/collectableitems.bundle	Roachkeeper Key Control
+Dust_06	Collectable Item Pickup	26.11	96.25	1	Shard Pouch	collectables/collectableitems.bundle	
+Dust_Barb	Collectable Item Pickup	28.95	4.32	1	Barbed Wire	tools/toolitems.bundle	pontoon/Art
+Dust_Chef	Return Pickup	41.77	34.36	0	Pickled Roach Egg	collectables/collectableitems.bundle	Battle Parent/Battle Scene
+Dust_Shack	Collectable Item Dustpilo	15.73	5.29	0	Tack	tools/toolitems.bundle	Black Thread States Thread Only Variant/Black Thread World
+Dust_Shack	Collectable Item Extractor Pins	25.14	6.33	0	Doctor Curse Cure	questsystem/quests.bundle	Black Thread States Thread Only Variant/Black Thread World
+Greymoor_05	Collectable Item Pickup	59.01	62.74	1	Shard Pouch	collectables/collectableitems.bundle	
+Greymoor_12	Collectable Item Pickup	61.29	14.4	1	Shard Pouch	collectables/collectableitems.bundle	
+Greymoor_15	Collectable Item Pickup	64.41	24.21	1	Rosary_Set_Frayed	collectables/collectableitems.bundle	
+Greymoor_15b	Collectable Item Pickup (1)	184.32	100.36	1	Tri Pin	tools/toolitems.bundle	Group
+Greymoor_15b	Collectable Item Pickup	91.86	35.26	1	Rosary_Set_Frayed	collectables/collectableitems.bundle	
+Greymoor_16	Collectable Item Pickup	130.9	51.48	1	Crest Socket Unlocker	collectables/collectableitems.bundle	
+Greymoor_21	Collectable Item Pickup	72.17	8.28	1	Bone Record Greymoor_flooded_corridor	collectables/relics.bundle	
+Halfway_01	Collectable Item Pickup	8.29	13.0	1	Crest Socket Unlocker	collectables/collectableitems.bundle	
+Hang_06_bank	Collectable Item Pickup	73.41	35.39	0	Rosary_Set_Huge_White	collectables/collectableitems.bundle	Thief Scene Control/Thieves Not Here/Chest/Item
+Hang_06_bank	Rosary Cannon Pickup	40.89	16.11	0	Rosary Cannon	tools/toolitems.bundle	rosary_cannon/Art/Rosary Cannon Scene
+Hang_10	Collectable Item Pickup	72.66	15.21	1	Psalm Cylinder Hang	collectables/relics.bundle	
+Hang_12	Collectable Item Pickup	15.21	4.91	0	Weaver Record Conductor	collectables/relics.bundle	Black Thread States/Black Thread World
+Hang_16	Collectable Item Pickup	67.81	6.38	1	Rosary_Set_Frayed	collectables/collectableitems.bundle	laundry_basket (1)
+Hang_17b	Collectable Item Pickup	42.87	4.5	0	Reserve Bind	tools/toolitems.bundle	Boss Defeated Scene - deprecated
+Library_02	Collectable Item Pickup	76.44	48.02	0	Rosary_Set_Large	collectables/collectableitems.bundle	GameObject/Battle Scene Control/Battle Scene Acolyte
+Library_03	Collectable Item Pickup	8.18	41.53	1	Pale_Oil	collectables/collectableitems.bundle	
+Library_08	Collectable Item Pickup	105.34	33.48	1	Crest Socket Unlocker	collectables/collectableitems.bundle	
+Library_08	Collectable Item Pickup Librarian	93.69	30.19	1	Psalm Cylinder Librarian	collectables/relics.bundle	
+Library_09	Collectable Item Pickup (1)	14.08	36.42	1	Rosary_Set_Large	collectables/collectableitems.bundle	
+Library_09	Collectable Item Pickup	25.54	12.21	1	Psalm Cylinder Library Roof	collectables/relics.bundle	
+Library_10	Collectable Item Pickup - Melody	14.18	3.87	1	Librarian Melody Cylinder	collectables/relics.bundle	
+Library_12	Collectable Item Pickup	126.39	24.41	1	Shard Pouch	collectables/collectableitems.bundle	
+Library_13	Re-Entry Pickup Upgrade	73.76	13.23	1	Dazzle Bind Upgraded	tools/toolitems.bundle	Grand Stage Scene
+Library_13	Re-Entry Pickup	73.61	13.23	1	Dazzle Bind	tools/toolitems.bundle	Grand Stage Scene
+Library_13	Collectable Item Pickup	73.84	13.23	0	Dazzle Bind Upgraded	tools/toolitems.bundle	Grand Stage Scene/Boss Scene TormentedTrobbio/Item Spawn
+Library_13	Collectable Item Pickup	73.76	13.71	0	Dazzle Bind	tools/toolitems.bundle	Grand Stage Scene/Boss Scene Trobbio
+Library_13b	Collectable Item Pickup - Quill Red	23.22	7.08	0	Trobbio Quill Red	collectables/fakecollectables.bundle	Desk Inspect and Quill/Interactive Quills
+Library_13b	Collectable Item Pickup - Quill Purple	23.22	7.08	0	Trobbio Quill Purple	collectables/fakecollectables.bundle	Desk Inspect and Quill/Interactive Quills
+Library_16	Collectable Item Pickup	49.36	3.67	1	Cog Heart Pieces	collectables/collectableitems.bundle	Music Box Sequence - EDITED/music_box_reward_pillar/Collectable Holder
+Mosstown_02	Collectable Item Pickup	35.32	40.27	1	Rosary_Set_Frayed	collectables/collectableitems.bundle	
+Room_CrowCourt_02	Collectable Item Pickup	34.75	20.3	0	Crowman Memento	collectables/collectableitems.bundle	Battle Scene
+Room_CrowCourt_02	Collectable Item Pickup Crawbell	19.41	44.32	1	Crawbell	collectables/collectableitems.bundle	
+Room_Forge	Collectable Item Pickup (1)	5.23	7.53	1	Dock Demo Key	collectables/collectableitems.bundle	Demo Pieces/Demo gate
+Room_Forge	Collectable Item Pickup	5.08	37.38	1	Shard Pouch	collectables/collectableitems.bundle	
+Shadow_02	Collectable Item Pickup	49.21	161.48	1	Rosary_Set_Frayed	collectables/collectableitems.bundle	
+Shadow_11	Collectable Item Pickup (1)	7.6	84.2	1	Quick Sling	tools/toolitems.bundle	
+Shadow_20	Collectable Item Pickup (1)	107.98	48.88	1	Wood Witch Item	collectables/collectableitems.bundle	Collectable Mandrake Scene
+Shadow_20	Collectable Item Pickup	17.71	23.86	1	Crest Socket Unlocker	collectables/collectableitems.bundle	
+Shadow_27	Sack Corpse Pickup	195.09	11.76	1	Crest Socket Unlocker	collectables/collectableitems.bundle	Breakable Hang Sack Memory Locket/Corpse Pilgrim 03
+Shadow_Bilehaven_Room	Collectable Item Pickup (1)	26.11	6.52	1	Snare Soul Swamp Bug	collectables/collectableitems.bundle	Group
+Shadow_Weavehome	Collectable Item Pickup	76.64	54.58	1	Broken SilkShot	collectables/collectableitems.bundle	
+Shellwood_01	Collectable Item Pickup	48.99	23.27	1	Rosary_Set_Frayed	collectables/collectableitems.bundle	
+Shellwood_01b	Collectable Item Pickup	33.13	72.38	1	Rosary_Set_Small	collectables/collectableitems.bundle	
+Shellwood_11b	Collectable Item Pickup	22.01	149.01	0	Flower Heart	collectables/collectableitems.bundle	memory_font/Completed
+Shellwood_13	Collectable Item Pickup	82.29	67.21	1	Shard Pouch	collectables/collectableitems.bundle	
+Shellwood_25	Collectable Item Pickup (1)	83.3	25.42	1	Rosary_Set_Small	collectables/collectableitems.bundle	
+Shellwood_25	Collectable Item Pickup	281.47	26.4	1	Weaver Totem Witch	collectables/relics.bundle	
+Slab_02	Collectable Item Pickup	53.46	21.21	0	Rosary_Set_Frayed	collectables/collectableitems.bundle	Slab Chain cage_small_break (2)/lamp/Broken
+Slab_04	Collectable Item Pickup	9.49	15.69	0	Shard Pouch	collectables/collectableitems.bundle	Slab Chain cage_small_break/lamp/Broken
+Slab_12	Collectable Item Pickup	98.51	27.52	1	Weaver Totem Slab_Bottom	collectables/relics.bundle	
+Slab_14	Collectable Item Pickup (1)	12.9	6.89	0	Slab Key A	collectables/fakecollectables.bundle	slab_item_chain/breakable
+Slab_16	Collectable Item Pickup	25.54	23.67	0	Slab Key B	collectables/fakecollectables.bundle	Event Control/Battle Cloakless Scene/Wave 9 - Item/Item Placer
+Slab_16	Collectable Item Pickup	25.54	23.67	0	Slab Key B	collectables/fakecollectables.bundle	Event Control/Battle Cloaked Scene/Wave 5 - Item/Item Placer
+Slab_16	Collectable Item Pickup Return	25.45	18.2	0	Slab Key B	collectables/fakecollectables.bundle	Event Control/Battle Completed Scene
+Slab_16b	Collectable Item Pickup	59.98	15.24	0	Slab Key C	collectables/fakecollectables.bundle	Broodmother Scene Control/Broodmother Scene/Battle Scene Broodmother
+Slab_16b	Collectable Item Pickup - Broodmother Eye	61.57	4.68	0	Broodmother Remains	collectables/collectableitems.bundle	Broodmother Scene Control/Broodmother Defeated Scene/Broodmother Corpse Return
+Slab_18	Collectable Item Pickup	17.23	21.2	1	Rosary_Set_Frayed	collectables/collectableitems.bundle	
+Slab_20	Slab Map Inspect	86.57	14.07	1	Slab Map	collectables/fakecollectables.bundle	
+Slab_22	Collectable Item Pickup	28.3	30.39	1	Rosary_Set_Frayed	collectables/collectableitems.bundle	
+Slab_Cell_Quiet	Collectable Item Pickup	42.44	30.4	1	Crest Socket Unlocker	collectables/collectableitems.bundle	
+Song_04	Collectable Item Pickup	121.49	37.57	1	Rosary_Set_Large	collectables/collectableitems.bundle	
+Song_07	Collectable Item Pickup	3.83	4.91	1	Rosary_Set_Medium	collectables/collectableitems.bundle	
+Song_09	Collectable Item Pickup	39.38	8.27	1	Rosary_Set_Medium	collectables/collectableitems.bundle	
+Song_26	Collectable Item Pickup	15.53	5.7	1	Cog Heart Pieces	collectables/collectableitems.bundle	_Props/Music Box Sequence - EDITED/music_box_reward_pillar/Collectable Holder
+Song_Enclave	Collectable Item Pickup	102.08	6.29	0	Ward Key	collectables/collectableitems.bundle	Black Thread States/Normal World/Enclave States/Ward Key Scene
+Tube_Hub	Collectable Item Pickup	27.04	29.4	0	Cradle Map	collectables/fakecollectables.bundle	Black Thread States/Black Thread World
+Tut_01	Collectable Item Pickup	43.96	20.43	1	Rosary_Set_Frayed	collectables/collectableitems.bundle	
+Under_03	Collectable Item Pickup	4.59	6.23	1	Shard Pouch	collectables/collectableitems.bundle	
+Under_07c	Collectable Item Pickup	75.57	76.08	1	Rosary_Set_Frayed	collectables/collectableitems.bundle	
+Under_08	Collectable Item Pickup (1)	67.42	47.48	1	Psalm Cylinder Ward	collectables/relics.bundle	
+Under_08	Collectable Item Pickup	61.07	16.47	1	Crest Socket Unlocker	collectables/collectableitems.bundle	
+Under_12	Collectable Item Pickup	33.13	10.29	1	Rosary_Set_Frayed	collectables/collectableitems.bundle	
+Under_14	Collectable Item Pickup	72.11	6.71	1	Screw Attack	tools/toolitems.bundle	
+Under_16	Collectable Item Pickup	71.36	15.41	1	Bone Record Understore_Map_Room	collectables/relics.bundle	
+Under_16	Understore Map Inspect	65.1	35.33	1	Understore Map	collectables/fakecollectables.bundle	map_collectable
+Under_17	Collectable Item Pickup	75.44	23.37	1	Pristine Core	collectables/collectableitems.bundle	Architect Final_Scene
+Under_18	Collectable Item Pickup (1)	34.14	34.3	1	Shard Pouch	collectables/collectableitems.bundle	
+Under_19b	Collectable Item Pickup - Tool Metal	7.74	8.71	0	Tool Metal	collectables/collectableitems.bundle	tool_metal_deposit
+Ward_02b	Collectable Item Pickup	51.12	3.92	1	Seal Chit Ward Corpse	collectables/relics.bundle	Husk Item Ambush/Ward Bed (1)/corpse
+Ward_03	Collectable Item Pickup	96.49	32.78	1	Quickbind	tools/toolitems.bundle	
+Ward_05	Collectable Item Pickup	133.04	4.24	1	Seal Chit Silk Siphon	collectables/relics.bundle	
+Ward_07	Collectable Item Pickup	12.93	7.16	0	Ward Boss Key	collectables/collectableitems.bundle	Group/Junk Hatch/Return Corpse
+Ward_07	Collectable Item Pickup	18.22	6.97	0	Ward Boss Key	collectables/collectableitems.bundle	Group/Junk Hatch
+Weave_03	Collectable Item Pickup	14.35	28.62	0	White Ring	tools/toolitems.bundle	Boss Scene/Battle End
+Weave_03	Collectable Item Pickup	14.42	19.34	0	White Ring	tools/toolitems.bundle	Boss Scene/Active After Battle
+Weave_08	Collectable Item Pickup	41.68	54.13	1	Weaver Record Weave_08	collectables/relics.bundle	
+Weave_12	Get Map Inspect	14.02	11.05	1	Weavehome Map	collectables/fakecollectables.bundle	weaver_harp_sign_map
+Weave_14	Collectable Item Pickup (1)	66.53	6.72	1	Silk Snare	tools/toolitems.bundle	
+Wisp_02	Collectable Item Pickup	111.32	37.99	0	Rosary_Set_Medium	collectables/collectableitems.bundle	Collectable Scene
+Wisp_03	Collectable Item Pickup	62.89	35.37	1	Rosary_Set_Frayed	collectables/collectableitems.bundle	
+Wisp_05	Collectable Item Pickup - Tool Metal	45.55	62.05	0	Tool Metal	collectables/collectableitems.bundle	sc_cart_plat/Art/tool_metal_deposit
+Wisp_08	Collectable Item Pickup	10.18	114.64	1	Bone Record Wisp Top	collectables/relics.bundle	

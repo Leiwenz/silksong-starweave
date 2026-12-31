@@ -1,0 +1,99 @@
+序号,中文名,日志键,已有,目标,尚缺,类别,区域,首选场景,定位,备选或后续场景,刷新建议,做法,参考
+1,大型苔藓蠕虫,MossBone Crawler Fat,2,3,1,常规,忆廊,Arborium_09,"(32.98, 12.69)、(51.87, 12.69)",,优先坐椅再回,从 Arborium_01 左下口进，沿底层走，先打靠右的那只。,
+2,硬骨跳跃者,Bone Hopper,19,20,1,常规,远野,Bone_East_24,"(86.13, 25.60)、(96.13, 25.60)",Bone_East_18、Bone_East_03,先试换房，未刷新再坐椅,和硬骨长者同刷，先打 x≈86、96 的小只。,
+3,硬骨长者,Bone Hopper Giant,3,10,7,常规,远野,Bone_East_24,"(90.44, 26.80)、(171.76, 26.80)",Bone_East_18,出房再进,东北高地，灵丝升腾可达。分别找 x≈90、172 两只，出房再进即可重置。,https://hollowknight.wiki/w/Hardbone_Elder
+4,卷球幼兽,Bone Roller,16,30,14,常规,阿特拉织巢,Weave_03,"(139.17, 22.42)、(168.10, 11.96)、(175.59, 24.44)",Arborium_03、Tut_01b,先试换房，未刷新再坐椅,Weave_03 三只沿平台绕圈。回来路上补 Arborium_03 底部两只。第三幕 Tut_01b 仅保留一处黑丝世界预设。,https://hollowknight.wiki/w/Mawling
+5,角枪朝圣者,Pilgrim 04,9,15,6,常规,远野,Bone_East_14b,"(260.80, 9.15)",Crawl_06、Bonegrave,优先坐椅再回,和壮硕朝圣者同去 Bone_East_14b 右下角。另可在 Bonegrave 反复换图找随机组。,
+6,壮硕朝圣者,Pilgrim 02,9,10,1,常规,远野,Bone_East_14b,"(252.19, 9.65)",Bone_East_14,优先坐椅再回,取右下 x≈252 一只，旁边就是角枪。,
+7,残翼朝圣者,Pilgrim Fly,17,25,8,常规,沙噬虫道,Crawl_02,"(9.18, 63.68)、(16.37, 119.70)",Shellwood_04c、Bone_East_14,优先坐椅再回,先走 Crawl_02 竖井，和有翼朝圣钟卫同刷。,
+8,年迈朝圣者,Pilgrim 05,1,5,4,特殊条件,骸冢,Bonegrave,"(177.85, 7.33)、(186.27, 7.33)",Coral_33,回椅并换房找随机组,第三幕教堂左侧两组可能刷出，每次只会选中一组。离开再进，未刷时坐椅再试。失心加蒙德事件前也可去 Coral_33。,https://hollowknight.wiki/w/Elder_Pilgrim
+9,有翼朝圣钟卫,Pilgrim Bellthrower Fly,9,10,1,常规,沙噬虫道,Crawl_02,"(22.80, 90.87)、(25.97, 112.82)",Coral_12、Shellwood_04c,优先坐椅再回,Crawl_02 竖井上段 y≈91、113，或在 Coral_12 与攀山朝圣者一起打。,
+10,攀山朝圣者,Pilgrim Hiker,7,10,3,常规,风蚀长阶,Coral_12,"(64.27, 44.38)",Coral_03、Coral_02,优先坐椅再回,先清 Coral_12 的中部平台，再去 Coral_03 高处。第三幕 Coral_02 取黑丝世界那只。,
+11,引路朝圣者,Pilgrim StaffWielder,12,15,3,常规,灰沼,Greymoor_12,"(97.00, 11.72)",Greymoor_13、Bonegrave,优先坐椅再回,Greymoor_12 右端固定一只，附近 Greymoor_13 取黑丝世界那只。,
+12,念珠朝圣者,Rosary Pilgrim,1,2,1,特殊条件,腐汁泽,Shadow_23,"(32.95, 7.81)",Bonegrave,一次性，查另一处,"三处都只出现一次。击败伟大的格洛 后从 Shadow_02 右侧 (70.5,73) 进旧营地，若从海湾破墙进，先休息再回。另一处在第三幕 Bonegrave 教堂右。Shellgrave 仅前两幕。",https://hollowknight.wiki/w/Covetous_Pilgrim
+13,成年熔岩蛞蝓,Tar Slug Huge,6,8,2,常规,深坞,Dock_11,x≈90，y≈14、30、50,,先试换房，未刷新再坐椅,找 x≈90 的熔岩竖井，y≈14、30、50 有非任务个体。,
+14,燧焰飞工,Dock Bomber,8,10,2,常规,深坞,Dock_03,"(10.76, 86.76)、(57.16, 85.38)、(22.35, 94.17)",Dock_03c、Dock_02,优先坐椅再回,Dock_03 上层 y≈86 有两只，顺路杀筛工和深潜者。,
+15,烟岩筛工,Shield Dock Worker,8,10,2,常规,深坞,Dock_03,"(52.12, 79.10)",Dock_02,优先坐椅再回,先杀 Dock_03 上层的一只，再去 Dock_02 中层 x≈87 处。,
+16,深潜者,Dock Charger,4,5,1,常规,深坞,Dock_03,"(29.09, 100.12)",Dock_02b,优先坐椅再回,Dock_03 的 y≈100 处，或 Dock_02b 的 y≈80 处，各一只。,
+17,螨母,Gnat Giant,3,10,7,常规,灰沼,Greymoor_16,"(93.18, 9.45)、(122.66, 22.47)、(131.32, 43.62)",,先试换房，未刷新再坐椅,从 Bellway_04 到西南房，低、中、高三处各一只，先折返换房试刷新。,https://hollowknight.wiki/w/Mitemother
+18,裁丝疯匠,Farmer Scissors,13,25,12,常规,灰沼,Greymoor_06,"(17.80, 50.12)、(19.03, 71.13)",Greymoor_07、Greymoor_04,优先坐椅再回,先清 Greymoor_06 左侧 y≈50、71 两只。第三幕 Greymoor_07 常规点在 y≈93。,
+19,残丝耙工,Farmer Centipede,14,15,1,常规,灰沼,Greymoor_10,"(59.77, 11.38)",Greymoor_05,优先坐椅再回,先取 Greymoor_10 的常规个体。Greymoor_05 有两只受剧情状态影响。,
+20,高鸦虫,Crowman,10,20,10,常规,鸦虫湖,Greymoor_15b,"(162.76, 99.34)、(163.55, 21.67)、(198.83, 61.61)",Greymoor_02,优先坐椅再回,鸦虫湖沿 x≈163 的竖线和右侧平台找三只。普通高鸦虫要单独击杀。,
+21,矮鸦虫,Crowman Dagger,13,15,2,常规,鸦虫湖,Greymoor_15b,"(107.80, 104.77)、(164.51, 33.72)",Greymoor_02,优先坐椅再回,西北和东南各一只，与普通高鸦虫同房。,
+22,鸦虫陪审员,Crowman Juror Tiny,1,15,14,首领联动,鸦虫审判庭,Room_CrowCourt_02,审判庭波次，教父联动,Greymoor_15、Greymoor_15b,按流程结算,击败鸦虫教父联动补全，不用重复刷小陪审员。,https://hollowknight.wiki/w/Crawfather
+23,高鸦虫陪审员,Crowman Juror,0,10,10,首领联动,鸦虫审判庭,Room_CrowCourt_02,审判庭波次，教父联动,,按流程结算,随鸦虫教父前置波次出现，击败教父补全。,https://hollowknight.wiki/w/Crawfather
+24,矮鸦虫陪审员,Crowman Dagger Juror,0,8,8,首领联动,鸦虫审判庭,Room_CrowCourt_02,审判庭波次，教父联动,,按流程结算,随鸦虫教父前置波次出现，击败教父补全。,https://hollowknight.wiki/w/Crawfather
+25,鸦虫教父,Crawfather,0,1,1,首领,鸦虫审判庭,Room_CrowCourt_02,"(32.39, 28.91)",,按流程结算,先扳鸦虫湖屋内机关，完成第三幕初始目标。拿到鸦虫传唤令后在 Room_CrowCourt 右下交令，下去清五波和教父。,https://hollowknight.wiki/w/Craw_Summons https://hollowknight.wiki/w/Crawfather
+26,淤秽蛆,Maggots,0,80,80,特殊攻击,纺络湾,Bay_04,水面 x≈15～34、88～108，y≈3,Shadow_13、Dust_05,同片绿水再投,优先 Bay_04 左半两片强制带蛆的水。站岸上向翻腾绿水投爆燃囊，命中配置为每次 15～25，核对日志至 80。电枢球也有效，清水无效。,https://hollowknight.wiki/w/Muckmaggot
+27,沼蛆,Dustroach Pollywog,0,12,12,动态生成,腐汁泽,Shadow_13,"(39.88, 20.47)、(130.37, 20.47)、(153.00, 44.50)",,水边反复引出,由 Shadow_11 右门进，在水边引出跃水的沼蛆，用蓄力针或丝技迎击。记录的是生成器，击杀后仍要避开掉落的嘴。,https://hollowknight.wiki/w/Slubberlug
+28,蟑螂监管者,Roachkeeper,9,10,1,常规,罪途,Dust_05,"(49.48, 15.89)、(226.40, 13.78)、(305.43, 14.83)",Dust_06,优先坐椅再回,Dust_05 左侧 x≈49、中右 x≈226 各一只，路过选近处。,
+29,碎裂者,Stick Insect,6,12,6,常规,壳木林,Shellwood_15,"(42.70, 18.67)、(84.10, 11.73)",Shellwood_02,优先坐椅再回,Shellwood_15 横向清两只，Shellwood_02 顺便清尖角。,
+30,尖角碎裂者,Stick Insect Charger,8,10,2,常规,壳木林,Shellwood_02,"(24.41, 24.82)",Shellwood_20,优先坐椅再回,Shellwood_02 中低层一只，Shellwood_20 还有一只，避开已结束的战斗波次。,
+31,幻形花虻,Flower Drifter,16,25,9,常规,壳木林,Shellwood_03,"(5.08, 74.84)、(6.07, 112.61) 等 6 处",Shellwood_14、Arborium_03,先试换房，未刷新再坐椅,Shellwood_03 中高层沿路打六只，同时补爆粉葵。,
+32,爆粉葵,Bloom Shooter,7,10,3,常规,壳木林,Shellwood_03,"(23.86, 58.86)、(24.06, 94.94) 等 5 处",Arborium_03,优先坐椅再回,Shellwood_03 右侧 y≈49、59、81、95 四处，打三只即可。,
+33,假面丽花,Bloom Puncher,15,20,5,常规,壳木林,Shellwood_11,"(4.16, 13.84)、(17.78, 17.69) 等 5 处",Shellwood_10、Shellwood_01b,先试换房，未刷新再坐椅,Shellwood_11 沿底层往返，中央两只在上方平台。,
+34,有翼绒甲虫,Bell Fly,10,12,2,常规,钟心镇,Belltown_04,"(46.16, 5.99)、(46.16, 47.00)、(46.24, 65.65)",Belltown_basement_03,先试换房，未刷新再坐椅,沿 Belltown_04 的 x≈46 竖向找三只。,
+35,碎甲突袭者,Shell Fossil Mimic,2,3,1,特殊条件,卡拉卡沙川,Coral_38,"(63.48, 47.54)",Greymoor_17、Bone_06、Bone_14、Bone_East_03,先试换房，未刷新再坐椅,看起来像甲壳碎片矿。敲醒后再击杀，普通矿不会增加日志。,https://hollowknight.wiki/w/Shardillard
+36,沙噬虫,Sand Centipede,0,40,40,特殊攻击,风蚀长阶,Coral_35,"(9.16, 4.73) 流沙",Coral_02、Coral_23,同片沙坑再投,对会钻出虫的流沙用爆燃囊或机轮刃。针击和丝技无效，原地再生，同一处能重复刷。,https://hollowknight.wiki/w/Sandcarver
+37,蠕行幼虫,Coral Judge Child,0,4,4,特殊条件,风蚀长阶,Coral_36,x≈26～43，y≈3～6,,弹奏再引，必要时换房,Coral_35 右上暗道进房，底层 x≈26～43。弹织忆弦针约一格丝，等数只露头立刻放丝之矛。也可从上层洞口投爆燃囊。,https://hollowknight.wiki/w/Squirrm
+38,裁决者,Coral Judge,9,15,6,常规,风蚀长阶,Coral_12,"(24.40, 40.93)",Coral_32、Coral_02,优先坐椅再回,优先固定个体。第三幕别按旧图数，把普通世界的三个预设排除。,
+39,珊瑚绒甲虫,Coral Spike Goomba,12,15,3,常规,卡拉卡沙川,Coral_41,"(43.85, 42.73)、(88.95, 33.69) 等 4 处",Coral_24、Coral_23,优先坐椅再回,Coral_41 同房有四处，缺三只。,
+40,掷面虫,Coral Conch Shooter,9,25,16,常规,风蚀长阶,Coral_03,"(15.84, 105.69)、(29.94, 68.32) 等 4 处",Coral_12、Coral_11、Coral_32,优先坐椅再回,从 Coral_03 的 y≈51、68 向上，到黑丝世界 y≈106 处，顺路补攀山朝圣者。,
+41,刺螺虫,Coral Conch Stabber,10,16,6,常规,风蚀长阶,Coral_35b,"(10.79, 34.99)、(18.66, 71.42)、(19.49, 15.44)",Coral_26、Coral_44,优先坐椅再回,从 Coral_35 正上方去 Coral_35b，沿左侧竖向打三只。,
+42,边陲守望者,Coral Warrior Grey,0,1,1,首领,卡拉卡沙川,Coral_39,"(126.11, 8.44)",,按流程结算,第三幕用灵丝升腾到 Coral_23 左上入口。对静止的守望者弹织忆弦针，再击败。,https://hollowknight.wiki/w/Watcher_at_the_Edge
+43,帷虫之主,Citadel Bat Large,3,4,1,特殊条件,低语书库,Library_09,"(67.40, 23.63)、(80.79, 23.16)",Arborium_11,换房重新触发虫群,第三幕进入 Library_09 上方开阔处引出虫群，缺一只。若没见到，出房重进重触发。,https://hollowknight.wiki/w/Drapelord
+44,巨型帷螨,Understore Mite Giant,3,6,3,常规,低语书库,Library_06,"(30.02, 63.13)",Hang_09、Hang_10、Ward_06、Hang_06_bank,先试换房，未刷新再坐椅,先在 Library_06 补诵经使时顺带打一只，再到 Hang_09、Hang_10 各打一只。,
+45,圣厂工虫,Understore Small,12,15,3,常规,圣堡工厂,Under_02,"(27.67, 90.72)、(34.06, 168.57)",Under_11、Under_12、Under_06,优先坐椅再回,Under_02 沿中间竖向清两只，接着到 Under_11 或 Under_12。,
+46,圣厂擦地工,Pilgrim 03 Understore,10,20,10,常规,圣堡工厂,Under_04,"(75.99, 8.13)",Under_11、Under_03b、Under_07c、Under_13、Under_19,优先坐椅再回,Under_04 与清扫工、戳刺工同房，Under_11 与工虫同房，沿途回椅重复。,
+47,圣厂清扫工,Pilgrim Staff Understore,6,10,4,常规,圣堡工厂,Under_04,"(58.43, 23.52)",Under_05、Under_07、Under_19,优先坐椅再回,Under_04 上层清一只，往右进 Under_05 中段再清一只。,
+48,圣厂戳刺工,Understore Poker,24,25,1,常规,圣堡工厂,Under_04,"(97.70, 17.88)",Under_02、Under_05,优先坐椅再回,Under_04 右侧出口前一只，另有 Under_02 竖井三只。,
+49,圣厂投掷工,Understore Thrower,18,25,7,常规,圣堡工厂,Under_02,"(18.99, 220.06)、(24.28, 62.24)",Under_05、Under_12、Library_11b,优先坐椅再回,Under_02 低处和顶端各有一只。Under_05 中段及其右侧的 Under_12 可接着补。,
+50,圣咏钟卫,Pilgrim 03 Song,21,25,4,常规,圣咏殿,Song_11,"(12.06, 155.77)",Song_02、Song_04、Song_15,优先坐椅再回,Song_11 上段有一只，下段是圣咏长老。Song_02、04 取黑丝世界个体。,
+51,圣咏长老,Pilgrim Stomper Song,4,6,2,常规,圣咏殿,Song_11,"(10.00, 65.74)",Song_02、Song_12,优先坐椅再回,Song_11 左侧 y≈66，或在 Song_02、12 找黑丝世界个体。,
+52,圣咏大臣,Song Administrator,8,15,7,常规,高庭,Hang_13,"(54.61, 43.96)、(74.18, 47.96)",Hang_03_top、Hang_03、Hang_08,优先坐椅再回,Hang_13 中上两只，和指挥一起收。Hang_03_top 高处另有两只。,
+53,圣咏指挥,Song Pilgrim Maestro,5,6,1,常规,高庭,Hang_13,"(42.72, 19.58)",Hang_02,优先坐椅再回,Hang_13 下层 x≈43。Hang_02 只有相关骑士离场时才出现。,
+54,殡葬师,Song Creeper,6,10,4,常规,白愈厅,Ward_03,"(39.51, 16.04)、(128.29, 16.27)、(186.09, 16.04)",,优先坐椅再回,沿 y≈16 从左至右有三只，坐椅回补最后一只。,
+55,机枢巡游者,Song Automaton Goomba,3,15,12,常规,机枢核心,Cog_08,"(5.56, 29.09)、(6.88, 66.96)、(27.88, 120.18)",Cog_04,先试换房，未刷新再坐椅,Cog_08 左侧和上层三只，Cog_04 两只。顺带清棘球、守卫。,
+56,机枢工蜂,Song Automaton Fly,9,15,6,常规,圣咏殿,Song_27,"(95.57, 18.31)、(115.45, 5.96)、(124.37, 5.48)",Cog_06,先试换房，未刷新再坐椅,Song_27 右侧三只。第三幕避开只属普通世界的 Cog_07 个体。,
+57,机枢棘球,Song Automaton Fly Spike,3,10,7,常规,机枢核心,Cog_08,"(23.28, 23.01)、(48.95, 122.80) 等 4 处",Cog_05,先试换房，未刷新再坐椅,Cog_08 下层两处、中上两处。Cog_05 右下角另有两处非波次个体。,
+58,机枢咏者,Song Automaton 01,16,20,4,常规,机枢核心,Cog_04,"(17.73, 59.95)、(21.99, 59.95)、(51.53, 23.43)",Cog_08、Cog_09,先试换房，未刷新再坐椅,Cog_04 下层和中段有三只，Cog_08 底部一只。,
+59,机枢清道夫,Song Automaton 02,5,12,7,常规,机枢核心,Cog_08,"(19.14, 74.16)、(36.51, 20.56)",Cog_04,先试换房，未刷新再坐椅,Cog_08 中段和底部各一只，Cog_04 取黑丝世界一只。,
+60,机枢守卫,Song Automaton Shield,4,8,4,常规,机枢核心,Cog_08,"(34.85, 75.75)",Cog_06,先试换房，未刷新再坐椅,Cog_08 中部一只，Cog_06 和工蜂同房一只。,
+61,书库之子,Song Scholar Acolyte,5,20,15,特殊条件,低语书库,Library_01,"(5.39, 65.33)、(8.18, 48.28) 等 10 处",Library_04、Library_06,优先坐椅再回,Library_01 回访组与 Library_04 最集中。第三幕自动放出，留意墙壁和天花板。,https://hollowknight.wiki/w/Vaultborn
+62,执灯者,Lightbearer,11,20,9,常规,低语书库,Library_04,"(11.33, 17.00)、(28.50, 102.03)",,优先坐椅再回,第三幕清底部 x≈11 和黑丝世界 y≈102 处，离开后检查刷新，必要时回长椅。,
+63,诵经使,Scrollkeeper,11,15,4,常规,低语书库,Library_01,"(23.14, 41.54)、(36.59, 18.20)",Library_06,优先坐椅再回,Library_01 左下和中下两只，Library_06 左侧再补。,
+64,悔罪者,Slab Prisoner Leaper New,7,8,1,常规,罪石牢狱,Slab_15,"(21.43, 3.70)、(51.88, 3.70)",Slab_14、Slab_05,优先坐椅再回,Slab_15 底部两只，顺便清中间的弱小悔罪者。,
+65,弱小悔罪者,Slab Prisoner Fly New,2,6,4,常规,罪石牢狱,Slab_14,"(5.29, 2.33)、(24.38, 2.20)",Slab_15,优先坐椅再回,两房均在低处，Slab_14 右侧一只默认隐藏。,
+66,仆从博兰,Weaver Servitor Large,4,5,1,常规,雪灵山,Peak_04d,"(63.55, 7.44)",Peak_02,优先坐椅再回,先去 Peak_04d 右下，若从下方攀山，也可找 Peak_02 近顶个体。,
+67,库特勒,Squid,5,10,5,常规,双子岛,Bay_Island_Twins,"高处 (256.37, 91.83)、(261.65, 79.91)",Bay_Mansion、Bay_03、Bay_04、Bay_Raft,优先回椅或船上休息，再查原处,先靠近墙壁和水面引出。双子岛高处两只，低处有互斥场景组。返程可在庄园、木筏或海湾通道补。,https://hollowknight.wiki/w/Kuttler
+68,肥胖格罗尔,Gull Mid,4,10,6,常规,双子岛,Bay_Island_Twins,"(203.76, 73.90)",Bay_Island_Clam、Bay_Island_Test、Bay_Mansion、Bay_Fort_06、Bay_Island_Pillars,优先回椅或船上休息，再查原处,双子岛、蛤咬湾、尖滩礁、庄园、堡垒和大石柱群登高顺手击杀。,
+69,贪食者阿伯沙姆,Gull Boss,0,1,1,首领,大石柱群,Bay_Island_Pillars,"(109.85, 175.11)",,按流程结算,击退湾内船长后接狩猎祈愿，找咸壳酒馆格莉，屋顶击退巨鸟再回话。只有大石柱群顶部终战计入。,https://hollowknight.wiki/w/Abersham_the_Insatiable_%28Wish%29 https://hollowknight.wiki/w/The_Salty_Shell
+70,鼓风蚌,Clam Air,5,8,3,特殊攻击,蛤咬湾,Bay_Island_Clam,"低层 (358.80, 7.03)，可重复",,同点约 5 秒,等张口从上方下劈，或投爆燃囊让它吞下。同点约五秒重生。,https://hollowknight.wiki/w/Gust_Clam
+71,蚌兽,Clam Goomba,3,8,5,常规,蛤咬湾,Bay_Island_Clam,下层 x≈382～386，另有高处两只,Bay_Cave_05,优先回椅或船上休息，再查原处,蛤咬湾下段右侧三只，高处两只。溺亡海渊另两只。,
+72,跃水飞鳞,Flying Reelbug,0,40,40,小游戏,纺络湾,Bay_01,"(149.72, 11.88)",Bay_Open_Sea,多次小游戏累计,解救船虫后从湾内摊位开始海面小游戏，累计打落 40 只。大飞鳞要两击，得分与击杀数分开。,https://hollowknight.wiki/w/Brig_Key https://hollowknight.wiki/w/Boatbug https://hollowknight.wiki/w/Flinnskipper
+73,钩隐士,Catcher,0,12,12,常规,尖滩礁,Bay_Island_Test,"(391.28, 9.95)、(403.63, 12.65) 等 5 处",Bay_Raft,优先回椅或船上休息，再查原处,尖滩礁沿地面从左到右五只，捕捞者木筏任务有三只。,
+74,叉隐士,Catcher Long,0,10,10,常规,尖滩礁,Bay_Island_Test,"(372.08, 14.72)、(514.92, 9.05)",Bay_Raft,优先回椅或船上休息，再查原处,尖滩礁地面 x≈372、515 两只，来回核对刷新。木筏任务另两只。,
+75,翼隐士,Catcher Fly,0,8,8,常规,尖滩礁,Bay_Island_Test,"(403.45, 41.53)、(482.81, 18.00)",Bay_Raft,优先回椅或船上休息，再查原处,尖滩礁 x≈403 的高处和 x≈483 的低空，木筏任务另三只。,
+76,钩索劫掠者,Pirate Hookshot,0,32,32,首领联动,劫掠者堡垒,Bay_Fort_05,堡垒或舰队，船长联动,Bay_Armada,按流程结算,随流程打，蓝血船长终战联动补全。,
+77,桅蝇劫掠者,Pirate Hookfly,0,15,15,首领联动,劫掠者堡垒,Bay_Fort_04,堡垒或舰队，船长联动,Bay_Fort_05、Bay_Armada,按流程结算,随流程打，蓝血船长终战联动补全。,
+78,火炮劫掠者,Pirate Fly,0,32,32,首领联动,劫掠者堡垒,Bay_Fort_03,堡垒或舰队，船长联动,Bay_Armada,按流程结算,随流程打，蓝血船长终战联动补全。,
+79,投掷劫掠者,Pirate Cannonball,0,12,12,首领联动,劫掠者堡垒,Bay_Fort_03,堡垒或舰队，船长联动,Bay_Armada、Bay_Ship_08,按流程结算,随流程打，蓝血船长终战联动补全。,
+80,钳爪劫掠者,Pirate Crab,0,12,12,首领联动,劫掠者堡垒,Bay_Fort_09,堡垒或舰队，船长联动,Bay_Ship_06、Bay_Armada,按流程结算,随流程打，蓝血船长终战联动补全。,
+81,班头劫掠者,Pirate Huge,0,2,2,首领联动,劫掠者堡垒,Bay_Fort_08,堡垒或舰队，船长联动,Bay_Armada,按流程结算,随流程打，蓝血船长终战联动补全。,
+82,蓝血船长,Pirate Boss,0,1,1,首领,孵育崖,Bay_Treasure_Island,"(295.00, 57.78)",,按流程结算,纺络湾首战后找米戈。击败恐怖之爪交磁石，再去孵育崖，穿过舰队、无畏号并击败船长，完成战后对话和缚丝。,https://hollowknight.wiki/w/Captain_Blueblood https://hollowknight.wiki/w/Sea_of_Sorrow_%28Wish%29
+83,绿藻斯奎布,Prawn Kelp,0,10,10,常规,溺亡海渊,Bay_Cave_04,"(67.86, 19.73)、(108.61, 5.09)",Bay_Cave_05、Bay_Cave_01、Bay_Cave_06、Bay_Cave_03、Bay_Cave_08、Bay_Cave_07、Bay_Cave_11,优先坐椅再回,靠近海藻和地面引出。04、05 各两只，01、03、06、07、08、11 各一只。09 有默认隐藏个体，不计入这十处。,https://hollowknight.wiki/w/Greensquib
+84,劳拉,Jelly Tiny,0,40,40,常规,溺亡海渊,Bay_Cave_02,"(32.12, 16.95)、(34.61, 19.04) 等 14 处",Bay_Cave_06、Bay_Cave_05、Bay_Cave_09、Bay_Cave_04、Bay_Cave_11,先试换房，未刷新再坐椅,引小水母排队撞墙自爆也计数。02、06 的场景预设分别 14、11，另可在恐怖之爪战补。,https://hollowknight.wiki/w/Laola https://hollowknight.wiki/w/Dreadclaw
+85,劳穆,Jelly Giant,0,4,4,特殊攻击,溺亡海渊,Bay_Cave_06,"(21.30, 44.80)、(35.15, 82.42) 等 4 处",Bay_Cave_12、Bay_Cave_02,优先坐椅再回,普通织针无效，用丝技或爆燃囊，击杀后立即离开盐爆范围。06 或 12 单房各有四只。,https://hollowknight.wiki/w/Laomuu
+86,恐怖之爪,Pirate Boss Kelp,0,1,1,首领,溺亡海渊,Bay_Cave_11,"(177.81, 54.67)",,按流程结算,接悲恸之海并找米戈。沿磁石踪迹到 11，长椅右上调查遗体，清两波再打首领。,https://hollowknight.wiki/w/Dreadclaw https://hollowknight.wiki/w/Sea_of_Sorrow_%28Wish%29
+87,生命飞籽,Lifeblood Fly,4,8,4,动态生成,加莫加,Bay_Island,"(378.86, 42.21)",Bay_Island_Basement、Bay_Island_Basement_03、Crawl_09、Crawl_03、Bonegrave,换下一个生质茧,先敲开蓝色生质茧，再追击飞出的虫。所列为茧的位置，地下实验室坍塌后优先地面和感染区。,https://hollowknight.wiki/w/Winged_Lifeseed https://hollowknight.wiki/w/Gamorga
+88,生质幼虫,Bone Worm BlueBlood,13,15,2,特殊条件,沙噬虫道,Crawl_09,"(49.57, 13.13)、(66.19, 49.30) 等 4 处",Crawl_03、Crawl_05、Crawl_07,优先坐椅再回,仅感染状态，Crawl_09 四只与生质茧同房。普通幼虫不计。,
+89,爬行啄虫,Woodtock Small,0,8,8,常规,加莫加,Bay_Island,"(248.64, 42.97)、(252.36, 40.27) 等 8 处",Bay_Island_Basement,优先回椅或船上休息，再查原处,加莫加岛地面八只，优先绕岛清。坍塌前地下另有两只。,https://hollowknight.wiki/w/Gamorga
+90,潜行啄虫,Woodtock Large,0,6,6,常规,加莫加,Bay_Island,"(280.15, 21.66)、(323.69, 100.72)、(349.30, 87.17)",Bay_Island_Basement,优先回椅或船上休息，再查原处,岛地面三只，往返补足六。地下预设仅坍塌前。,https://hollowknight.wiki/w/Gamorga
+91,生质异化的库特勒,Squid Blueblood,0,8,8,常规,加莫加,Bay_Island,"(263.83, 83.01)、(326.68, 75.29) 等 5 处",,优先回椅或船上休息，再查原处,岛地面五只，右下两只，沿上半岛再找三只，往返补足。普通库特勒不计。,https://hollowknight.wiki/w/Gamorga https://hollowknight.wiki/w/Plasmified_Kuttler
+92,生质拉克斯,Blueblood Whale,0,1,1,首领,加莫加,Bay_Island_Basement_boss,"(318.48, 15.89)",,按流程结算,岛上三阀全开，到山顶实验室拿钥匙，回底部下潜，调查下层石碑触发战斗。攻击头与上身。,https://hollowknight.wiki/w/Gamorga https://hollowknight.wiki/w/Plasmalax
+93,生质迪娅,Blueblood Angel,0,1,1,首领,溺亡海渊,Bay_Cave_10,水面 x≈13～63，y≈7,,按流程结算,捕获并向庄园管家交售 36 种不同水生虫后拿卧房钥匙，进庄园主卧取蓝血饵。到海渊最深池投线触发，再击败首领。,https://hollowknight.wiki/w/Bedchamber_Key https://hollowknight.wiki/w/Lifeblood_Lure https://hollowknight.wiki/w/Plasmidia
+94,阴影爬虫,Abyss Crawler,14,16,2,常规,深渊,Abyss_05,"(83.06, 65.37)、(170.33, 21.42)",Abyss_02、Abyss_03,先试换房，未刷新再坐椅,Abyss_05 两只，与阴影冲锋者同房。,
+95,阴影冲锋者,Abyss Crawler Large,5,6,1,常规,深渊,Abyss_05,"(143.25, 67.24)",Abyss_04、Abyss_06,优先坐椅再回,Abyss_05 中右上，路过 04 或 06 也各有一只。,
+96,加尔皮德,Centipede Trap,22,30,8,动态生成,摇篮圣所上方,Cradle_Destroyed_Challenge_01,x≈25～33，y≈99,,停在虫道口反复触发,守下段虫群通道，近身触发后站边角逐只打。用重伤害一次可记四只，缺八只。记录的是通道触发节点。,https://hollowknight.wiki/w/Garpid
+97,伊莫巴,Spike Lazy Flyer,0,4,4,特殊条件,摇篮圣所上方,Cradle_Destroyed_Challenge_01,x≈19～35，y≈362～447,,等替补虫飘入,上段 y≈362～447 的浮空虫，从侧面或下方击杀四只，背甲抗下劈。,https://hollowknight.wiki/w/Imoba
+98,沙行虫,Surface Scuttler,0,10,10,特殊条件,无名镇,Abandoned_town,右端 x≈315～337，y≈7,,拉远后折返,地表小虫靠近就钻沙，快速击杀，拉开距离返回可重刷。两端都有，右端四只很集中。,https://hollowknight.wiki/w/Skrill

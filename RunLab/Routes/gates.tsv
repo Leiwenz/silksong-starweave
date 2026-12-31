@@ -1,0 +1,1769 @@
+scene	zone	exit	target	entry	x	y	activeSelfAndParents	enabled	inactive	door	parents	check
+Abandoned_town	39	door1	Cradle_Destroyed_Challenge_Bench	door1	260.92	3.91	1	1	0	1	Inspect Door	static
+Abandoned_town	39	bot1	Cradle_Destroyed_Challenge_01	top1	194.24	0.0	1	1	0	0		static
+Abyss_01	37	right2	Abyss_02b	left2	50.5	150.0	1	1	0	0		static
+Abyss_01	37	left1	Abyss_06	right1	-0.5	29.0	1	1	0	0		static
+Abyss_01	37	right4	Abyss_07	left1	50.5	31.0	1	1	0	0		static
+Abyss_01	37	right3	Abyss_04	left1	50.5	118.0	1	1	0	0		static
+Abyss_02	37	left1	Abyss_02b	right1	-0.5	11.0	1	1	0	0		static
+Abyss_02	37	right1	Abyss_03	left1	192.5	23.0	1	1	0	0		static
+Abyss_02b	37	left2	Abyss_01	right2	-0.5	15.0	1	1	0	0		static
+Abyss_02b	37	top1	Abyss_11	bot1	169.0	55.5	1	1	0	0		static
+Abyss_02b	37	right1	Abyss_02	left1	228.5	17.0	1	1	0	0		static
+Abyss_03	37	door1	Room_Diving_Bell_Abyss	left1	58.86	27.91	0	1	0	1	Diving Bell States/Diving Bell Broken	static
+Abyss_03	37	left2	Abyss_13	right1	-0.5	73.0	1	1	0	0		static
+Abyss_03	37	left1	Abyss_02	right1	-0.5	6.0	1	1	0	0		static
+Abyss_03	37	door2	Room_Diving_Bell_Abyss_Fixed	left1	55.39	27.94	0	1	0	1	Diving Bell States/Gone/Diving Bell Upgraded	static
+Abyss_04	37	left1	Abyss_01	right3	-0.5	61.0	1	1	0	0		static
+Abyss_05	37	right1	Abyss_08	left1	178.0	94.0	1	1	0	0		static
+Abyss_05	37	left2	Abyss_12	right2	10.0	9.0	1	1	0	0		static
+Abyss_06	37	right1	Abyss_01	left1	60.5	11.0	1	1	0	0		static
+Abyss_07	37	left1	Abyss_01	right4	-0.5	9.0	1	1	0	0		static
+Abyss_07	37	right1	Abyss_12	left1	130.5	9.0	1	1	0	0		static
+Abyss_08	37	left1	Abyss_05	right1	4.0	94.0	1	1	0	0		static
+Abyss_09	37	top1	Dock_06_Church	bot1	30.0	1023.5	1	1	0	0		static
+Abyss_09	37	bot1	Abyss_13	top1	49.0	-0.5	1	1	0	0		static
+Abyss_11	37	right1	Abyss_13	left1	44.5	49.0	1	1	0	0		static
+Abyss_11	37	bot1	Abyss_02b	top1	35.0	-0.5	1	1	0	0		static
+Abyss_12	37	right2	Abyss_05	left2	33.5	9.0	1	1	0	0		static
+Abyss_12	37	left1	Abyss_07	right1	-0.5	9.0	1	1	0	0		static
+Abyss_13	37	left1	Abyss_11	right1	-0.5	19.0	1	1	0	0		static
+Abyss_13	37	right1	Abyss_03	left2	240.5	14.0	1	1	0	0		static
+Abyss_13	37	top1	Abyss_09	bot1	21.0	36.5	1	1	0	0		static
+Abyss_Cocoon	37	door_entry	Abyss_Cocoon		29.16	5.65	1	1	1	1	Boss Control	missingEntry
+Abyss_Cocoon	37	door_test	Abyss_Cocoon	door_entry	18.7	5.65	0	1	0	1		static
+Ant_02	11	left1	Bone_08	right3	0.5	7.0	1	1	0	0		static
+Ant_02	11	right1	Ant_03	left2	130.5	8.0	1	1	0	0		static
+Ant_03	11	left2	Ant_02	right1	-0.5	7.0	1	1	0	0		static
+Ant_03	11	right3	Ant_04_left	left1	50.5	54.0	1	1	0	0		static
+Ant_04	11	right1	Ant_14	left3	384.5	12.0	1	1	0	0		static
+Ant_04	11	left1	Ant_04_mid	right1	229.5	13.0	1	1	0	0		static
+Ant_04_left	11	left1	Ant_03	right3	-0.5	13.0	1	1	0	0		static
+Ant_04_left	11	right1	Ant_04_mid	left1	145.5	9.0	1	1	0	0		static
+Ant_04_mid	11	left1	Ant_04_left	right1	139.5	9.0	1	1	0	0		static
+Ant_04_mid	11	right1	Ant_04	left1	235.5	13.0	1	1	0	0		static
+Ant_05b	11	right1	Ant_14	left4	120.5	6.0	1	1	0	0		static
+Ant_05b	11	bot1	Bone_East_04b	top1	22.0	-0.5	1	1	0	0		static
+Ant_05b	11	bot2	Bone_East_04	top2	88.0	-0.5	1	1	0	0		static
+Ant_05c	11	left1	Ant_14	right2	-0.5	6.0	1	1	0	0		static
+Ant_05c	11	right1	Ant_09	left1	84.5	32.0	1	1	0	0		static
+Ant_08	11	top1	Halfway_01	bot1	40.5	90.0	1	1	0	0	Battle Scene	static
+Ant_09	11	left1	Ant_05c	right1	-0.5	17.0	1	1	0	0		static
+Ant_09	11	right1	Bone_East_11	left1	170.5	37.0	1	1	0	0		static
+Ant_14	11	left1	Ant_Merchant	right1	-0.5	93.0	1	1	0	0		static
+Ant_14	11	left2	Ant_17	right1	-0.5	70.0	1	1	0	0		static
+Ant_14	11	right3	Ant_20	left1	29.5	13.0	1	1	0	0		static
+Ant_14	11	right2	Ant_05c	left1	29.5	64.0	1	1	0	0		static
+Ant_14	11	left4	Ant_05b	right1	-0.5	7.0	1	1	0	0		static
+Ant_14	11	left3	Ant_04	right1	-0.5	29.0	1	1	0	0		static
+Ant_14	11	left5	Ant_21	right1	1.0	120.0	1	1	0	0		static
+Ant_17	11	right1	Ant_14	left2	60.5	7.0	1	1	0	0		static
+Ant_19	11	left1	Ant_20	door1	8.0	18.5	1	1	0	0		static
+Ant_19	11	door_memoryEnd			20.26	34.62	1	1	1	0		entryOnly
+Ant_20	11	left1	Ant_14	right3	-0.5	11.0	1	1	0	0		static
+Ant_20	11	door1	Ant_19	left1	183.74	32.79	1	1	0	1	Chapel Door Control	static
+Ant_21	11	right1	Ant_14	left5	110.0	77.0	1	1	0	0		static
+Ant_Merchant	11	right1	Ant_14	left1	152.5	12.0	1	1	0	0		static
+Ant_Queen	16	left1	Bone_East_25	door1	2.5	24.0	1	1	0	0		static
+Ant_Queen	16	door_wakeOnGround			27.75	20.29	1	1	1	0	Memory Group	entryOnly
+Aqueduct_01	38	right1	Aqueduct_02	left1	265.5	30.0	1	1	0	0		static
+Aqueduct_01	38	left1	Arborium_11	right1	-0.5	24.0	1	1	0	0		static
+Aqueduct_02	38	right1	Aqueduct_03	left1	28.5	9.0	1	1	0	0		static
+Aqueduct_02	38	left3	Aqueduct_07	right1	1.5	46.0	1	1	0	0		static
+Aqueduct_02	38	left2	Aqueduct_04	right1	0.5	9.0	1	1	0	0		static
+Aqueduct_02	38	left1	Aqueduct_01	right1	-0.5	109.0	1	1	0	0		static
+Aqueduct_02	38	right2	Bellway_Aqueduct	left1	29.5	101.0	1	1	0	0		static
+Aqueduct_02	38	right3	Aqueduct_08	left1	25.71	46.0	1	1	0	0		static
+Aqueduct_03	38	right1	Aqueduct_05	left1	258.92	16.28	1	1	0	0		static
+Aqueduct_03	38	left1	Aqueduct_02	right1	1.0	12.0	1	1	0	0		static
+Aqueduct_03	38	top1	Aqueduct_06	bot1	85.0	44.5	1	1	0	0		static
+Aqueduct_04	38	right1	Aqueduct_02	left2	184.5	28.0	1	1	0	0		static
+Aqueduct_04	38	door1	Room_Huntress	left1	93.24	11.65	1	1	0	1		static
+Aqueduct_04	38	bot1	Shadow_01	top1	146.0	-0.5	1	1	0	0		static
+Aqueduct_05	38	left1	Aqueduct_03	right1	10.37	19.03	1	1	0	0		static
+Aqueduct_05	38	right1	Bay_05	left1	331.5	17.0	1	1	0	0		static
+Aqueduct_05_caravan		door2	Room_Caravan_Spa	left1	128.99	8.66	1	1	1	1	Caravan_States/Fleatopia	static
+Aqueduct_05_caravan		door_caravanTravelEnd			118.63	8.53	1	1	1	0	Caravan_States/Fleatopia	entryOnly
+Aqueduct_06	38	bot1	Aqueduct_03	top1	24.0	-0.5	1	1	0	0		static
+Aqueduct_06	38	left1	Bellway_Aqueduct	right1	1.0	111.0	1	1	0	0		static
+Aqueduct_06	38	left2	Aqueduct_08	right1	-0.5	9.0	1	1	0	0		static
+Aqueduct_07	38	right1	Aqueduct_02	left3	40.0	6.5	1	1	0	0		static
+Aqueduct_08	38	left1	Aqueduct_02	right3	1.5	8.0	1	1	0	0		static
+Aqueduct_08	38	right1	Aqueduct_06	left2	60.5	8.0	1	1	0	0		static
+Arborium_01	6	left2	Arborium_09	right2	-0.5	13.0	1	1	0	0		static
+Arborium_01	6	right3	Arborium_06	left1	29.5	98.0	1	1	0	0		static
+Arborium_01	6	left3	Arborium_Tube	right1	-0.5	119.0	1	1	0	0		static
+Arborium_01	6	right1	Arborium_08	left1	29.5	141.0	1	1	0	0		static
+Arborium_01	6	bot1	Song_25	top1	14.0	-0.5	1	1	0	0		static
+Arborium_01	6	left1	Arborium_09	right1	-0.5	100.0	1	1	0	0		static
+Arborium_01	6	right5	Arborium_04	left1	29.5	13.0	1	1	0	0		static
+Arborium_01	6	right2	Arborium_07	left1	29.5	126.0	1	1	0	0		static
+Arborium_01	6	right4	Arborium_02	left1	29.5	42.0	1	1	0	0		static
+Arborium_02	6	right1	Arborium_03	left3	132.5	10.0	1	1	0	0		static
+Arborium_02	6	left1	Arborium_01	right4	-0.5	10.0	1	1	0	0		static
+Arborium_03	6	left1	Arborium_06	right1	-0.5	98.0	1	1	0	0		static
+Arborium_03	6	left3	Arborium_02	right1	-0.5	42.0	1	1	0	0		static
+Arborium_03	6	left4	Arborium_04	right1	-0.5	13.0	1	1	0	0		static
+Arborium_03	6	left2	Arborium_05	right1	-0.5	69.0	1	1	0	0		static
+Arborium_03	6	right1	Arborium_10	left1	29.5	42.0	1	1	0	0		static
+Arborium_03	6	right2	Arborium_11	left1	29.5	13.0	1	1	0	0		static
+Arborium_04	28	left1	Arborium_01	right5	-0.5	8.0	1	1	0	0		static
+Arborium_04	28	right1	Arborium_03	left4	132.5	8.0	1	1	0	0		static
+Arborium_05	6	top1	Arborium_06	bot1	66.0	29.5	1	1	0	0		static
+Arborium_05	6	right1	Arborium_03	left2	132.5	10.0	1	1	0	0		static
+Arborium_06	6	right1	Arborium_03	left1	132.5	10.0	1	1	0	0		static
+Arborium_06	6	bot1	Arborium_05	top1	66.0	-0.5	1	1	0	0		static
+Arborium_06	6	left1	Arborium_01	right3	-0.5	10.0	1	1	0	0		static
+Arborium_07	6	left1	Arborium_01	right2	1.0	8.0	1	1	0	0		static
+Arborium_07	6	top1	Arborium_08	bot1	75.0	21.5	1	1	0	0		static
+Arborium_08	6	bot1	Arborium_07	top1	75.0	2.0	1	1	0	0		static
+Arborium_08	6	left1	Arborium_01	right1	-0.5	7.0	1	1	0	0		static
+Arborium_09	6	right1	Arborium_01	left1	66.5	98.0	1	1	0	0		static
+Arborium_09	6	right2	Arborium_01	left2	66.5	13.0	1	1	0	0		static
+Arborium_10	6	left1	Arborium_03	right1	0.5	6.0	1	1	0	0		static
+Arborium_11	6	left1	Arborium_03	right2	-0.5	13.0	1	1	0	0		static
+Arborium_11	6	right1	Aqueduct_01	left1	222.5	32.0	1	1	0	0		static
+Arborium_Tube	6	right1	Arborium_01	left3	32.5	7.0	1	1	0	0		static
+Arborium_Tube	6	door_tubeEnter			16.08	6.24	1	1	1	1	City Travel Tube	entryOnly
+Aspid_01	13	bot5	Bonetown	top5	57.0	-0.5	1	1	0	0		static
+Aspid_01	13	top1	Coral_19	bot1	24.5	273.5	1	1	0	0		static
+Aspid_01	13	right3	Mosstown_02	left1	80.5	69.0	1	1	0	0		static
+Aspid_01	13	bot3	Bonetown	top3	35.0	-0.5	1	1	0	0		static
+Aspid_01	13	left2	Crawl_04	right1	-0.5	31.0	1	1	0	0		static
+Aspid_01	13	top4	Coral_19	bot4	44.0	273.5	1	1	0	0		static
+Aspid_01	13	top3	Coral_19	bot3	37.5	273.5	1	1	0	0		static
+Aspid_01	13	right2	Shellwood_08c	left1	72.0	219.0	1	1	0	0		static
+Aspid_01	13	top5	Coral_19	bot5	50.5	273.5	1	1	0	0		static
+Aspid_01	13	bot4	Bonetown	top4	45.5	-0.5	1	1	0	0		static
+Aspid_01	13	top6	Coral_19	bot6	57.0	273.5	1	1	0	0		static
+Aspid_01	13	bot2	Bonetown	top2	70.0	-0.5	1	1	0	0		static
+Aspid_01	13	right4	Bone_11	left1	80.5	18.0	1	1	0	0		static
+Aspid_01	13	left1	Crawl_01	right1	-0.5	171.0	1	1	0	0		static
+Aspid_01	13	top2	Coral_19	bot2	31.0	273.5	1	1	0	0		static
+Aspid_01	13	bot1	Bonetown	top1	26.0	-0.5	1	1	0	0		static
+Aspid_01	13	top7	Coral_19	bot7	63.5	273.5	1	1	0	0		static
+Bay_01	14	door2	Bay_House	right1	47.76	21.13	1	1	0	1		static
+Bay_01	14	top2	Bay_02	bot2	207.0	105.5	1	1	0	0		static
+Bay_01	14	top6	Bay_02	bot6	305.0	105.5	1	1	0	0		static
+Bay_01	14	top5	Bay_02	bot5	280.5	105.5	1	1	0	0		static
+Bay_01	14	top3	Bay_02	bot3	231.5	105.5	1	1	0	0		static
+Bay_01	14	door_arriveAtBay			153.25	8.52	1	1	1	1		entryOnly
+Bay_01	14	top8	Bay_02	bot8	382.0	105.5	1	1	0	0		static
+Bay_01	14	door_arriveAtBay_BlueIslandReady			153.25	8.52	1	1	1	1		entryOnly
+Bay_01	14	left1	Bay_03	right1	22.0	35.0	1	1	0	0		static
+Bay_01	14	top9	Bay_02	bot9	1326.0	105.5	1	1	0	0		static
+Bay_01	14	top7	Bay_02	bot7	329.5	105.5	1	1	0	0		static
+Bay_01	14	door1	Bay_Shop	left1	131.21	9.85	0	1	0	1	pirate states/post	static
+Bay_01	14	top4	Bay_02	bot4	256.0	105.5	1	1	0	0		static
+Bay_01	14	top1	Bay_02	bot1	146.0	105.5	1	1	0	0		static
+Bay_01	14	door1	Bay_Shop	left1	131.21	9.85	0	1	0	1	pirate states/pre	static
+Bay_01	14	door_wakeAfterCatchingGameDeath			154.98	9.94	1	1	1	0		entryOnly
+Bay_01	14	door_gameEnd			152.71	8.52	1	1	1	0		entryOnly
+Bay_01	14	door_arriveByBoat			161.72	8.38	0	1	1	0	Ocean Parent/Ocean Set Parent/bay_travel_boat/scaleable folder/art/states/travel	entryOnly
+Bay_01	14	bot_sub	Bay_Submersible	top1	44.76	8.24	1	1	0	0	Ocean Parent/submersible_outer	static
+Bay_01	14	door_fastTravelExit			48.47	11.78	1	1	1	1	Ocean Parent/submersible_outer	entryOnly
+Bay_02	14	bot9	Bay_01	top8	1331.0	-0.5	1	1	0	0		static
+Bay_02	14	bot8	Bay_01	top8	387.5	-0.5	1	1	0	0		static
+Bay_02	14	bot5	Bay_01	top5	175.5	-0.5	1	1	0	0		static
+Bay_02	14	bot6	Bay_01	top6	204.0	-0.5	1	1	0	0		static
+Bay_02	14	top1	Bay_05	bot1	203.5	185.5	1	1	0	0		static
+Bay_02	14	bot3	Bay_01	top3	118.5	-0.5	1	1	0	0		static
+Bay_02	14	left1	Bay_06	right1	-0.5	82.0	1	1	0	0		static
+Bay_02	14	bot4	Bay_01	top4	147.0	-0.5	1	1	0	0		static
+Bay_02	14	bot7	Bay_01	top7	232.5	-0.5	1	1	0	0		static
+Bay_02	14	bot1	Bay_01	top1	37.0	1.63	1	1	0	0		static
+Bay_02	14	bot2	Bay_01	top2	90.0	-0.5	1	1	0	0		static
+Bay_03	14	right1	Bay_01	left1	29.5	46.0	1	1	0	0		static
+Bay_03	14	left1	Bay_04	right1	-0.5	83.0	1	1	0	0		static
+Bay_04	36	left1	Shadow_23	right1	2.5	11.0	1	1	0	0		static
+Bay_04	36	right1	Bay_03	left1	310.5	10.0	1	1	0	0		static
+Bay_05	14	left1	Aqueduct_05	right1	2.5	139.0	1	1	0	0		static
+Bay_05	14	bot1	Bay_02	top1	67.5	-0.5	1	1	0	0		static
+Bay_06	14	right1	Bay_02	left1	90.5	24.0	1	1	0	0		static
+Bay_Armada	44	bot2	Bay_Ship_01	top1	898.23	32.98	1	1	0	0		static
+Bay_Armada	44	bot_sub	Bay_Submersible	top1	58.39	6.74	1	1	0	0	Ocean Parent fast flow/submersible_outer	static
+Bay_Armada	44	door_fastTravelExit			62.1	10.28	1	1	1	1	Ocean Parent fast flow/submersible_outer	entryOnly
+Bay_Armada	44	bot1		top1	898.26	33.0	0	1	0	0	Boss_Galleon	entryOnly
+Bay_Cave_01	42	right1	Bay_Cave_09	left1	150.5	34.0	1	1	0	0		static
+Bay_Cave_01	42	door_fastTravelExit			20.71	33.47	1	1	1	1	Group/submersible_outer	entryOnly
+Bay_Cave_01	42	bot_sub	Bay_Submersible	top1	17.0	29.93	1	1	0	0	Group/submersible_outer	static
+Bay_Cave_02	42	left1	Bay_Cave_05	right1	-0.5	12.0	1	1	0	0		static
+Bay_Cave_02	42	right1	Bay_Cave_11	left1	220.5	31.0	1	1	0	0		static
+Bay_Cave_03	42	left1	Bay_Cave_08	right1	-0.5	10.0	1	1	0	0		static
+Bay_Cave_03	42	right1	Bay_Cave_06	left1	185.5	10.0	1	1	0	0		static
+Bay_Cave_04	42	bot1	Bay_Cave_Sub	top1	22.5	19.51	1	1	0	0		static
+Bay_Cave_04	42	top1	Bay_Cave_05	bot1	118.0	40.5	1	1	0	0		static
+Bay_Cave_04	42	right1	Bay_Cave_12	left1	190.5	6.0	1	1	0	0		static
+Bay_Cave_05	42	left1	Bay_Cave_06	right2	-0.5	49.0	1	1	0	0		static
+Bay_Cave_05	42	bot1	Bay_Cave_04	top1	125.5	-0.5	1	1	0	0		static
+Bay_Cave_05	42	right1	Bay_Cave_02	left1	194.5	8.0	1	1	0	0		static
+Bay_Cave_06	42	right2	Bay_Cave_05	left1	80.5	115.68	1	1	0	0		static
+Bay_Cave_06	42	right3	Bay_Cave_Sub	left1	42.35	21.03	1	1	0	0	sub	static
+Bay_Cave_06	42	left1	Bay_Cave_03	right1	-0.5	13.0	1	1	0	0		static
+Bay_Cave_06	42	right1	Bay_Cave_09	left2	80.5	141.0	1	1	0	0		static
+Bay_Cave_07	42	left1	Bay_Cave_12	right1	-0.5	5.0	1	1	0	0		static
+Bay_Cave_08	42	right1	Bay_Cave_03	left1	148.5	29.0	1	1	0	0		static
+Bay_Cave_09	42	left1	Bay_Cave_01	right1	-0.5	61.0	1	1	0	0		static
+Bay_Cave_09	42	left2	Bay_Cave_06	right1	-0.5	9.0	1	1	0	0		static
+Bay_Cave_10	42	left1	Bay_Cave_10	right1	-0.5	-98.0	1	1	0	0		static
+Bay_Cave_10	42	right1	Bay_Cave_12	left2	120.0	104.0	1	1	0	0		static
+Bay_Cave_11	42	left1	Bay_Cave_02	right1	-0.5	9.0	1	1	0	0		static
+Bay_Cave_12	42	left1	Bay_Cave_04	right1	-0.5	137.0	1	1	0	0		static
+Bay_Cave_12	42	right1	Bay_Cave_07	left1	64.5	63.0	1	1	0	0		static
+Bay_Cave_12	42	left2	Bay_Cave_10	right1	-0.5	13.0	1	1	0	0		static
+Bay_Cave_Sub	42	top1	Bay_Cave_04	bot1	59.0	43.5	1	1	0	0		static
+Bay_Cave_Sub	42	left1	Bay_Cave_06	right3	1.16	13.22	1	1	0	0		static
+Bay_Fort_01	43	top3	Bay_Fort_06	bot3	296.59	55.5	1	1	0	0		static
+Bay_Fort_01	43	top5	Bay_Fort_06	bot5	268.26	55.5	1	1	0	0		static
+Bay_Fort_01	43	top11	Bay_Fort_06	bot11	-363.8	55.5	1	1	0	0		static
+Bay_Fort_01	43	top8	Bay_Fort_06	bot8	177.7	55.5	1	1	0	0		static
+Bay_Fort_01	43	top6	Bay_Fort_06	bot6	248.02	55.5	1	1	0	0		static
+Bay_Fort_01	43	top9	Bay_Fort_06	bot9	127.47	55.5	1	1	0	0		static
+Bay_Fort_01	43	top2	Bay_Fort_06	bot2	308.76	55.5	1	1	0	0		static
+Bay_Fort_01	43	top7	Bay_Fort_06	bot7	217.88	55.5	1	1	0	0		static
+Bay_Fort_01	43	top4	Bay_Fort_06	bot4	284.41	55.5	1	1	0	0		static
+Bay_Fort_01	43	right1	Bay_Fort_02	left2	400.5	12.0	1	1	0	0		static
+Bay_Fort_01	43	top1	Bay_Fort_06	bot1	319.0	55.5	1	1	0	0		static
+Bay_Fort_01	43	top10	Bay_Fort_10	bot7	67.34	55.5	1	1	0	0		static
+Bay_Fort_01	43	door_arriveByBoat			333.57	6.88	1	1	1	0	Ocean Parent/Ocean Set Parent/bay_travel_boat/scaleable folder/art/states/travel	entryOnly
+Bay_Fort_01	43	door_fastTravelExit			332.79	10.28	1	1	1	1	Ocean Parent/submersible_outer	entryOnly
+Bay_Fort_01	43	bot_sub	Bay_Submersible	top1	329.08	6.74	1	1	0	0	Ocean Parent/submersible_outer	static
+Bay_Fort_01b	43	right1	Bay_Fort_02	left2	68.5	8.0	1	1	0	0		static
+Bay_Fort_01b	43	left1	Bay_Fort_01	right1	-0.5	6.0	1	1	0	0		static
+Bay_Fort_02	43	left1	Bay_Fort_06	right3	-0.5	138.0	1	1	0	0		static
+Bay_Fort_02	43	left2	Bay_Fort_01	right1	-0.5	16.0	1	1	0	0		static
+Bay_Fort_02	43	right1	Bay_Fort_03	left1	55.5	100.0	1	1	0	0		static
+Bay_Fort_03	43	right2	Bay_Fort_09	left1	29.5	37.0	1	1	0	0		static
+Bay_Fort_03	43	left1	Bay_Fort_02	right1	-0.33	57.0	1	1	0	0		static
+Bay_Fort_03	43	right1	Bay_Fort_04	left1	29.5	98.0	1	1	0	0		static
+Bay_Fort_03	43	right5	Bay_Fort_11	left2	29.5	59.0	1	1	0	0		static
+Bay_Fort_03	43	right4	Bay_Fort_11	left1	29.5	75.0	1	1	0	0		static
+Bay_Fort_03	43	right3	Bay_Fort_07	left1	29.5	5.0	1	1	0	0		static
+Bay_Fort_04	43	bot1	Bay_Fort_11	top1	65.0	1.0	1	1	0	0		static
+Bay_Fort_04	43	left1	Bay_Fort_03	right1	-0.5	6.0	1	1	0	0		static
+Bay_Fort_05	43	right1	Bay_Fort_10	left2	140.5	6.0	1	1	0	0		static
+Bay_Fort_05	43	left1	Bay_Fort_06	right2	-0.5	6.0	1	1	0	0		static
+Bay_Fort_06	43	bot8	Bay_Fort_01	top8	177.09	-0.5	1	1	0	0		static
+Bay_Fort_06	43	bot10	Bay_Fort_01	top10	36.8	-0.5	1	1	0	0		static
+Bay_Fort_06	43	bot2	Bay_Fort_01	top1	307.92	-0.5	1	1	0	0		static
+Bay_Fort_06	43	right2	Bay_Fort_05	left1	400.5	104.0	1	1	0	0		static
+Bay_Fort_06	43	right3	Bay_Fort_02	left1	400.5	80.0	1	1	0	0		static
+Bay_Fort_06	43	right1	Bay_Fort_12	left1	400.5	160.0	1	1	0	0		static
+Bay_Fort_06	43	bot6	Bay_Fort_01	top6	247.59	-0.5	1	1	0	0		static
+Bay_Fort_06	43	bot3	Bay_Fort_01	top1	295.81	-0.5	1	1	0	0		static
+Bay_Fort_06	43	bot7	Bay_Fort_01	top7	217.35	-0.5	1	1	0	0		static
+Bay_Fort_06	43	bot11	Bay_Fort_01	top11	-824.0	-0.5	1	1	0	0		static
+Bay_Fort_06	43	bot9	Bay_Fort_01	top9	126.94	-0.5	1	1	0	0		static
+Bay_Fort_06	43	bot5	Bay_Fort_01	top5	267.71	-0.5	1	1	0	0		static
+Bay_Fort_06	43	bot4	Bay_Fort_01	top1	283.79	-0.5	1	1	0	0		static
+Bay_Fort_06	43	bot1	Bay_Fort_01	top1	318.0	-0.5	1	1	0	0		static
+Bay_Fort_07	43	top9	Bay_Fort_10	bot9	398.4	70.5	1	1	0	0		static
+Bay_Fort_07	43	top8	Bay_Fort_10	bot8	328.25	70.5	1	1	0	0		static
+Bay_Fort_07	43	top10	Bay_Fort_10	bot10	478.58	70.5	1	1	0	0		static
+Bay_Fort_07	43	top1	Bay_Fort_10	bot1	136.5	70.5	1	1	0	0		static
+Bay_Fort_07	43	top4	Bay_Fort_10	bot4	169.37	70.5	1	1	0	0		static
+Bay_Fort_07	43	top6	Bay_Fort_10	bot6	237.81	70.5	1	1	0	0		static
+Bay_Fort_07	43	top7	Bay_Fort_10	bot7	278.1	70.5	1	1	0	0		static
+Bay_Fort_07	43	top2	Bay_Fort_10	bot2	144.78	70.5	1	1	0	0		static
+Bay_Fort_07	43	top5	Bay_Fort_10	bot5	197.62	70.5	1	1	0	0		static
+Bay_Fort_07	43	top3	Bay_Fort_10	bot3	155.11	70.5	1	1	0	0		static
+Bay_Fort_07	43	bot1	Bay_Fort_Sub	top1	111.83	11.81	0	1	0	0	Armada Vehicles/Present/bay_submersible_pirate_mid_still (1)	static
+Bay_Fort_07	43	left1	Bay_Fort_03	right3	-0.5	45.0	1	1	0	0		static
+Bay_Fort_07	43	top11	Bay_Fort_10	bot11	1319.51	70.5	1	1	0	0		static
+Bay_Fort_08	43	top1	Bay_Fort_15	bot1	4.0	55.5	1	1	0	0		static
+Bay_Fort_08	43	left1	Bay_Fort_12	right1	-0.5	33.0	1	1	0	0		static
+Bay_Fort_08	43	bot1	Bay_Fort_13	top1	25.0	-0.5	1	1	0	0		static
+Bay_Fort_08	43	door_memoryEnd			57.1	3.52	1	1	1	0		entryOnly
+Bay_Fort_08b	43	left1	Bay_Fort_01	right2	-0.5	51.0	1	1	0	0		missingEntry
+Bay_Fort_09	43	left1	Bay_Fort_03	right2	-0.5	6.0	1	1	0	0		static
+Bay_Fort_09	43	right1	Bay_Fort_10	left3	115.5	6.0	1	1	0	0		static
+Bay_Fort_10	43	left4	Bay_Fort_14	right1	-0.5	138.0	1	1	0	0		static
+Bay_Fort_10	43	bot10	Bay_Fort_07	top10	365.98	-0.7	1	1	0	0		static
+Bay_Fort_10	43	bot9	Bay_Fort_07	top9	285.77	-0.7	1	1	0	0		static
+Bay_Fort_10	43	bot8	Bay_Fort_07	top8	215.41	-0.7	1	1	0	0		static
+Bay_Fort_10	43	left3	Bay_Fort_09	right1	-0.5	8.0	1	1	0	0		static
+Bay_Fort_10	43	bot3	Bay_Fort_07	top3	42.25	-0.7	1	1	0	0		static
+Bay_Fort_10	43	bot5	Bay_Fort_07	top5	84.71	-0.7	1	1	0	0		static
+Bay_Fort_10	43	left2	Bay_Fort_05	right1	-0.5	94.0	1	1	0	0		static
+Bay_Fort_10	43	left1	Bay_Fort_13	right1	-0.5	162.0	1	1	0	0		static
+Bay_Fort_10	43	bot11	Bay_Fort_07	top11	1206.6	-0.7	1	1	0	0		static
+Bay_Fort_10	43	bot1	Bay_Fort_07	top1	24.0	-1.0	1	1	0	0		static
+Bay_Fort_10	43	bot2	Bay_Fort_07	top2	32.06	-0.7	1	1	0	0		static
+Bay_Fort_10	43	bot6	Bay_Fort_07	top6	124.88	-0.7	1	1	0	0		static
+Bay_Fort_10	43	bot4	Bay_Fort_07	top4	56.48	-0.7	1	1	0	0		static
+Bay_Fort_10	43	bot7	Bay_Fort_07	top7	165.14	-0.7	1	1	0	0		static
+Bay_Fort_11	43	left1	Bay_Fort_03	right4	-0.5	24.0	1	1	0	0		static
+Bay_Fort_11	43	top1	Bay_Fort_04	bot1	65.0	45.5	1	1	0	0		static
+Bay_Fort_11	43	left2	Bay_Fort_03	right5	-0.5	8.0	1	1	0	0		static
+Bay_Fort_12	43	left1	Bay_Fort_06	right1	-0.5	5.0	1	1	0	0		static
+Bay_Fort_12	43	right1	Bay_Fort_08	left1	66.5	83.0	1	1	0	0		static
+Bay_Fort_13	43	right1	Bay_Fort_10	left1	135.5	15.0	1	1	0	0		static
+Bay_Fort_13	43	top1	Bay_Fort_08	bot1	25.0	50.5	1	1	0	0		static
+Bay_Fort_14	43	right1	Bay_Fort_10	left4	51.5	6.0	1	1	0	0		static
+Bay_Fort_15	43	bot1	Bay_Fort_08	top1	35.5	-0.5	1	1	0	0		static
+Bay_Fort_Sub	43	top1	Bay_Fort_07	bot1	20.36	17.5	1	1	0	0		static
+Bay_House	14	right1	Bay_01	door2	29.76	9.0	1	1	0	0		static
+Bay_House	14	door_wakeOnGround			20.29	7.04	1	1	1	0		entryOnly
+Bay_Island	44	bot1	Bay_Island_Basement	top1	322.5	7.0	1	1	0	0		static
+Bay_Island	44	door1	Bay_Island_Lab	left1	323.01	131.22	1	1	0	1	door_control	static
+Bay_Island	44	door_arriveByBoat			203.63	6.88	1	1	1	0	Ocean Parent/Ocean Set Parent/bay_travel_boat/scaleable folder/art/states/travel	entryOnly
+Bay_Island	44	bot_sub	Bay_Submersible	top1	197.39	6.74	1	1	0	0	Ocean Parent/submersible_outer	static
+Bay_Island	44	door_fastTravelExit			201.1	10.28	1	1	1	1	Ocean Parent/submersible_outer	entryOnly
+Bay_Island_Basement	44	left2	Bay_Island_Basement_03	right2	242.5	12.0	1	1	0	0		static
+Bay_Island_Basement	44	right1	Bay_Island_Basement_02	left1	349.79	128.0	0	1	0	0		missingTarget
+Bay_Island_Basement	44	top1	Bay_Island	bot1	305.0	262.5	1	1	0	0		static
+Bay_Island_Basement_03	44	right2	Bay_Island_Basement	left2	300.5	12.0	1	1	0	0		static
+Bay_Island_Basement_03	44	door_fastTravelExit			42.92	16.92	1	1	1	1	submersible_drop_sequence/sway_parent/submersible parent/submersible_outer	entryOnly
+Bay_Island_Basement_03	44	bot_sub	Bay_Submersible	top1	39.21	13.38	1	1	0	0	submersible_drop_sequence/sway_parent/submersible parent/submersible_outer	static
+Bay_Island_Clam	44	door_arriveByBoat			290.31	6.88	1	1	1	0	Ocean Parent/Ocean Set Parent/bay_travel_boat/scaleable folder/art/states/travel	entryOnly
+Bay_Island_Clam	44	bot_sub	Bay_Submersible	top1	283.39	6.74	1	1	0	0	Ocean Parent/submersible_outer	static
+Bay_Island_Clam	44	door_fastTravelExit			287.1	10.28	1	1	1	1	Ocean Parent/submersible_outer	entryOnly
+Bay_Island_Lab	44	left1	Bay_Island	door1	11.0	13.5	1	1	0	0		static
+Bay_Island_Pillars	44	door_arriveByBoat			87.72	7.48	0	1	1	0	Ocean Parent/Ocean Set Parent/bay_travel_boat/scaleable folder/art/states/travel	entryOnly
+Bay_Island_Pillars	44	bot_sub	Bay_Submersible	top1	88.09	7.34	1	1	0	0	Ocean Parent/submersible_outer	static
+Bay_Island_Pillars	44	door_fastTravelExit			91.8	10.88	1	1	1	1	Ocean Parent/submersible_outer	entryOnly
+Bay_Island_Tavern	44	door1	Bay_Island_Tavern_Interior	left1	289.2	11.49	1	1	0	1		static
+Bay_Island_Tavern	44	door2	Bay_Island_Tavern_Interior	left2	283.58	29.97	1	1	0	1	Gull Attack Control	static
+Bay_Island_Tavern	44	door_arriveByBoat			249.62	6.88	1	1	1	0	Ocean Parent/Ocean Set Parent/bay_travel_boat/scaleable folder/art/states/travel	entryOnly
+Bay_Island_Tavern	44	door_fastTravelExit			245.66	10.28	1	1	1	1	Ocean Parent/submersible_outer	entryOnly
+Bay_Island_Tavern	44	bot_sub	Bay_Submersible	top1	241.95	6.74	1	1	0	0	Ocean Parent/submersible_outer	static
+Bay_Island_Tavern_Interior	44	left1	Bay_Island_Tavern	door1	10.32	10.91	1	1	0	0		static
+Bay_Island_Tavern_Interior	44	left2	Bay_Island_Tavern	door2	20.62	30.82	1	1	0	0		static
+Bay_Island_Test	44	door_arriveByBoat			252.36	6.88	1	1	1	0	Ocean Parent/Ocean Set Parent/bay_travel_boat/scaleable folder/art/states/travel	entryOnly
+Bay_Island_Test	44	door_fastTravelExit			248.12	10.28	1	1	1	1	Ocean Parent/submersible_outer	entryOnly
+Bay_Island_Test	44	bot_sub	Bay_Submersible	top1	244.41	6.74	1	1	0	0	Ocean Parent/submersible_outer	static
+Bay_Island_Twins	44	door_arriveByBoat			144.61	6.88	1	1	1	0	Ocean Parent/Ocean Set Parent/bay_travel_boat/scaleable folder/art/states/travel	entryOnly
+Bay_Island_Twins	44	bot_sub	Bay_Submersible	top1	137.44	6.74	1	1	0	0	Ocean Parent/submersible_outer	static
+Bay_Island_Twins	44	door_fastTravelExit			141.15	10.28	1	1	1	1	Ocean Parent/submersible_outer	entryOnly
+Bay_Mansion	44	left1	Bay_Mansion_Interior_top	right1	400.5	60.0	1	1	0	0		static
+Bay_Mansion	44	bot1	Bay_Mansion_Interior_top	top1	359.0	86.0	1	1	0	0		static
+Bay_Mansion	44	right3	Bay_Mansion_Interior	left1	336.5	43.0	1	1	0	0		static
+Bay_Mansion	44	right4	Bay_Mansion_Interior	left2	349.5	11.0	1	1	0	0		static
+Bay_Mansion	44	right1	Bay_Mansion_Interior_top	left1	333.04	77.2	1	1	0	0		static
+Bay_Mansion	44	right2	Bay_Mansion_Interior_top	left2	339.5	60.0	1	1	0	0		static
+Bay_Mansion	44	left2	Bay_Mansion_Interior	right1	388.0	27.36	1	1	0	0		static
+Bay_Mansion	44	door_arriveByBoat			306.89	6.88	1	1	1	0	Ocean Parent/Ocean Set Parent/bay_travel_boat/scaleable folder/art/states/travel	entryOnly
+Bay_Mansion	44	door_fastTravelExit			308.1	10.28	1	1	1	1	Ocean Parent/submersible_outer	entryOnly
+Bay_Mansion	44	bot_sub	Bay_Submersible	top1	304.39	6.74	1	1	0	0	Ocean Parent/submersible_outer	static
+Bay_Mansion_Basement	44	top1	Bay_Mansion_Interior	bot1	97.0	60.5	1	1	0	0		static
+Bay_Mansion_Interior	44	bot1	Bay_Mansion_Basement	top1	402.0	0.5	1	1	0	0		static
+Bay_Mansion_Interior	44	left1	Bay_Mansion	right3	328.5	41.0	1	1	0	0		static
+Bay_Mansion_Interior	44	left2	Bay_Mansion	right4	342.5	11.0	1	1	0	0		static
+Bay_Mansion_Interior	44	right1	Bay_Mansion	left2	407.5	27.0	1	1	0	0		static
+Bay_Mansion_Interior	44	top1	Bay_Mansion_Interior_top	bot1	393.0	60.5	1	1	0	0		static
+Bay_Mansion_Interior_top	44	right1	Bay_Mansion	left1	418.0	69.0	1	1	0	0		static
+Bay_Mansion_Interior_top	44	left1	Bay_Mansion	right1	316.0	86.0	1	1	0	0		static
+Bay_Mansion_Interior_top	44	top1	Bay_Mansion	bot1	358.0	101.0	1	1	0	0		static
+Bay_Mansion_Interior_top	44	bot1	Bay_Mansion_Interior	top1	393.0	62.0	1	1	0	0		static
+Bay_Mansion_Interior_top	44	left2	Bay_Mansion	right2	325.0	69.0	1	1	0	0		static
+Bay_Open_Sea	44	door_startGame			143.47	7.02	1	1	1	0		entryOnly
+Bay_Open_Sea	44	door_arriveByBoat			144.61	6.88	0	1	1	0	Ocean Parent/Ocean Set Parent/bay_travel_boat/scaleable folder/art/states/travel	entryOnly
+Bay_Pirate_Intro	14	door_wakeTiedUp			66.78	7.53	1	1	1	0	Cutscene Group	entryOnly
+Bay_Pirate_Intro	14	bot1		top1	82.16	7.21	0	1	0	0	Boss_Galleon	entryOnly
+Bay_Raft	44	door_arriveByBoat			322.03	6.88	1	1	1	0	Ocean Parent/Ocean Set Parent/bay_travel_boat/scaleable folder/art/states/travel	entryOnly
+Bay_Raft	44	bot_sub	Bay_Submersible	top1	315.42	6.74	1	1	0	0	Ocean Parent/submersible_outer	static
+Bay_Raft	44	door_fastTravelExit			319.13	10.28	1	1	1	1	Ocean Parent/submersible_outer	entryOnly
+Bay_Ship_01	14	top1	Bay_Armada	bot2	348.87	130.07	1	1	0	0	Base	static
+Bay_Ship_01	14	left1	Bay_Ship_02	right1	224.5	111.5	1	1	0	0	Base	static
+Bay_Ship_01	14	bot1	Bay_Ship_05	top1	335.0	103.0	1	1	0	0	Base	static
+Bay_Ship_02	14	left2	Bay_Ship_08	right1	177.5	84.0	1	1	0	0	Base	static
+Bay_Ship_02	14	right2	Bay_Ship_06	left1	235.5	76.0	1	1	0	0	Base	static
+Bay_Ship_02	14	left3	Bay_Ship_07	right1	181.0	42.0	1	1	0	0	Base	static
+Bay_Ship_02	14	right3	Bay_Ship_04	left1	220.72	53.0	1	1	0	0	Base	static
+Bay_Ship_02	14	right4	Bay_Ship_04	left2	235.5	42.0	1	1	0	0	Base	static
+Bay_Ship_02	14	right1	Bay_Ship_01	left1	235.5	111.0	1	1	0	0	Base	static
+Bay_Ship_02	14	left1	Bay_Ship_03	right1	181.0	111.0	1	1	0	0	Base	static
+Bay_Ship_03	14	right1	Bay_Ship_02	left1	177.5	111.5	1	1	0	0	Base	static
+Bay_Ship_04	14	right2	Bay_Ship_05	left3	324.5	38.5	1	1	0	0	Base	static
+Bay_Ship_04	14	right1	Bay_Ship_05	left2	324.5	56.0	1	1	0	0	Base	static
+Bay_Ship_04	14	left2	Bay_Ship_02	right4	217.5	42.0	1	1	0	0	Base	static
+Bay_Ship_04	14	left1	Bay_Ship_02	right3	217.5	53.0	1	1	0	0	Base	static
+Bay_Ship_05	14	left2	Bay_Ship_04	right1	317.0	56.0	1	1	0	0	Base	static
+Bay_Ship_05	14	top1	Bay_Ship_01	bot1	335.0	105.34	1	1	0	0	Base	static
+Bay_Ship_05	14	left4	Bay_Ship_09	right1	317.0	93.0	1	1	0	0	Base	static
+Bay_Ship_05	14	left3	Bay_Ship_04	right2	317.0	39.0	1	1	0	0	Base	static
+Bay_Ship_05	14	left1	Bay_Ship_06	right1	317.0	78.0	1	1	0	0	Base	static
+Bay_Ship_06	14	right1	Bay_Ship_05	left1	325.5	78.0	1	1	0	0	Base	static
+Bay_Ship_06	14	left1	Bay_Ship_02	right2	223.5	76.0	1	1	0	0	Base	static
+Bay_Ship_07	14	top1	Bay_Ship_08	bot1	134.0	65.5	1	1	0	0	Base	static
+Bay_Ship_07	14	right1	Bay_Ship_02	left3	195.5	42.5	1	1	0	0	Base	static
+Bay_Ship_08	14	bot1	Bay_Ship_07	top1	134.0	65.0	1	1	0	0	Base	static
+Bay_Ship_08	14	right1	Bay_Ship_02	left2	182.5	84.0	1	1	0	0	Base	static
+Bay_Ship_09	14	right1	Bay_Ship_05	left4	35.5	7.38	1	1	0	0	Base	static
+Bay_Ship_Escape	14	door_escape			733.51	13.5	1	1	1	1	Escape Scene	entryOnly
+Bay_Ship_Escape	14	bot1	Bay_Ship_01	top1	898.23	32.98	1	1	0	0		static
+Bay_Ship_Escape	14	bot1		top1	898.26	15.7	0	1	0	0	Escape Scene/Boss_Galleon	entryOnly
+Bay_Shop	14	left1	Bay_01	door1	9.5	7.0	1	1	0	0		static
+Bay_Submersible	44	top1		bot_sub	22.0	13.5	1	1	0	0		entryOnly
+Bay_Treasure_Island	44	door_arrive			217.47	8.78	0	1	1	1	Scene States/Storm/Ocean Parent/submersible_outer	entryOnly
+Bay_Treasure_Island	44	door_fastTravelExit			217.31	9.57	0	1	1	1	Scene States/Storm/Ocean Parent/submersible_outer	entryOnly
+Bay_Treasure_Island	44	door_fastTravelExit			268.99	58.18	0	1	1	1	Scene States/Sink/Ocean Parent Return/submersible_outer	entryOnly
+Bay_Treasure_Island	44	bot_sub	Bay_Submersible	top1	265.28	54.64	0	1	0	0	Scene States/Sink/Ocean Parent Return/submersible_outer	static
+Bay_Treasure_Island	44	bot_sub	Bay_Submersible	top1	213.6	6.03	0	1	0	0	Scene States/Storm/Ocean Parent/submersible_outer	static
+Bay_Treasure_Island	44	door_memoryEnd			291.76	55.88	1	1	1	0		entryOnly
+Bay_Treasure_Island	44	door_arriveByBoat			161.72	55.49	0	1	1	0	Scene States/Sink/Ocean Parent Return/Ocean Set Parent/bay_travel_boat/scaleable folder/art/states/travel	entryOnly
+Bellshrine	2	right1	Bone_03	left1	33.0	5.0	1	1	0	0	Whole Scene/_Transition Gates	static
+Bellshrine	2	left1	Bone_05	right1	7.5	5.0	1	1	0	0	Whole Scene/_Transition Gates	static
+Bellshrine_02	3	right1	Greymoor_02	left2	33.5	5.0	1	1	0	0	Whole Scene/_Transition Gates	static
+Bellshrine_02	3	left1	Greymoor_01	right2	8.0	5.0	1	1	0	0	Whole Scene/_Transition Gates	static
+Bellshrine_03	4	right1	Shellwood_19	left1	33.0	5.0	1	1	0	0	Whole Scene/_Transition Gates	static
+Bellshrine_03	4	left1	Shellwood_08	right1	7.5	5.0	1	1	0	0	Whole Scene/_Transition Gates	static
+Bellshrine_05	15	right1	Bone_East_02	left1	33.0	5.0	1	1	0	0	Whole Scene/_Transition Gates	static
+Bellshrine_05	15	left1	Bone_East_12	right1	7.5	5.0	1	1	0	0	Whole Scene/_Transition Gates	static
+Bellshrine_Coral	32	left1	Coral_38	right1	7.5	17.0	1	1	0	0	Whole Scene/_Transition Gates	static
+Bellshrine_Enclave	6	left1	Song_Enclave	door1	4.0	7.0	1	1	0	0	Whole Scene/_Transition Gates	static
+Belltown	10	door3	Belltown_Room_pinsmith	left1	82.3	34.74	0	1	0	1	hanging_bell_house_Pinsmith/open	static
+Belltown	10	door4	Belltown_Room_Relic	left1	63.14	24.92	0	1	0	1	hanging_bell_house 2/open	static
+Belltown	10	door5	Belltown_Room_Spare	left1	60.78	40.14	1	1	1	1	Hornet House States	static
+Belltown	10	door1	Belltown_basement	left1	84.63	6.65	1	1	0	1		static
+Belltown	10	left3	Belltown_07	right1	20.5	10.0	1	1	0	0	_Transition Gates	static
+Belltown	10	right2	Belltown_06	left1	109.5	10.0	1	1	0	0		static
+Belltown_04	10	left2	Shellwood_15	right1	-0.5	4.0	1	1	0	0		static
+Belltown_04	10	bot1	Belltown_Shrine	top1	19.0	-0.5	1	1	0	0		static
+Belltown_04	10	left1	Shellwood_13	right1	-0.5	74.0	1	1	0	0		static
+Belltown_06	10	left3	Belltown_Shrine	right1	-0.5	72.0	1	1	0	0		static
+Belltown_06	10	door1	Belltown_Room_Fisher	right1	9.09	45.86	1	1	0	1		missingTarget
+Belltown_06	10	left1	Belltown	right2	-0.5	10.0	1	1	0	0		static
+Belltown_06	10	right1	Greymoor_08	left2	79.0	10.0	1	1	0	0		static
+Belltown_07	10	left1	Shellwood_01	right2	1.0	10.0	1	1	0	0	_Transition Gates	static
+Belltown_07	10	right1	Belltown	left3	70.5	10.0	1	1	0	0		static
+Belltown_08	35	right1	Wisp_02	left1	115.5	8.0	1	1	0	0		static
+Belltown_Room_Relic	10	left1	Belltown	door4	18.0	8.0	1	1	0	0		static
+Belltown_Room_Spare	10	left1	Belltown	door5	18.0	8.0	1	1	0	0		static
+Belltown_Room_doctor	3	left1	Wisp_03	door1	17.5	9.0	1	1	0	0		static
+Belltown_Room_pinsmith	10	left1	Belltown	door3	18.69	8.0	1	1	0	0		static
+Belltown_Room_shellwood	10	left1	Shellwood_01	right1	16.5	8.0	1	1	0	0		static
+Belltown_Shrine	10	top1	Belltown_04	bot1	7.0	38.5	1	1	0	0	Whole Scene	static
+Belltown_Shrine	10	right1	Belltown_06	left3	95.0	9.0	1	1	0	0	Whole Scene	static
+Belltown_Shrine	10	door_wakeOnGround			49.43	8.41	1	1	1	0		entryOnly
+Belltown_basement	10	bot1	Belltown_basement_03	top1	81.0	92.0	1	1	0	0		static
+Belltown_basement	10	left1	Belltown	door1	44.53	116.0	1	1	0	0		static
+Belltown_basement	10	door_fastTravelExit			27.59	95.75	1	1	1	1		entryOnly
+Belltown_basement_03	10	top1	Belltown_basement	bot1	136.0	150.5	1	1	0	0		static
+Belltown_basement_03	10	left1	Bone_08	right2	58.0	6.0	1	1	0	0		static
+Bellway_01	12	left1	Bonetown	door1	33.0	29.0	1	1	0	0		static
+Bellway_01	12	door_fastTravelExit			73.2	8.85	1	1	1	1	_Transition Gates	entryOnly
+Bellway_02	15	left1	Dock_16	right1	44.0	18.0	1	1	0	0		static
+Bellway_02	15	right1	Bone_East_01	left2	120.5	43.0	1	1	0	0		static
+Bellway_02	15	door_fastTravelExit			81.78	17.11	1	1	1	1	_Transition Gates	entryOnly
+Bellway_03	16	right1	Bone_East_09b	left1	150.5	19.0	1	1	0	0		static
+Bellway_03	16	left1	Bone_East_07	right2	-0.5	10.0	1	1	0	0		static
+Bellway_03	16	door_fastTravelExit			70.78	8.9	1	1	1	1		entryOnly
+Bellway_04	3	bot1	Greymoor_16	top1	24.0	-0.5	1	1	0	0		static
+Bellway_04	3	left1	Greymoor_05	right2	-0.5	21.0	1	1	0	0		static
+Bellway_04	3	door_fastTravelExit			70.98	8.88	1	1	1	1		entryOnly
+Bellway_08	32	left1	Coral_35	right1	64.0	16.0	1	1	0	0		static
+Bellway_08	32	right1	Coral_03	left1	150.5	14.0	1	1	0	0		static
+Bellway_08	32	door_fastTravelExit			93.17	12.64	1	1	1	1		entryOnly
+Bellway_Aqueduct	38	left1	Aqueduct_02	right2	36.0	23.0	1	1	0	0	Shadow_09b	static
+Bellway_Aqueduct	38	right1	Aqueduct_06	left1	95.0	71.0	1	1	0	0		static
+Bellway_Aqueduct	38	door_fastTravelExit			53.01	22.46	1	1	1	1	Group	entryOnly
+Bellway_Centipede_Arena	10	top1	[dynamic]	door_centipedeExit	69.0	15.5	1	1	0	0		dynamic
+Bellway_Centipede_additive		door_centipedeExit			-0.38	-2.87	1	1	1	1	Bell Centipede Bellway Scene	entryOnly
+Bellway_City	6	right1	Library_11	left2	112.5	26.0	1	1	0	0		static
+Bellway_City	6	left1	Song_20	right6	0.5	16.0	1	1	0	0		static
+Bellway_City	6	door_tubeEnter			81.66	11.28	1	1	1	1	City Travel Tube	entryOnly
+Bellway_City	6	door_fastTravelExit			41.29	10.64	1	1	1	1		entryOnly
+Bellway_Peak	24	right1	Peak_04	left1	28.5	29.0	1	1	0	0		static
+Bellway_Peak	24	right2	Bellway_Peak_02	left1	29.5	6.0	1	1	0	0		static
+Bellway_Peak	24	left1	Peak_04c	right1	0.5	29.0	1	1	0	0		static
+Bellway_Peak	24	left2	Peak_04c	right2	0.5	13.0	1	1	0	0		static
+Bellway_Peak	24	top1	Peak_05	bot1	14.5	55.5	1	1	0	0	Group (1)	static
+Bellway_Peak_02	24	left1	Bellway_Peak	right2	-0.5	26.0	1	1	0	0		static
+Bellway_Shadow	36	left1	Shadow_04	right2	19.0	23.0	1	1	0	0	Shadow_09b	static
+Bellway_Shadow	36	door_fastTravelExit			53.01	22.46	1	1	1	1	Group	entryOnly
+Bone_01	2	top2 extra	Bone_04	bot2	100.0	91.5	1	1	0	0		static
+Bone_01	2	right1	Bone_01c	left1	130.5	55.0	1	1	0	0		static
+Bone_01	2	left2	Bonetown	right2	-0.5	9.0	1	1	0	0	_Transition Gates	static
+Bone_01	2	top2	Bone_04	bot2	106.0	91.5	1	1	0	0		static
+Bone_01	2	right2	Bone_01c	left2	130.5	9.0	1	1	0	0		static
+Bone_01b	19	left1	Bone_11b	right1	-0.5	81.0	1	1	0	0		static
+Bone_01b	19	left2	Bonetown	right1	-0.5	55.0	1	1	0	0		static
+Bone_01c	2	left1	Bone_01	right1	129.0	55.0	1	1	0	0	_Transition Gates	static
+Bone_01c	2	left2	Bone_01	right2	130.0	9.0	1	1	0	0	_Transition Gates	static
+Bone_01c	2	right1	Bone_02	left1	198.5	8.0	1	1	0	0		static
+Bone_02	2	top2	Bone_10	bot1	142.0	46.5	1	1	0	0		static
+Bone_02	2	right1	Bone_16	left1	155.5	12.0	1	1	0	0		static
+Bone_02	2	left1	Bone_01c	right1	-0.5	10.0	1	1	0	0	_Transition Gates	static
+Bone_02	2	top1	Bone_03	bot1	47.0	46.5	1	1	0	0		static
+Bone_03	2	bot1	Bone_02	top1	42.0	-0.5	1	1	0	0		static
+Bone_03	2	left2	Bone_04	right1	-0.5	77.0	1	1	0	0	_Transition Gates	static
+Bone_03	2	right1	Bone_14	left1	60.5	93.0	1	1	0	0		static
+Bone_03	2	left4	Bone_17	right1	1.5	39.0	1	1	0	0	_Transition Gates	static
+Bone_03	2	top1	Bone_06	bot1	7.0	138.5	1	1	0	0		static
+Bone_03	2	left1	Bellshrine	right1	3.0	95.0	1	1	0	0	_Transition Gates	static
+Bone_03	2	right3	Bone_10	left1	60.5	61.0	1	1	0	0		static
+Bone_04	19	left2	Bone_11	right2	-0.5	11.0	1	1	0	0	_Transition Gates	static
+Bone_04	19	bot2	Bone_01	top2	114.5	-0.5	1	1	0	0		static
+Bone_04	19	top1	Bone_05	bot1	30.0	31.5	1	1	0	0		static
+Bone_04	19	right1	Bone_03	left2	233.5	19.0	1	1	0	0		static
+Bone_04	19	left1	Bone_11	right1	-0.5	23.0	1	1	0	0	_Transition Gates	static
+Bone_05	2	bot1	Bone_04	top1	29.0	-0.5	1	1	0	0		static
+Bone_05	2	left1	Mosstown_01	right1	-0.5	6.0	1	1	0	0		static
+Bone_05	2	right1	Bellshrine	left1	199.5	9.0	1	1	0	0		static
+Bone_05	2	door_cinematicEnd			86.12	3.95	1	1	1	0	Silk Heart Memory Return	entryOnly
+Bone_05	2	door_fastTravelExit			104.66	5.85	1	1	1	1		entryOnly
+Bone_05b	19	top1	Mosstown_02	bot2	35.0	30.5	1	1	0	0		static
+Bone_05b	19	left1	Mosstown_01	right2	-0.5	17.0	1	1	0	0		static
+Bone_06	2	bot1	Bone_03	top1	83.0	-0.5	1	1	0	0		static
+Bone_06	2	left1	Mosstown_03	right1	-0.5	12.0	1	1	0	0		static
+Bone_06	2	right1	Bone_18	left1	111.3	9.0	1	1	0	0		static
+Bone_07	2	right2	Bone_08	left3	92.5	5.0	1	1	0	0		static
+Bone_07	2	left1	Bone_14	right1	-0.5	29.0	1	1	0	0		static
+Bone_07	2	right1	Bone_08	left2	92.5	25.0	1	1	0	0		static
+Bone_07	2	top1	Bone_19	bot1	68.0	74.5	1	1	0	0		static
+Bone_08	2	right3	Ant_02	left1	31.0	57.5	1	1	0	0		static
+Bone_08	2	right2	Belltown_basement_03	left1	27.0	86.0	1	1	0	0		static
+Bone_08	2	bot1	Bone_09	top1	32.0	-0.5	1	1	0	0		static
+Bone_08	2	left3	Bone_07	right2	-0.5	66.0	1	1	0	0	_Transition Gates	static
+Bone_08	2	door1	Bone_12	left1	32.09	22.79	1	1	0	1		static
+Bone_08	2	left2	Bone_07	right1	-0.5	86.0	1	1	0	0	_Transition Gates	static
+Bone_09	2	right2	Dock_08	left2	164.5	24.0	1	1	0	0		static
+Bone_09	2	left1	Bone_16	right1	-0.5	15.0	1	1	0	0	_Transition Gates	static
+Bone_09	2	right1	Dock_08	left1	161.0	8.0	1	1	0	0		static
+Bone_09	2	top1	Bone_08	bot1	28.0	45.5	1	1	0	0		static
+Bone_10	2	bot1	Bone_02	top2	108.0	-0.5	1	1	0	0		static
+Bone_10	2	left1	Bone_03	right3	25.0	62.0	1	1	0	0		static
+Bone_10	2	door2	Room_Caravan_Spa	left1	51.11	16.11	0	1	1	1	Black Thread States Thread Only Variant/Normal World/Caravan/Caravan_Spa	static
+Bone_10	2	right1	Bone_15	left1	115.5	26.0	1	1	0	0		static
+Bone_11	19	right2	Bone_04	left2	120.5	11.0	1	1	0	0		static
+Bone_11	19	top1	Mosstown_01	bot1	10.0	31.5	1	1	0	0		static
+Bone_11	19	bot1	Bone_11b	top1	82.5	0.5	1	1	0	0		static
+Bone_11	19	left1	Aspid_01	right4	-0.5	22.0	1	1	0	0		static
+Bone_11	19	right1	Bone_04	left1	120.5	23.0	1	1	0	0		static
+Bone_11b	19	right1	Bone_01b	left1	52.5	5.0	1	1	0	0		static
+Bone_11b	19	top1	Bone_11	bot1	10.0	18.5	1	1	0	0		static
+Bone_12	2	left1	Bone_08	door1	1.0	5.0	1	1	0	0		static
+Bone_14	2	left1	Bone_03	right1	-0.5	22.0	1	1	0	0		static
+Bone_14	2	right1	Bone_07	left1	135.5	22.0	1	1	0	0		static
+Bone_15	2	left1	Bone_10	right1	-0.5	4.0	1	1	0	0		static
+Bone_15	2	bot1	Bone_16	top1	55.0	-0.5	1	1	0	0		static
+Bone_16	2	left1	Bone_02	right1	-0.5	16.5	1	1	0	0		static
+Bone_16	2	top1	Bone_15	bot1	59.0	75.5	1	1	0	0		static
+Bone_16	2	right1	Bone_09	left1	135.5	16.0	1	1	0	0		static
+Bone_17	2	right1	Bone_03	left4	30.5	7.0	1	1	0	0		static
+Bone_18	2	left1	Bone_06	right1	2.18	7.0	1	1	0	0		static
+Bone_19	2	bot1	Bone_07	top1	138.0	-0.5	1	1	0	0		static
+Bone_East_01	15	left2	Bellway_02	right1	-0.5	16.0	1	1	0	0		static
+Bone_East_01	15	right3	Bone_East_12	left1	45.5	8.0	1	1	0	0		static
+Bone_East_01	15	right1	Bone_East_03	left1	47.5	74.0	1	1	0	0		static
+Bone_East_01	15	left1	Dock_01	right2	1.0	28.0	1	1	0	0		static
+Bone_East_01	15	right2	Dock_05	left1	45.5	37.0	1	1	0	0		static
+Bone_East_02	16	top1	Bone_East_15	bot1	141.0	35.5	1	1	0	0		static
+Bone_East_02	16	right1	Bone_East_02b	left1	162.5	10.0	1	1	0	0		static
+Bone_East_02	16	left1	Bellshrine_05	right1	14.0	10.0	1	1	0	0		static
+Bone_East_02b	16	right1	Bone_East_07	left1	330.5	27.0	1	1	0	0		static
+Bone_East_02b	16	right2	Bone_East_07	left2	330.5	7.0	1	1	0	0		static
+Bone_East_02b	16	left1	Bone_East_02	right1	153.0	10.0	1	1	0	0		static
+Bone_East_02b	16	top3	Bone_East_16	bot1	174.0	35.5	1	1	0	0		static
+Bone_East_03	16	top1	Bone_East_04	bot1	210.0	42.5	1	1	0	0		static
+Bone_East_03	16	left1	Bone_East_01	right1	-0.5	30.0	1	1	0	0		static
+Bone_East_04	16	top2	Ant_05b	bot2	67.0	100.5	1	1	0	0		static
+Bone_East_04	16	right1	Bone_East_15	left1	83.5	48.0	1	1	0	0		static
+Bone_East_04	16	bot1	Bone_East_03	top1	60.0	39.5	1	1	0	0		static
+Bone_East_04	16	right2	Bone_East_04c	left1	83.5	84.0	1	1	0	0		static
+Bone_East_04	16	left1	Bone_East_04b	right1	40.5	46.0	1	1	0	0		static
+Bone_East_04b	16	right1	Bone_East_04	left1	44.5	46.0	1	1	0	0		static
+Bone_East_04b	16	top1	Ant_05b	bot1	9.0	100.5	1	1	0	0		static
+Bone_East_04b	16	left1	Bone_East_05	right1	-0.5	46.0	1	1	0	0		static
+Bone_East_04c	16	left1	Bone_East_04	right2	-0.5	9.0	1	1	0	0		static
+Bone_East_05	16	left1	Dock_01	right1	1.0	10.0	1	1	0	0		static
+Bone_East_05	16	right1	Bone_East_04b	left1	190.5	8.0	1	1	0	0		static
+Bone_East_07	16	left2	Bone_East_02b	right2	-0.5	62.0	1	1	0	0		static
+Bone_East_07	16	top1	Bone_East_11	bot1	21.5	190.5	1	1	0	0		static
+Bone_East_07	16	right4	Bone_East_22	left1	40.5	133.0	1	1	0	0		static
+Bone_East_07	16	right2	Bellway_03	left1	40.5	90.0	1	1	0	0		static
+Bone_East_07	16	left3	Dock_03b	right1	0.0	20.0	1	1	0	0		static
+Bone_East_07	16	right5	Bone_East_21	left1	40.5	53.0	1	1	0	0		static
+Bone_East_07	16	right3	Bone_East_08	left1	40.5	39.0	1	1	0	0		static
+Bone_East_07	16	left1	Bone_East_02b	right1	-0.5	83.0	1	1	0	0		static
+Bone_East_07	16	left4	Bone_East_17	right1	-0.5	177.0	1	1	0	0		static
+Bone_East_07	16	right1	Bone_East_10	left2	40.5	184.0	1	1	0	0		static
+Bone_East_08	16	left1	Bone_East_07	right3	-0.5	43.0	1	1	0	0		static
+Bone_East_08	16	right1	Bone_East_09	left2	150.5	20.0	1	1	0	0		static
+Bone_East_08	16	door_cinematicEnd			82.46	7.57	1	1	1	0	Silk Heart Memory Return	entryOnly
+Bone_East_09	16	top1	Bone_East_09b	bot1	31.5	97.5	1	1	0	0		static
+Bone_East_09	16	left3	Bone_East_20	right1	-0.5	80.0	1	1	0	0		static
+Bone_East_09	16	right2	Bone_East_14	left2	100.5	9.0	1	1	0	0		static
+Bone_East_09	16	left2	Bone_East_08	right1	-0.5	32.0	1	1	0	0		static
+Bone_East_09	16	right1	Bone_East_14	left1	100.5	28.0	1	1	0	0		static
+Bone_East_09	16	door1	Bone_East_Umbrella	left1	44.31	42.93	1	1	0	1		static
+Bone_East_09b	16	left1	Bellway_03	right1	-0.5	111.0	1	1	0	0		static
+Bone_East_09b	16	bot1	Bone_East_09	top1	31.5	96.5	1	1	0	0		static
+Bone_East_09b	16	top1	Bone_East_10_Church	bot1	17.5	200.5	1	1	0	0		static
+Bone_East_10	16	right1	Bone_East_18c	left1	130.5	29.0	1	1	0	0		static
+Bone_East_10	16	left2	Bone_East_07	right1	-0.5	5.0	1	1	0	0		static
+Bone_East_10	16	right2	Bone_East_10_Church	left1	128.0	13.5	1	1	0	0		static
+Bone_East_10	16	left1	Bone_East_11	right2	-0.5	16.0	1	1	0	0		static
+Bone_East_10	16	door1	Bone_East_10_Room	right1	75.64	3.67	1	1	0	1		static
+Bone_East_10_Church	16	bot1	Bone_East_09b	top1	173.0	5.5	1	1	0	0		static
+Bone_East_10_Church	16	left1	Bone_East_10	right2	128.5	13.0	1	1	0	0		static
+Bone_East_10_Room	16	right1	Bone_East_10	door1	74.0	16.0	1	1	0	0		static
+Bone_East_11	16	top1	Greymoor_01	bot1	19.0	278.5	1	1	0	0	Greymoor Entry	static
+Bone_East_11	16	right2	Bone_East_10	left1	40.5	4.0	1	1	0	0		static
+Bone_East_11	16	bot1	Bone_East_07	top1	19.54	-0.5	1	1	0	0		static
+Bone_East_11	16	left1	Ant_09	right1	-0.5	115.5	1	1	0	0	Bone East 11 Cross Over Group	static
+Bone_East_11	16	right1	Bone_East_24	left1	40.5	115.5	1	1	0	0	Bone East 11 Cross Over Group	static
+Bone_East_12	15	left1	Bone_East_01	right3	1.5	10.0	1	1	0	0		static
+Bone_East_12	15	right1	Bellshrine_05	left1	167.5	10.0	1	1	0	0		static
+Bone_East_12	15	bot1	Room_Forge	top1	35.0	3.5	1	1	0	0		static
+Bone_East_13	15	left1	Dock_04	right2	0.5	10.0	1	1	0	0		static
+Bone_East_14	16	right1	Bone_East_14b	left1	140.5	62.0	1	1	0	0		static
+Bone_East_14	16	right2	Bone_East_14b	left2	140.5	9.0	1	1	0	0		static
+Bone_East_14	16	left2	Bone_East_09	right2	-0.5	9.0	1	1	0	0		static
+Bone_East_14	16	left1	Bone_East_09	right1	-0.5	28.0	1	1	0	0		static
+Bone_East_14b	16	left2	Bone_East_14	right2	135.5	9.0	1	1	0	0		static
+Bone_East_14b	16	left1	Bone_East_14	right1	135.5	62.0	1	1	0	0		static
+Bone_East_14b	16	door1	Bone_East_LavaChallenge	left1	187.53	23.6	1	1	0	1		static
+Bone_East_14b	16	right1	Bone_East_Weavehome	left1	306.5	12.0	1	1	0	0		static
+Bone_East_15	16	left1	Bone_East_04	right1	-0.5	54.0	1	1	0	0		static
+Bone_East_15	16	bot1	Bone_East_02	top1	94.5	-0.5	1	1	0	0		static
+Bone_East_15	16	right1	Bone_East_17	left1	173.5	94.0	1	1	0	0		static
+Bone_East_16	16	bot1	Bone_East_02b	top3	11.0	-0.5	1	1	0	0		static
+Bone_East_16	16	right1	Bone_East_17b	left1	56.5	12.0	1	1	0	0		static
+Bone_East_17	16	left1	Bone_East_15	right1	-0.5	93.0	1	1	0	0		static
+Bone_East_17	16	bot1	Bone_East_17b	top1	43.0	59.5	1	1	0	0		static
+Bone_East_17	16	right1	Bone_East_07	left4	115.5	87.0	1	1	0	0		static
+Bone_East_17b	16	left1	Bone_East_16	right1	7.5	12.0	1	1	0	0		static
+Bone_East_17b	16	top1	Bone_East_17	bot1	43.0	64.5	1	1	0	0		static
+Bone_East_18	16	top1	Bone_East_24	bot1	110.0	62.5	1	1	0	0		static
+Bone_East_18	16	left1	Bone_East_18c	right1	65.5	12.0	1	1	0	0		static
+Bone_East_18	16	right1	Bone_East_18b	left1	178.5	11.0	1	1	0	0		static
+Bone_East_18b	16	top1	Bone_East_26	bot1	164.5	108.5	1	1	0	0		static
+Bone_East_18b	16	door1	Sprintmaster_Cave	left1	312.14	91.06	1	1	0	1	Group(Split)	static
+Bone_East_18b	16	left1	Bone_East_18	right1	-0.5	76.0	1	1	0	0		static
+Bone_East_18c	16	right1	Bone_East_18	left1	80.5	12.0	1	1	0	0		static
+Bone_East_18c	16	left1	Bone_East_10	right1	-0.5	12.0	1	1	0	0		static
+Bone_East_20	16	right1	Bone_East_09	left3	150.5	20.0	1	1	0	0		static
+Bone_East_21	16	left1	Bone_East_07	right5	0.0	6.0	1	1	0	0		static
+Bone_East_22	16	left1	Bone_East_07	right4	-0.5	6.0	1	1	0	0		static
+Bone_East_24	16	bot1	Bone_East_18	top1	236.0	-0.5	1	1	0	0		static
+Bone_East_24	16	left1	Bone_East_11	right1	-0.5	45.0	1	1	0	0		static
+Bone_East_24	16	right1	Bone_East_27	left1	263.5	38.0	1	1	0	0		static
+Bone_East_25	16	door1	Ant_Queen	left1	59.69	6.79	1	1	0	1		static
+Bone_East_25	16	left1	Bone_East_27	right1	-0.5	8.0	1	1	0	0		static
+Bone_East_26	16	top1	Bone_East_27	bot1	15.0	48.5	1	1	0	0		static
+Bone_East_26	16	bot1	Bone_East_18b	top1	199.0	1.0	1	1	0	0		static
+Bone_East_27	16	bot1	Bone_East_26	top1	22.0	3.0	1	1	0	0		static
+Bone_East_27	16	right1	Bone_East_25	left1	50.5	8.0	1	1	0	0		static
+Bone_East_27	16	left1	Bone_East_24	right1	-0.5	8.0	1	1	0	0		static
+Bone_East_LavaChallenge	16	left1	Bone_East_14b	door1	0.5	245.0	1	1	0	0		static
+Bone_East_Umbrella	16	left1	Bone_East_09	door1	10.5	8.0	1	1	0	0		static
+Bone_East_Weavehome	17	left1	Bone_East_14b	right1	10.5	96.0	1	1	0	0		static
+Bone_Steel_Servant	2	right1	Bonegrave	left1	130.5	28.0	1	1	0	0		static
+Bonegrave	12	right1	Bonetown	left1	315.5	73.0	1	1	0	0		static
+Bonegrave	12	right2	Bonetown	left2	308.5	22.0	1	1	0	0		static
+Bonegrave	12	door1	Chapel_Wanderer	left1	197.97	6.73	1	1	0	1	Chapel Door Control	static
+Bonegrave	12	top1	Crawl_07	bot1	257.0	82.5	1	1	0	0		static
+Bonegrave	12	left1	Bone_Steel_Servant	right1	141.0	8.0	0	1	0	0	Steel_Servant_Tunnel/Open	static
+Bonetown	12	bot1	Tut_03	top1	54.0	3.0	1	1	0	0		static
+Bonetown	12	top5	Aspid_01	bot5	191.6	90.5	1	1	1	0		static
+Bonetown	12	top3	Aspid_01	bot3	174.37	90.5	1	1	1	0		static
+Bonetown	12	bot2	Tut_01	top1	186.5	-0.5	1	1	0	0		static
+Bonetown	12	right2	Bone_01	left2	315.5	9.0	1	1	0	0		static
+Bonetown	12	bot1 firstEntry	Tut_03	top1	54.0	3.0	1	1	0	0		static
+Bonetown	12	top2	Aspid_01	bot2	202.5	90.5	1	1	0	0		static
+Bonetown	12	top4	Aspid_01	bot4	183.02	90.5	1	1	1	0		static
+Bonetown	12	door1	Bellway_01	left1	265.47	6.65	1	1	0	1		static
+Bonetown	12	left1	Bonegrave	right1	-0.5	60.0	1	1	0	0	_Transition Gates	static
+Bonetown	12	top1	Aspid_01	bot1	167.0	90.5	1	1	1	0		static
+Bonetown	12	right1	Bone_01b	left2	315.5	57.0	1	1	0	0		static
+Bonetown	12	left2	Bonegrave	right2	7.0	10.0	1	1	0	0	_Transition Gates	static
+Chapel_Wanderer	17	left1	Bonegrave	door1	31.0	130.0	1	1	0	0		static
+Chapel_Wanderer	17	door_memoryEnd			43.9	59.53	1	1	1	0		entryOnly
+Clover_01	21	left1	Greymoor_15b	right1	-0.5	5.0	1	1	0	0		static
+Clover_01	21	right1	Clover_20	left1	175.5	9.0	1	1	0	0		static
+Clover_01	21	door_wakeOnGround			112.38	7.12	1	1	1	0		entryOnly
+Clover_01b	21	right1	Clover_02c	left1	175.5	9.0	1	1	0	0		static
+Clover_01b	21	door_wakeInMemory			14.48	3.71	1	1	1	0		entryOnly
+Clover_02c	21	right1	Clover_03	left2	209.5	67.0	1	1	0	0		static
+Clover_02c	21	left2	Clover_05c	right3	-0.5	33.0	1	1	0	0		static
+Clover_02c	21	left1	Clover_01b	right1	-0.5	10.0	1	1	0	0		static
+Clover_03	21	left1	Clover_04b	right1	-0.5	116.0	1	1	0	0		static
+Clover_03	21	left2	Clover_02c	right1	-0.5	87.0	1	1	0	0		static
+Clover_03	21	right1	Clover_18	left1	30.5	80.0	1	1	0	0		static
+Clover_04b	21	right1	Clover_03	left1	200.5	19.0	1	1	0	0		static
+Clover_04b	21	door1	[dynamic]	left1	116.85	76.69	1	1	0	1	palace_control/palace_top	dynamic
+Clover_04b	21	left1	Clover_11	right1	102.5	31.0	1	1	0	0		static
+Clover_04b	21	left2	Clover_05c	right1	-0.5	21.0	1	1	0	0		static
+Clover_05c	21	right2	Clover_19	left1	30.74	126.0	1	1	0	0		static
+Clover_05c	21	left2	Clover_21	right1	-0.5	37.0	1	1	0	0		static
+Clover_05c	21	left1	Clover_16	right1	0.5	63.0	1	1	0	0		static
+Clover_05c	21	right1	Clover_04b	left2	30.75	71.0	1	1	0	0		static
+Clover_05c	21	right3	Clover_02c	left2	31.0	8.0	1	1	0	0		static
+Clover_06	21	bot2	Clover_19	top1	259.0	-0.5	1	1	0	0		static
+Clover_06	21	bot1	Clover_16	top1	21.0	3.5	1	1	0	0		static
+Clover_10	21	left1	Clover_04b	door1	2.5	27.0	1	1	0	0		static
+Clover_10_web	21	left1	Clover_04b	door1	2.5	27.0	1	1	0	0		static
+Clover_11	21	right1	Clover_04b	left1	67.5	12.0	1	1	0	0	Group	static
+Clover_16	21	top1	Clover_06	bot1	23.0	100.5	1	1	0	0		static
+Clover_16	21	right1	Clover_05c	left1	140.5	24.0	1	1	0	0		static
+Clover_18	21	left1	Clover_03	right1	-0.5	9.0	1	1	0	0		static
+Clover_19	21	top1	Clover_06	bot2	89.0	30.5	1	1	0	0		static
+Clover_19	21	left1	Clover_05c	right2	-0.5	13.0	1	1	0	0		static
+Clover_20	21	left1	Clover_01	right1	-0.5	10.0	1	1	0	0		static
+Clover_21	21	right1	Clover_05c	left2	170.5	7.0	1	1	0	0		static
+Cog_04	23	right3	Cog_07	left1	72.5	7.0	1	1	0	0		static
+Cog_04	23	left2	Cog_05	right2	-0.5	81.0	1	1	0	0		static
+Cog_04	23	door1	Cog_Bench	left1	5.6	137.73	1	1	0	1		static
+Cog_04	23	door2	Cog_Pass	left2	66.4	137.73	1	1	0	1		static
+Cog_04	23	right2	Cog_06	left2	72.5	99.0	1	1	0	0		static
+Cog_04	23	top1	Cog_Dancers	bot1	29.5	150.5	1	1	0	0		static
+Cog_04	23	top2	Cog_Dancers	bot2	42.5	150.5	1	1	0	0		static
+Cog_05	23	right2	Cog_04	left2	125.5	11.0	1	1	0	0		static
+Cog_05	23	left1	Song_09	right1	22.5	44.0	1	1	0	0		static
+Cog_05	23	top1	Cog_10	bot1	93.5	40.0	1	1	0	0		static
+Cog_06	6	right1	Song_20b	left4	89.5	30.0	1	1	0	0		static
+Cog_06	6	left2	Cog_04	right2	-0.5	30.0	1	1	0	0		static
+Cog_07	6	left1	Cog_04	right3	-0.5	30.0	1	1	0	0		static
+Cog_08	23	bot1	Cog_Dancers	top1	7.0	2.5	1	1	0	0		static
+Cog_08	23	top1	Cog_09	bot1	10.0	160.5	1	1	0	0		static
+Cog_09	23	bot1	Cog_08	top1	9.0	27.5	1	1	0	0		static
+Cog_09_Destroyed	23	right1	Cog_10_Destroyed	left1	72.5	31.0	1	1	0	0		static
+Cog_09_Destroyed	23	top1	Song_Tower_Destroyed	bot1	17.5	117.5	1	1	0	0		static
+Cog_10	23	bot1	Cog_05	top1	31.0	31.0	1	1	0	0		static
+Cog_10_Destroyed	23	bot1	Song_25	top2	6.5	0.0	1	1	0	0		static
+Cog_10_Destroyed	23	left1	Cog_09_Destroyed	right1	-0.5	176.0	1	1	0	0		static
+Cog_Bench	23	left1	Cog_04	door1	0.5	9.0	1	1	0	0		static
+Cog_Dancers	23	right1	Song_25	left1	78.5	11.0	1	1	0	0		static
+Cog_Dancers	23	door1	Cog_Pass	left1	74.14	29.66	1	1	0	1		static
+Cog_Dancers	23	left1	Hang_07	right1	2.5	11.0	1	1	0	0		static
+Cog_Dancers	23	bot1	Cog_04	top1	32.0	0.5	1	1	0	0		static
+Cog_Dancers	23	bot2	Cog_04	top2	48.0	0.5	1	1	0	0		static
+Cog_Dancers	23	top1	Cog_08	bot1	12.0	45.5	1	1	0	0		static
+Cog_Dancers	23	door_arriveFromTower			40.04	3.89	1	1	1	0	Boss Scene	entryOnly
+Cog_Pass	23	left2	Cog_04	door2	0.5	9.0	1	1	0	0		static
+Cog_Pass	23	left1	Cog_Dancers	door1	0.5	60.0	1	1	0	0		static
+Coral_02	32	right1	Coral_03	left3	245.5	58.0	1	1	0	0		static
+Coral_02	32	bot2	Coral_19	top2	228.0	0.0	1	1	0	0		static
+Coral_03	32	right2	Coral_12	left2	60.5	111.0	1	1	0	0		static
+Coral_03	32	right1	Coral_32	left1	60.5	203.0	1	1	0	0		static
+Coral_03	32	bot6	Coral_19	top6	35.5	-1.0	1	1	0	0		static
+Coral_03	32	left2	Coral_11	right1	-0.5	105.0	1	1	0	0		static
+Coral_03	32	bot8	Coral_19	top8	52.5	-1.0	1	1	0	0		static
+Coral_03	32	left3	Coral_02	right1	-0.5	60.0	1	1	0	0		static
+Coral_03	32	bot4	Coral_19	top4	18.0	-1.0	1	1	0	0		static
+Coral_03	32	bot5	Coral_19	top5	27.0	-1.0	1	1	0	0		static
+Coral_03	32	left1	Bellway_08	right1	-0.5	203.0	1	1	0	0		static
+Coral_03	32	bot3	Coral_19	top3	8.5	-1.0	1	1	0	0		static
+Coral_03	32	bot7	Coral_19	top7	44.0	-1.0	1	1	0	0		static
+Coral_03	32	right3	Coral_12	left3	60.5	60.0	1	1	0	0		static
+Coral_10	6	left_firstEntrance		right1	3.5	9.0	1	1	0	0		entryOnly
+Coral_10	6	right1	Song_19_entrance	left1	118.0	11.0	1	1	0	0		static
+Coral_10	6	left1	Coral_Judge_Arena	right1	3.5	11.0	1	1	0	0		static
+Coral_11	32	right1	Coral_03	left2	180.5	7.0	1	1	0	0		static
+Coral_11	32	left1	Coral_11b	right1	40.5	15.0	1	1	0	0		static
+Coral_11b	32	left1	Coral_34	right1	-0.5	15.0	1	1	0	0		static
+Coral_11b	32	right1	Coral_11	left1	100.5	15.0	1	1	0	0		static
+Coral_12	32	right1	Coral_37	left1	92.0	35.0	1	1	0	0		static
+Coral_12	32	left2	Coral_03	right2	-0.5	61.0	1	1	0	0		static
+Coral_12	32	left3	Coral_03	right3	-0.5	8.0	1	1	0	0		static
+Coral_19	5	top8	Coral_03	bot8	396.5	55.5	1	1	0	0	Coral_01	static
+Coral_19	5	right1	Shellwood_08	left1	427.5	17.0	1	1	0	0	Coral_01	static
+Coral_19	5	top3	Coral_03	bot3	356.28	55.5	1	1	0	0	Coral_01	static
+Coral_19	5	top1	Coral_19b	bot1	62.0	55.5	1	1	0	0		static
+Coral_19	5	bot1	Aspid_01	top1	356.5	-0.5	1	1	0	0		static
+Coral_19	5	top4	Coral_03	bot4	364.5	55.5	1	1	0	0	Coral_01	static
+Coral_19	5	bot2	Aspid_01	top2	364.5	-0.5	1	1	0	0		static
+Coral_19	5	top6	Coral_03	bot6	380.5	55.5	1	1	0	0	Coral_01	static
+Coral_19	5	top5	Coral_03	bot5	372.5	55.5	1	1	0	0	Coral_01	static
+Coral_19	5	bot7	Aspid_01	top7	404.5	-0.5	1	1	0	0		static
+Coral_19	5	top7	Coral_03	bot7	388.5	55.5	1	1	0	0	Coral_01	static
+Coral_19	5	bot3	Aspid_01	top3	372.5	-0.5	1	1	0	0		static
+Coral_19	5	bot5	Aspid_01	top5	388.5	-0.5	1	1	0	0		static
+Coral_19	5	bot4	Aspid_01	top4	380.5	-0.5	1	1	0	0		static
+Coral_19	5	top2	Coral_02	bot2	328.0	55.5	1	1	0	0	Coral_01	static
+Coral_19	5	bot6	Aspid_01	top6	396.5	-0.5	1	1	0	0		static
+Coral_19b	32	bot1	Coral_19	top1	62.0	36.5	1	1	0	0		static
+Coral_23	41	left2	Coral_39	right1	81.0	89.0	1	1	0	0		static
+Coral_23	41	right1	Coral_35b	left3	316.5	91.0	1	1	0	0		static
+Coral_23	41	left1	Coral_25	right1	35.5	15.0	1	1	0	0		static
+Coral_24	41	left1	Coral_35b	right2	-0.5	7.0	1	1	0	0		static
+Coral_24	41	right1	Coral_26	left1	183.5	47.0	1	1	0	0		static
+Coral_25	32	bot1	Coral_34	top1	141.0	-0.5	1	1	0	0		static
+Coral_25	32	right1	Coral_23	left1	149.5	72.0	1	1	0	0		static
+Coral_26	41	left2	Coral_44	right1	-0.5	135.0	1	1	0	0		static
+Coral_26	41	left1	Coral_24	right1	-0.5	88.0	1	1	0	0		static
+Coral_26	41	right1	Coral_38	left1	30.5	88.0	1	1	0	0		static
+Coral_27	41	left1	Coral_28	right1	-0.5	34.0	1	1	0	0		static
+Coral_27	41	right1	Coral_35b	left2	202.5	8.0	1	1	0	0		static
+Coral_28	41	right1	Coral_27	left1	130.5	9.0	1	1	0	0		static
+Coral_28	41	door1	Coral_Tower_01	left1	61.45	7.74	1	1	0	1		static
+Coral_29	41	left1	Coral_35b	door1	32.5	24.0	1	1	0	0		static
+Coral_32	32	left1	Coral_03	right1	-0.5	13.0	1	1	0	0		static
+Coral_32	32	top1	Coral_38	bot1	143.0	115.5	1	1	0	0		static
+Coral_32	32	right1	Coral_Judge_Arena	left1	170.5	90.0	1	1	0	0		static
+Coral_33	32	right1	Coral_43	left1	57.5	66.0	1	1	0	0		static
+Coral_34	32	door1	Room_Pinstress	left1	125.0	26.0	1	1	0	1		static
+Coral_34	32	right1	Coral_11b	left1	222.5	8.0	1	1	0	0		static
+Coral_34	32	top1	Coral_25	bot1	75.0	83.5	1	1	0	0		static
+Coral_35	32	right1	Bellway_08	left1	28.0	27.0	1	1	0	0		static
+Coral_35	32	top1	Coral_35b	bot1	15.0	153.5	1	1	0	0		static
+Coral_35	32	right2	Coral_36	left1	28.0	80.0	1	1	0	0		static
+Coral_35	32	left2	Coral_42	right1	-0.5	61.0	1	1	0	0		static
+Coral_35	32	left1	Coral_43	right1	2.0	12.0	1	1	0	0		static
+Coral_35b	41	door1	Coral_29	left1	15.62	156.87	1	1	0	1		static
+Coral_35b	41	left3	Coral_23	right1	-0.5	5.0	1	1	0	0		static
+Coral_35b	41	bot1	Coral_35	top1	15.0	-0.5	1	1	0	0		static
+Coral_35b	41	right2	Coral_24	left1	29.5	8.0	1	1	0	0		static
+Coral_35b	41	left5	Coral_41	right1	-0.5	76.0	1	1	0	0		static
+Coral_35b	41	right1	Coral_44	left1	29.5	109.0	1	1	0	0		static
+Coral_35b	41	left4	Coral_40	right1	-0.5	20.0	1	1	0	0		static
+Coral_35b	41	left2	Coral_27	right1	-0.5	109.0	1	1	0	0	Group	static
+Coral_36	32	left1	Coral_35	right2	0.5	34.0	1	1	0	0		static
+Coral_37	32	left1	Coral_12	right1	0.5	6.0	1	1	0	0		static
+Coral_38	41	left1	Coral_26	right1	-0.5	78.0	1	1	0	0		static
+Coral_38	41	right1	Bellshrine_Coral	left1	128.5	77.0	1	1	0	0		static
+Coral_38	41	bot1	Coral_32	top1	63.0	-0.5	1	1	0	0		static
+Coral_39	41	right1	Coral_23	left2	192.5	11.0	1	1	0	0		static
+Coral_40	41	right1	Coral_35b	left4	60.5	7.0	1	1	0	0		static
+Coral_41	41	right1	Coral_35b	left5	153.5	39.0	1	1	0	0		static
+Coral_42	32	right1	Coral_35	left2	62.5	5.0	1	1	0	0		static
+Coral_43	32	right1	Coral_35	left1	109.0	9.0	1	1	0	0	Group	static
+Coral_43	32	left1	Coral_33	right1	1.5	9.0	1	1	0	0		static
+Coral_44	41	left1	Coral_35b	right1	-0.5	40.0	1	1	0	0		static
+Coral_44	41	right1	Coral_26	left2	183.5	33.0	1	1	0	0		static
+Coral_Judge_Arena	32	door2	Room_Caravan_Spa	left1	14.16	23.55	0	1	1	1	Caravan_Set/Caravan/Active	static
+Coral_Judge_Arena	32	right1	Coral_10	left1	58.5	29.0	1	1	0	0		static
+Coral_Judge_Arena	32	left1	Coral_32	right1	-0.5	27.0	1	1	0	0		static
+Coral_Judge_Arena	32	door_caravanTravelEnd			26.16	23.51	1	1	1	0		entryOnly
+Coral_Tower_01	32	left1	Coral_28	door1	1.5	9.0	1	1	0	0		static
+Coral_Tower_01	32	door_wakeOnGround			80.9	7.21	1	1	1	0	Memory Group	entryOnly
+Cradle_01	29	left1	Cradle_02	right2	-0.5	54.0	1	1	0	0		static
+Cradle_01	29	right1	Tube_Hub	left4	80.5	56.0	1	1	0	0		static
+Cradle_01_Destroyed	29	bot1	Song_Tower_Destroyed	top1	39.0	49.0	1	1	0	0		static
+Cradle_01_Destroyed	29	top1	Cradle_03_Destroyed	bot1	45.5	89.5	1	1	0	0		static
+Cradle_02	29	right1	Cradle_03	left2	81.0	87.0	1	1	0	0		static
+Cradle_02	29	left2	Cradle_02b	right1	50.5	34.0	1	1	0	0		static
+Cradle_02	29	right2	Cradle_01	left1	81.0	43.0	1	1	0	0		static
+Cradle_02b	29	right1	Cradle_02	left2	48.5	34.0	1	1	0	0		static
+Cradle_03	29	left2	Cradle_02	right1	-0.5	54.0	1	1	0	0		static
+Cradle_03	29	right2	Tube_Hub	left3	80.5	56.0	1	1	0	0		static
+Cradle_03_Destroyed	29	bot1	Cradle_01_Destroyed	top1	47.0	49.5	1	1	0	0		static
+Cradle_03_Destroyed	29	door1	Cradle_Destroyed_Challenge_02	left1	45.84	173.82	1	1	0	1		static
+Cradle_Destroyed_Challenge_01	39	top1	Abandoned_town	bot1	28.0	560.5	1	1	0	0		static
+Cradle_Destroyed_Challenge_01	39	left1	Cradle_Destroyed_Challenge_Bench	right1	12.0	6.0	1	1	0	0		static
+Cradle_Destroyed_Challenge_02	29	top1	Cradle_Destroyed_Challenge_Bench	bot1	57.0	120.5	1	1	0	0		static
+Cradle_Destroyed_Challenge_02	29	left1	Cradle_03_Destroyed	door1	1.5	7.0	1	1	0	0		static
+Cradle_Destroyed_Challenge_Bench	29	right1	Cradle_Destroyed_Challenge_01	left1	55.5	6.0	1	1	0	0		static
+Cradle_Destroyed_Challenge_Bench	29	bot1	Cradle_Destroyed_Challenge_02	top1	10.24	-0.5	1	1	0	0		static
+Cradle_Destroyed_Challenge_Bench	29	door1	Abandoned_town	door1	27.41	19.56	1	1	0	1	Inspect Door	static
+Crawl_01	34	right1	Aspid_01	left1	150.5	110.0	1	1	0	0		static
+Crawl_01	34	left1	Crawl_02	right1	-0.5	22.0	1	1	0	0		static
+Crawl_02	34	right2	Crawl_04	left1	29.0	28.0	1	1	0	0		static
+Crawl_02	34	right1	Crawl_01	left1	30.5	77.0	1	1	0	0		static
+Crawl_02	34	left1	Crawl_03	right1	-0.5	112.0	1	1	0	0		static
+Crawl_02	34	right3	Crawl_06	left1	30.5	47.0	1	1	0	0		static
+Crawl_02	34	left2	Crawl_03b	right1	1.06	30.0	1	1	0	0		static
+Crawl_03	34	right1	Crawl_02	left1	180.5	69.0	1	1	0	0		static
+Crawl_03	34	bot1	Crawl_03b	top1	77.0	-0.5	1	1	0	0		static
+Crawl_03	34	top1	Crawl_08	bot1	149.0	77.0	1	1	0	0		static
+Crawl_03	34	left1	Crawl_05	right1	10.95	14.75	1	1	0	0		static
+Crawl_03b	34	bot1	Crawl_07	top1	74.5	-0.5	1	1	0	0		static
+Crawl_03b	34	right1	Crawl_02	left2	134.0	7.0	1	1	0	0		static
+Crawl_03b	34	top1	Crawl_03	bot1	30.0	21.5	1	1	0	0		static
+Crawl_04	2	right1	Aspid_01	left2	165.5	4.0	1	1	0	0		static
+Crawl_04	2	left1	Crawl_02	right2	17.5	10.0	1	1	0	0		static
+Crawl_05	34	right1	Crawl_03	left1	220.5	16.5	1	1	0	0		static
+Crawl_06	34	left1	Crawl_02	right3	-0.5	11.0	1	1	0	0		static
+Crawl_07	34	top1	Crawl_03b	bot1	22.5	58.5	1	1	0	0		static
+Crawl_07	34	left1	Crawl_09	right1	-0.5	48.0	1	1	0	0		static
+Crawl_07	34	bot1	Bonegrave	top1	55.0	-0.5	1	1	0	0		static
+Crawl_08	34	bot1	Crawl_03	top1	94.5	3.5	1	1	0	0		static
+Crawl_09	34	right1	Crawl_07	left1	150.5	48.0	1	1	0	0		static
+Crawl_09	34	left1	Crawl_10	right1	9.5	31.0	1	1	0	0		static
+Crawl_10	34	right1	Crawl_09	left1	51.5	9.0	1	1	0	0		static
+Dock_01	15	right2	Bone_East_01	left1	34.55	8.0	1	1	0	0		static
+Dock_01	15	right1	Bone_East_05	left1	34.5	67.0	1	1	0	0		static
+Dock_01	15	left1	Dock_08	right1	-0.5	8.0	1	1	0	0		static
+Dock_02	15	left2	Dock_09	right1	-0.5	15.0	1	1	0	0		static
+Dock_02	15	right1	Dock_02b	left1	125.5	87.0	1	1	0	0		static
+Dock_02	15	right3	Dock_02b	left3	125.5	6.0	1	1	0	0		static
+Dock_02	15	left1	Room_Forge	right1	0.5	82.0	1	1	0	0		static
+Dock_02	15	right2	Dock_02b	left2	125.5	33.0	1	1	0	0		static
+Dock_02b	15	right1	Dock_03	left1	94.5	107.0	1	1	0	0		static
+Dock_02b	15	left3	Dock_02	right3	-0.5	6.0	1	1	0	0		static
+Dock_02b	15	left1	Dock_02	right1	-0.5	87.0	1	1	0	0		static
+Dock_02b	15	left2	Dock_02	right2	-0.5	33.0	1	1	0	0		static
+Dock_02b	15	right2	Dock_03c	left2	94.5	8.0	1	1	0	0		static
+Dock_03	15	left1	Dock_02b	right1	-0.5	107.0	1	1	0	0		static
+Dock_03	15	bot1	Dock_03c	top2	124.0	76.0	1	1	0	0		static
+Dock_03	15	right1	Dock_03b	left1	132.5	107.0	1	1	0	0		static
+Dock_03b	16	left1	Dock_03	right1	134.5	100.0	1	1	0	0		static
+Dock_03b	16	right1	Bone_East_07	left3	168.5	82.0	1	1	0	0		static
+Dock_03c	15	top2	Dock_03	bot1	124.0	80.0	1	1	0	0		static
+Dock_03c	15	top1	Dock_03d	bot1	20.0	50.5	1	1	0	0		static
+Dock_03c	15	left2	Dock_02b	right2	-0.5	8.0	1	1	0	0		static
+Dock_03d	15	bot1	Dock_03c	top1	20.0	47.0	1	1	0	0		static
+Dock_04	15	left1	Dock_06_Church	right1	0.5	24.0	1	1	0	0		static
+Dock_04	15	right3	Dock_10	left1	28.18	11.0	1	1	0	0		static
+Dock_04	15	right2	Bone_East_13	left1	28.5	54.0	1	1	0	0		static
+Dock_04	15	right1	Room_Forge	left1	30.5	97.0	1	1	0	0		static
+Dock_05	15	left1	Bone_East_01	right2	0.67	4.0	1	1	0	0		static
+Dock_06_Church	15	right1	Dock_04	left1	74.5	24.0	1	1	0	0		static
+Dock_06_Church	15	bot1	Abyss_09	top1	36.0	0.0	1	1	0	0		static
+Dock_08	15	left1	Bone_09	right1	1.5	10.0	1	1	0	0		static
+Dock_08	15	left2	Bone_09	right2	-0.5	23.0	1	1	0	0		static
+Dock_08	15	right1	Dock_01	left1	110.5	8.0	1	1	0	0		static
+Dock_09	15	right1	Dock_02	left2	77.5	25.0	1	1	0	0		static
+Dock_09	15	left1	Dock_15	right1	-0.5	8.0	1	1	0	0		static
+Dock_10	15	left1	Dock_04	right3	0.06	31.0	1	1	0	0		static
+Dock_10	15	right1	Dock_15	left1	34.5	31.0	1	1	0	0		static
+Dock_11	15	right1	Dock_12	left1	147.5	66.0	1	1	0	0		static
+Dock_11	15	left1	Dock_15	right3	-0.5	64.0	1	1	0	0		static
+Dock_12	15	left1	Dock_11	right1	-0.5	30.0	1	1	0	0		static
+Dock_12	15	door1	Room_Diving_Bell	left1	30.35	27.74	0	1	1	1	Diving Bell/States/Standard	static
+Dock_12	15	door1	Room_Diving_Bell	left1	30.35	27.74	0	1	0	1	Diving Bell/States/Repair/Upgraded	static
+Dock_13	15	right1	Dock_15	left2	35.5	65.0	1	1	0	0		static
+Dock_14	15	left1	Dock_15	right2	-0.5	6.0	1	1	0	0		static
+Dock_15	15	left1	Dock_10	right1	0.0	51.0	1	1	0	0		static
+Dock_15	15	right2	Dock_14	left1	29.5	41.0	1	1	0	0		static
+Dock_15	15	left2	Dock_13	right1	-0.5	31.0	1	1	0	0		static
+Dock_15	15	right1	Dock_09	left1	29.5	61.0	1	1	0	0		static
+Dock_15	15	right3	Dock_11	left1	29.5	9.0	1	1	0	0		static
+Dock_16	15	right1	Bellway_02	left1	75.5	11.0	1	1	0	0		static
+Dust_01	9	left1	Greymoor_03	right1	-0.5	12.0	1	1	0	0		static
+Dust_01	9	right1	Dust_02	left2	155.5	15.0	1	1	0	0		static
+Dust_02	9	right3	Dust_03	left1	40.5	15.0	1	1	0	0		static
+Dust_02	9	right2	Dust_04	left2	40.5	58.0	1	1	0	0		static
+Dust_02	9	left2	Dust_01	right1	-0.5	15.0	1	1	0	0		static
+Dust_02	9	top1	Dust_05	bot1	21.0	130.0	1	1	0	0		static
+Dust_02	9	left1	Dust_10	right1	-0.5	73.0	1	1	0	0		static
+Dust_02	9	right1	Dust_04	left1	40.5	93.0	1	1	0	0		static
+Dust_03	9	top1	Dust_Chef	bot1	126.5	40.5	1	1	0	0		static
+Dust_03	9	bot1	Dust_Barb	top1	132.0	-0.5	1	1	0	0		static
+Dust_03	9	left1	Dust_02	right3	-0.5	12.0	1	1	0	0		static
+Dust_04	9	right1	Dust_Chef	left1	103.5	36.0	1	1	0	0		static
+Dust_04	9	door1	Dust_Shack	left1	85.43	69.83	1	1	0	1		static
+Dust_04	9	left2	Dust_02	right2	-0.5	24.0	1	1	0	0		static
+Dust_04	9	left1	Dust_02	right1	-0.5	58.0	1	1	0	0		static
+Dust_05	9	bot1	Dust_02	top1	158.0	-0.5	1	1	0	0		static
+Dust_05	9	left1	[dynamic]	right1	-0.5	23.0	1	1	0	0		dynamic
+Dust_05	9	right1	Dust_06	left1	352.5	19.0	1	1	0	0		static
+Dust_06	9	right3	Dust_12	left1	30.0	57.5	1	1	0	0		static
+Dust_06	9	right2	Dust_11	left1	30.0	16.0	1	1	0	0		static
+Dust_06	9	left1	Dust_05	right1	-0.5	103.0	1	1	0	0		static
+Dust_06	9	right1	Shadow_05	left1	30.0	98.0	1	1	0	0		static
+Dust_09	9	door2	Organ_01	left2	105.1	7.16	1	1	0	1		static
+Dust_09	9	left2	[dynamic]	right	-0.5	8.0	1	1	0	0		dynamic
+Dust_09	9	right1	[dynamic]	left1	180.5	8.0	1	1	0	0		dynamic
+Dust_09	9	door1	Organ_01	left1	104.1	37.71	1	1	0	1		static
+Dust_10	9	right1	Dust_02	left1	160.5	40.0	1	1	0	0		static
+Dust_11	9	bot1	Greymoor_17	top1	55.0	-0.5	1	1	0	0		static
+Dust_11	9	left1	Dust_06	right2	-0.5	16.0	1	1	0	0		static
+Dust_12	9	left1	Dust_06	right3	-0.5	5.0	1	1	0	0		static
+Dust_Barb	9	top1	Dust_03	bot1	33.0	32.5	1	1	0	0		static
+Dust_Chef	9	bot1	Dust_03	top1	19.5	-0.5	1	1	0	0		static
+Dust_Chef	9	left1	Dust_04	right1	0.5	29.0	1	1	0	0		static
+Dust_Maze_01	25	top1	[dynamic]	bot1	85.0	30.5	1	1	0	0		dynamic
+Dust_Maze_01	25	right1	[dynamic]	left1	170.5	17.0	1	1	0	0		dynamic
+Dust_Maze_01	25	left1	[dynamic]	right1	-0.5	16.0	1	1	0	0		dynamic
+Dust_Maze_02	25	top1	[dynamic]	bot1	48.0	67.5	1	1	0	0		dynamic
+Dust_Maze_02	25	bot1	[dynamic]	top1	74.0	4.0	1	1	0	0		dynamic
+Dust_Maze_02	25	left1	[dynamic]	right1	-0.5	60.0	1	1	0	0		dynamic
+Dust_Maze_02	25	left2	[dynamic]	right1	-0.5	19.0	1	1	0	0		dynamic
+Dust_Maze_02	25	right1	[dynamic]	left1	86.5	46.0	1	1	0	0		dynamic
+Dust_Maze_03	25	left2	[dynamic]	right1	-0.5	11.0	1	1	0	0		dynamic
+Dust_Maze_03	25	right1	[dynamic]	left1	43.5	85.0	1	1	0	0		dynamic
+Dust_Maze_03	25	top1	[dynamic]	bot1	23.0	150.5	1	1	0	0		dynamic
+Dust_Maze_03	25	left1	[dynamic]	right1	-0.5	66.0	1	1	0	0		dynamic
+Dust_Maze_04	25	bot1	[dynamic]	top1	71.0	3.0	1	1	0	0		dynamic
+Dust_Maze_04	25	top1 (1)	[dynamic]	bot1	122.0	57.5	1	1	0	0		dynamic
+Dust_Maze_04	25	left1	[dynamic]	right1	-0.5	41.0	1	1	0	0		dynamic
+Dust_Maze_04	25	top1	[dynamic]	bot1	45.0	57.5	1	1	0	0		dynamic
+Dust_Maze_04	25	right1	[dynamic]	left1	147.5	30.0	1	1	0	0		dynamic
+Dust_Maze_05	25	left1	[dynamic]	right1	-0.5	26.0	1	1	0	0		dynamic
+Dust_Maze_05	25	right1	[dynamic]	left1	131.5	71.0	1	1	0	0		dynamic
+Dust_Maze_05	25	top1	[dynamic]	bot1	54.0	79.5	1	1	0	0		dynamic
+Dust_Maze_05	25	bot1	[dynamic]	top1	68.0	7.5	1	1	0	0		dynamic
+Dust_Maze_05	25	right2	[dynamic]	left1	131.5	24.0	1	1	0	0		dynamic
+Dust_Maze_06	25	left1	[dynamic]	right1	-0.5	26.0	1	1	0	0		dynamic
+Dust_Maze_06	25	right1	[dynamic]	left1	131.5	25.0	1	1	0	0		dynamic
+Dust_Maze_06	25	top1	[dynamic]	bot1	66.0	42.5	1	1	0	0		dynamic
+Dust_Maze_07	25	top1	[dynamic]	bot1	23.0	70.5	1	1	0	0		dynamic
+Dust_Maze_07	25	left1	[dynamic]	right1	-0.5	42.0	1	1	0	0		dynamic
+Dust_Maze_07	25	bot1	[dynamic]	top1	23.0	-0.5	1	1	0	0		dynamic
+Dust_Maze_08	25	top1	[dynamic]	bot1	50.0	90.5	1	1	0	0		dynamic
+Dust_Maze_08	25	right2	[dynamic]	left2	90.5	49.0	1	1	0	0		dynamic
+Dust_Maze_08	25	right3	[dynamic]	left1	90.5	15.0	1	1	0	0		dynamic
+Dust_Maze_08	25	left1	[dynamic]	right1	8.5	61.0	1	1	0	0		dynamic
+Dust_Maze_08_completed	9	right2	Dust_09	left2	90.5	64.0	1	1	0	0		static
+Dust_Maze_08_completed	9	right1	Dust_05	left1	90.5	5.0	1	1	0	0		static
+Dust_Maze_09_entrance	25	right1	[dynamic]	left1	70.5	5.0	1	1	0	0		dynamic
+Dust_Maze_09_entrance	25	left1	[dynamic]	right3	-0.5	5.0	1	1	0	0		dynamic
+Dust_Maze_Last_Hall	25	right1	[dynamic]	left1	75.5	7.0	1	1	0	0		dynamic
+Dust_Maze_Last_Hall	25	left1	[dynamic]	right1	-0.5	7.0	1	1	0	0		dynamic
+Dust_Maze_crossing	25	right1	[dynamic]	left1	100.5	5.0	1	1	0	0		dynamic
+Dust_Maze_crossing	25	left1	[dynamic]	right1	-0.5	5.0	1	1	0	0		dynamic
+Dust_Shack	9	left1	Dust_04	door1	9.5	7.0	1	1	0	0		static
+Greymoor_01	3	bot1	Bone_East_11	top1	68.0	1.0	1	1	0	0	Floor Control Scene	static
+Greymoor_01	3	right3	Greymoor_02	left3	130.5	6.0	1	1	0	0		static
+Greymoor_01	3	left2	Greymoor_13	right1	-0.5	6.0	1	1	0	0		static
+Greymoor_01	3	right2	Bellshrine_02	left1	128.0	20.0	1	1	0	0		static
+Greymoor_01	3	left1	Greymoor_12	right1	-0.5	34.0	1	1	0	0		static
+Greymoor_01	3	right1	Greymoor_02	left1	130.5	43.0	1	1	0	0		static
+Greymoor_02	3	left2	Bellshrine_02	right1	29.5	40.0	1	1	0	0		static
+Greymoor_02	3	left3	Greymoor_01	right3	-0.5	28.0	1	1	0	0		static
+Greymoor_02	3	right2	Greymoor_17	left1	90.5	144.0	1	1	0	0		static
+Greymoor_02	3	right3	Greymoor_15	left3	90.5	6.0	1	1	0	0		static
+Greymoor_02	3	left1	Greymoor_01	right1	-0.5	63.0	1	1	0	0		static
+Greymoor_02	3	right1	Greymoor_15	left1	90.5	39.0	1	1	0	0		static
+Greymoor_03	3	right5	Greymoor_24	left1	120.5	74.0	1	1	0	0		static
+Greymoor_03	3	left2	Greymoor_04	right2	-0.5	12.0	1	1	0	0		static
+Greymoor_03	3	right2	Greymoor_12	left1	120.5	43.0	1	1	0	0		static
+Greymoor_03	3	left3	Halfway_01	right1	71.5	15.0	1	1	0	0		static
+Greymoor_03	3	right1	Dust_01	left1	98.5	114.0	1	1	0	0		static
+Greymoor_03	3	right3	Greymoor_13	left1	120.5	15.0	1	1	0	0		static
+Greymoor_03	3	left1	Greymoor_04	right1	-0.5	53.0	1	1	0	0		static
+Greymoor_03	3	right4	Halfway_01	left1	43.0	15.0	1	1	0	0		static
+Greymoor_04	3	left2	Greymoor_10	right1	-0.5	53.0	1	1	0	0		static
+Greymoor_04	3	right2	Greymoor_03	left2	40.5	12.0	1	1	0	0		static
+Greymoor_04	3	right1	Greymoor_03	left1	40.5	53.0	1	1	0	0		static
+Greymoor_04	3	left3	Greymoor_05	right1	-0.5	12.0	1	1	0	0		static
+Greymoor_04	3	left1	Greymoor_11	right1	-0.5	116.0	1	1	0	0		static
+Greymoor_05	3	right2	Bellway_04	left1	97.5	6.0	1	1	0	0		static
+Greymoor_05	3	left2	Greymoor_06	right4	-0.5	7.0	1	1	0	0		static
+Greymoor_05	3	left1	Greymoor_06	right3	-0.5	52.0	1	1	0	0		static
+Greymoor_05	3	right1	Greymoor_04	left3	110.5	43.0	1	1	0	0		static
+Greymoor_06	3	right4	Greymoor_05	left2	40.5	39.0	1	1	0	0		static
+Greymoor_06	3	left3	Greymoor_07	right2	-0.5	39.0	1	1	0	0		static
+Greymoor_06	3	right2	Greymoor_10	left1	40.5	116.0	1	1	0	0		static
+Greymoor_06	3	right1	Greymoor_11	left1	35.5	196.0	1	1	0	0		static
+Greymoor_06	3	left1	Wisp_03	right1	-0.5	116.0	1	1	0	0		static
+Greymoor_06	3	top1	Wisp_04	bot1	10.0	212.0	1	1	0	0		static
+Greymoor_06	3	right3	Greymoor_05	left1	40.5	84.0	1	1	0	0		static
+Greymoor_06	3	left2	Greymoor_07	right1	-0.5	107.0	1	1	0	0		static
+Greymoor_07	3	right2	Greymoor_06	left3	75.5	23.0	1	1	0	0		static
+Greymoor_07	3	right1	Greymoor_06	left2	75.5	93.0	1	1	0	0		static
+Greymoor_07	3	left1	Greymoor_20b	right1	-0.5	43.0	1	1	0	0		static
+Greymoor_07	3	bot1	Greymoor_08	top1	26.0	-0.5	1	1	0	0		static
+Greymoor_08	3	right1	Greymoor_16	left1	161.5	24.0	1	1	0	0		static
+Greymoor_08	3	top1	Greymoor_07	bot1	102.0	38.5	1	1	0	0		static
+Greymoor_08	3	left2	Belltown_06	right1	5.5	7.0	1	1	0	0		static
+Greymoor_08_caravan		door1	Room_Caravan_Interior	right1	52.71	3.66	1	1	0	1	Caravan/Caravan Scenery	static
+Greymoor_08_caravan		door2	Room_Caravan_Spa	left1	69.45	3.66	1	1	1	1	Caravan	static
+Greymoor_08_caravan		door_caravanTravelEnd			40.83	4.03	1	1	1	0	Caravan	entryOnly
+Greymoor_10	3	left1	Greymoor_06	right2	-0.5	10.0	1	1	0	0		static
+Greymoor_10	3	right1	Greymoor_04	left2	110.5	10.0	1	1	0	0		static
+Greymoor_11	3	left1	Greymoor_06	right1	-0.5	64.0	1	1	0	0		static
+Greymoor_11	3	right1	Greymoor_04	left1	110.5	47.0	1	1	0	0		static
+Greymoor_12	3	left1	Greymoor_03	right2	-0.5	7.0	1	1	0	0		static
+Greymoor_12	3	right1	Greymoor_01	left1	180.5	7.0	1	1	0	0		static
+Greymoor_13	3	left1	Greymoor_03	right3	-0.5	6.0	1	1	0	0		static
+Greymoor_13	3	bot1	Greymoor_21	top1	99.0	-0.5	1	1	0	0		static
+Greymoor_13	3	right1	Greymoor_01	left2	180.5	6.0	1	1	0	0		static
+Greymoor_15	3	left3	Greymoor_02	right3	-0.5	12.0	1	1	0	0		static
+Greymoor_15	3	right2	Greymoor_15b	left2	78.5	62.0	1	1	0	0		static
+Greymoor_15	3	left1	Greymoor_02	right1	-0.5	45.0	1	1	0	0		static
+Greymoor_15	3	right3	Greymoor_15b	left3	78.5	12.0	1	1	0	0		static
+Greymoor_15b	3	top1	Greymoor_22	bot1	152.0	141.5	1	1	0	0		static
+Greymoor_15b	3	left2	Greymoor_15	right2	73.5	62.0	1	1	0	0		static
+Greymoor_15b	3	right1	Clover_01	left1	220.5	25.0	1	1	0	0		static
+Greymoor_15b	3	door1	Room_CrowCourt	left1	157.4	10.71	1	1	0	1		static
+Greymoor_15b	3	left3	Greymoor_15	right3	73.5	12.0	1	1	0	0		static
+Greymoor_16	3	left1	Greymoor_08	right1	-0.5	43.0	1	1	0	0		static
+Greymoor_16	3	top1	Bellway_04	bot1	157.0	60.5	1	1	0	0		static
+Greymoor_17	9	left1	Greymoor_02	right2	1.5	52.0	1	1	0	0		static
+Greymoor_17	9	top1	Dust_11	bot1	32.0	65.5	1	1	0	0		static
+Greymoor_20b	3	door1	Greymoor_20c	left1	16.72	3.74	1	1	0	1	Chapel Door Control	static
+Greymoor_20b	3	right1	Greymoor_07	left1	50.5	5.0	1	1	0	0		static
+Greymoor_20c	3	left1	Greymoor_20b	door1	0.5	34.0	1	1	0	0		static
+Greymoor_20c	3	door_memoryEnd			37.95	74.42	1	1	1	0		entryOnly
+Greymoor_21	3	top1	Greymoor_13	bot1	37.0	25.5	1	1	0	0		static
+Greymoor_22	3	bot1	Greymoor_15b	top1	53.0	-0.5	1	1	0	0		static
+Greymoor_24	3	left1	Greymoor_03	right5	-0.5	6.0	1	1	0	0		static
+Halfway_01	3	right1	Greymoor_03	left3	42.5	5.0	1	1	0	0		static
+Halfway_01	3	left1	Greymoor_03	right4	10.5	5.0	1	1	0	0		static
+Halfway_01	3	bot1	Ant_08	top1	24.52	2.45	1	1	1	1	cellar trapdoor set	static
+Hang_01	27	right2	Song_17	left1	50.5	13.0	1	1	0	0		static
+Hang_01	27	right1	Hang_02	left1	50.5	81.0	1	1	0	0		static
+Hang_02	27	right1	Hang_03	left1	114.5	37.0	1	1	0	0		static
+Hang_02	27	left1	Hang_01	right1	-0.5	9.0	1	1	0	0		static
+Hang_03	27	top1	Hang_03_top	bot1	8.61	98.5	1	1	0	0		static
+Hang_03	27	right1	Hang_13	left1	30.0	82.0	1	1	0	0		static
+Hang_03	27	left2	Hang_15	right1	1.5	8.0	1	1	0	0		static
+Hang_03	27	right2	Hang_10	left1	28.5	8.0	1	1	0	0		static
+Hang_03	27	left1	Hang_02	right1	0.0	32.0	1	1	0	0		static
+Hang_03_top	27	bot1	Hang_03	top1	8.61	67.16	1	1	0	0		static
+Hang_04	27	left1	Hang_12	right1	-0.5	9.0	1	1	0	0		static
+Hang_04	27	right1	Hang_06	left1	71.5	7.0	1	1	0	0		static
+Hang_06	27	door1	Hang_06_bank	left1	16.29	17.69	1	1	0	1		static
+Hang_06	27	left1	Hang_04	right1	-0.5	7.0	1	1	0	0		static
+Hang_06	27	bot1	Hang_07	top1	29.0	-0.5	1	1	0	0		static
+Hang_06	27	right1	Hang_06b	left1	86.5	5.0	1	1	0	0		static
+Hang_06	27	top1	Hang_08	bot1	72.0	30.5	1	1	0	0		static
+Hang_06_bank	27	left1	Hang_06	door1	10.0	28.0	1	1	0	0		static
+Hang_06b	27	left1	Hang_06	right1	-0.5	5.0	1	1	0	0		static
+Hang_06b	27	door_tubeEnter			31.5	4.27	1	1	1	1	new_scene/City Travel Tube	entryOnly
+Hang_07	6	left1	Song_11	right2	0.0	10.0	1	1	0	0		static
+Hang_07	6	right1	Cog_Dancers	left1	147.0	9.0	1	1	0	0		static
+Hang_07	6	bot1	Song_09	top1	27.0	1.0	1	1	0	0		static
+Hang_07	6	top1	Hang_06	bot1	27.0	28.5	1	1	0	0		static
+Hang_08	27	left3	Hang_10	right1	0.0	39.0	1	1	0	0		static
+Hang_08	27	bot1	Hang_06	top1	15.0	-0.5	1	1	0	0		static
+Hang_08	27	left4	Hang_16	right1	0.0	4.0	1	1	0	0		static
+Hang_08	27	right2	Cog_11_Destroyed	left1	30.5	54.0	0	1	0	0		missingTarget
+Hang_08	27	right1	Hang_17b	left1	30.5	4.0	1	1	0	0		static
+Hang_08	27	left2	Hang_09	right1	-0.5	90.0	1	1	0	0		static
+Hang_08	27	left1	Hang_13	right1	0.0	154.0	1	1	0	0		static
+Hang_09	27	right1	Hang_08	left2	114.5	35.0	1	1	0	0		static
+Hang_10	27	left1	Hang_03	right2	0.5	8.0	1	1	0	0		static
+Hang_10	27	right1	Hang_08	left3	92.5	17.0	1	1	0	0		static
+Hang_12	27	right1	Hang_04	left1	64.5	7.0	1	1	0	0		static
+Hang_13	27	right1	Hang_08	left1	92.5	50.0	1	1	0	0		static
+Hang_13	27	left1	Hang_03	right1	-0.5	8.0	1	1	0	0		static
+Hang_14	27	left1	Hang_16	door1	-0.1	4.5	1	1	0	0		static
+Hang_15	27	right1	Hang_03	left2	92.5	17.0	1	1	0	0		static
+Hang_16	27	right1	Hang_08	left4	104.5	4.0	1	1	0	0		static
+Hang_16	27	door1	Hang_14	left1	87.76	18.82	1	1	0	1		static
+Hang_17b	27	left1	Hang_08	right1	-0.5	5.0	1	1	0	0		static
+Last_Dive	37	door_cutscenePosition			777.97	305.8	1	1	1	0	Scene Control	entryOnly
+Last_Dive_Return	37	door_cutscenePosition			777.97	305.8	1	1	1	0	Scene Control	entryOnly
+Library_01	20	right2	Library_04	left2	60.5	7.0	1	1	0	0		static
+Library_01	20	left2	Library_03	right1	-0.5	26.0	1	1	0	0		static
+Library_01	20	right1	Library_04	left1	60.5	100.0	1	1	0	0		static
+Library_01	20	left1	Library_02	right1	-0.5	100.0	1	1	0	0		static
+Library_01	20	left3	Library_15	right1	-0.5	7.0	1	1	0	0		static
+Library_02	20	left1	Song_20b	right3	-0.5	10.0	1	1	0	0		static
+Library_02	20	left2	Song_20b	right2	0.5	49.0	1	1	0	0		static
+Library_02	20	right2	Song_Enclave	left2	120.5	52.0	1	1	0	0	GameObject	static
+Library_02	20	right1	Library_01	left1	120.5	7.5	1	1	0	0	GameObject	static
+Library_03	20	left1	Song_20	right4	-0.5	32.0	1	1	0	0	left_side	static
+Library_03	20	right1	Library_01	left2	117.5	6.0	1	1	0	0		static
+Library_04	20	top1	Song_Enclave	bot1	27.0	218.5	1	1	0	0		static
+Library_04	20	right6	Library_14	left1	67.5	168.0	1	1	0	0		static
+Library_04	20	right3	Library_05	left1	67.5	97.0	1	1	0	0		static
+Library_04	20	left4	Library_16	right1	-0.5	42.0	1	1	0	0		static
+Library_04	20	left3	Library_13b	right1	-0.5	79.0	1	1	0	0		static
+Library_04	20	left2	Library_01	right2	-0.5	97.0	1	1	0	0		static
+Library_04	20	right4	Library_05	left2	67.5	52.0	1	1	0	0		static
+Library_04	20	right1	Library_09	left1	67.5	189.0	1	1	0	0		static
+Library_04	20	left1	Library_01	right1	-0.5	189.0	1	1	0	0		static
+Library_04	20	right5	Library_10	left1	67.5	12.0	1	1	0	0		static
+Library_04	20	right2	Library_08	left1	67.5	134.0	1	1	0	0		static
+Library_05	20	left2	Library_04	right4	-0.5	5.0	1	1	0	0		static
+Library_05	20	right2	Library_06	left2	49.5	5.0	1	1	0	0		static
+Library_05	20	right1	Library_06	left1	49.5	51.0	1	1	0	0		static
+Library_05	20	left1	Library_04	right3	-0.5	51.0	1	1	0	0		static
+Library_06	20	left2	Library_05	right2	-0.5	7.0	1	1	0	0		static
+Library_06	20	right1	Library_07	left2	66.5	71.0	1	1	0	0		static
+Library_06	20	left1	Library_05	right1	-0.5	52.0	1	1	0	0		static
+Library_07	20	left1	Library_08	right1	-0.5	140.0	1	1	0	0		static
+Library_07	20	left2	Library_06	right1	-0.5	111.0	1	1	0	0		static
+Library_07	20	bot2	Shadow_22	top2	67.5	-0.5	1	1	0	0		static
+Library_07	20	bot3	Shadow_22	top3	75.0	-0.5	1	1	0	0		static
+Library_07	20	top1	Library_09	bot1	24.0	171.5	1	1	0	0		static
+Library_07	20	bot1	Shadow_22	top1	59.0	-0.5	1	1	0	0		static
+Library_08	20	right1	Library_07	left1	115.5	17.0	1	1	0	0		static
+Library_08	20	left1	Library_04	right2	-0.5	7.0	1	1	0	0		static
+Library_09	6	bot1	Library_07	top1	139.0	0.0	1	1	0	0		static
+Library_09	6	left1	Library_04	right1	-0.5	13.0	1	1	0	0		static
+Library_10	20	bot1	Library_12b	top1	77.0	-0.5	1	1	0	0		static
+Library_10	20	left1	Library_04	right5	-0.5	4.0	1	1	0	0		static
+Library_11	20	right2	Library_12	left2	45.5	70.0	1	1	0	0		static
+Library_11	20	left1	Library_13	right2	-0.5	261.0	1	1	0	0	Move Up	static
+Library_11	20	left3	Library_11b	right1	-0.5	91.0	1	1	0	0		static
+Library_11	20	right1	Library_12	left1	45.5	158.0	1	1	0	0		static
+Library_11	20	left2	Bellway_City	right1	-0.5	236.0	1	1	0	0	Move Up	static
+Library_11b	9	right1	Library_11	left3	115.5	137.0	1	1	0	0	door states (1)	static
+Library_11b	9	left3	Under_17	right1	-0.5	102.0	1	1	0	0	Library_11b_top	static
+Library_12	20	left1	Library_11	right1	-0.5	99.0	1	1	0	0		static
+Library_12	20	left2	Library_11	right2	-0.5	12.0	1	1	0	0		static
+Library_12	20	door1	Organ_01	left3	118.76	100.73	1	1	0	1		static
+Library_12	20	right1	Library_12b	left1	136.5	84.0	1	1	0	0		static
+Library_12b	20	left1	Library_12	right1	114.5	18.0	1	1	0	0		static
+Library_12b	20	top1	Library_10	bot1	158.0	100.5	1	1	0	0		static
+Library_13	6	right1	Library_13b	left1	124.5	44.0	1	1	0	0		static
+Library_13	6	left1	Song_20	right5	7.5	17.0	1	1	0	0		static
+Library_13	6	right2	Library_11	left1	124.5	15.0	1	1	0	0		static
+Library_13b	20	left1	Library_13	right1	-0.5	7.0	1	1	0	0		static
+Library_13b	20	right1	Library_04	left3	73.5	7.0	1	1	0	0		static
+Library_14	20	left1	Library_04	right6	-0.5	4.0	1	1	0	0		static
+Library_15	20	right1	Library_01	left3	90.5	15.0	1	1	0	0		static
+Library_16	20	right1	Library_04	left4	67.5	6.0	1	1	0	0		static
+Memory_Ant_Queen	33	door_wakeInMemory			23.91	20.72	1	1	1	0		entryOnly
+Memory_Coral_Tower	33	door_wakeInMemory			54.58	30.29	1	1	1	0	Door Get Up	entryOnly
+Memory_First_Sinner	33	door_wakeOnGround			154.92	24.93	1	1	1	0	Memory Control	entryOnly
+Memory_Needolin	33	right1	Memory_Needolin	left1	62.5	97.0	1	1	0	0		static
+Memory_Needolin	33	left1	Memory_Needolin	right1	76.5	97.0	1	1	0	0		static
+Memory_Needolin	33	door_wakeOnGround			28.9	24.81	1	1	1	0	Memory Control	entryOnly
+Memory_Red	33	top1		bot1	392.5	997.5	1	1	1	0	Memory Control	entryOnly
+Memory_Red	33	door_wakeInMemory			387.71	835.95	1	1	1	0	Memory Control	entryOnly
+Memory_Red	33	door_wakeInRedMemory Root			757.31	289.9	1	1	1	0	Memory Control	entryOnly
+Memory_Red	33	door_wakeInRedMemory Beast			184.55	519.85	1	1	1	0	Memory Control	entryOnly
+Memory_Red	33	door_wakeInRedMemory Hive			869.53	712.36	1	1	1	0	Memory Control	entryOnly
+Memory_Red	33	door_enterRedMemory Weaver	Memory_Red	door_wakeInRedMemory Weaver	638.71	835.84	1	1	0	1	Memory Control	static
+Memory_Red	33	door_wakeInRedMemory Weaver			646.38	786.48	1	1	1	0	Memory Control	entryOnly
+Memory_Red	33	door_enterRedMemory Beast	Memory_Red	door_wakeInRedMemory Beast	210.66	678.05	1	1	0	1	Memory Control	static
+Memory_Red	33	door_enterRedMemory Hive	Memory_Red	door_wakeInRedMemory Hive	588.09	317.75	1	1	0	1	Memory Control	static
+Memory_Silk_Heart_BellBeast	33	door_wakeOnGround			28.9	24.81	1	1	1	0	Memory Control	entryOnly
+Memory_Silk_Heart_LaceTower	33	door_wakeOnGround			28.9	24.81	1	1	1	0	Memory Control	entryOnly
+Memory_Silk_Heart_WardBoss	33	door_wakeOnGround			28.9	24.81	1	1	1	0	Memory Control	entryOnly
+Mosstown_01	19	bot1	Bone_11	top1	27.0	-0.5	1	1	0	0		static
+Mosstown_01	19	right1	Bone_05	left1	140.5	6.0	1	1	0	0		static
+Mosstown_01	19	top1	Mosstown_02	bot1	30.0	30.5	1	1	0	0		static
+Mosstown_01	19	right2	Bone_05b	left1	140.5	19.0	1	1	0	0		static
+Mosstown_02	19	left1	Aspid_01	right3	-0.5	34.0	1	1	0	0		static
+Mosstown_02	19	bot1	Mosstown_01	top1	15.0	29.5	1	1	0	0		static
+Mosstown_02	19	right1	Mosstown_02c	left2	160.5	34.0	1	1	0	0		static
+Mosstown_02	19	bot2	Bone_05b	top1	149.0	29.5	1	1	0	0		static
+Mosstown_02c	19	left2	Mosstown_02	right1	-0.5	4.0	1	1	0	0		static
+Mosstown_03	4	right2	Shellwood_25	left1	34.5	104.0	1	1	0	0		static
+Mosstown_03	4	right1	Bone_06	left1	34.5	32.0	1	1	0	0		static
+Mosstown_03	4	top1	Shellwood_03	bot1	20.0	146.5	1	1	0	0		static
+Organ_01	6	left1	Dust_09	door1	41.0	71.0	1	1	0	0		static
+Organ_01	6	left3	Library_12	door1	28.0	215.0	1	1	0	0		static
+Organ_01	6	left2	Dust_09	door2	4.0	8.0	1	1	0	0		static
+Peak_01	24	right3	Slab_13	left1	100.5	172.0	1	1	0	0		static
+Peak_01	24	top4	Peak_07	bot3	80.22	300.5	1	1	0	0		static
+Peak_01	24	top2	Peak_07	bot2	66.5	300.5	1	1	0	0		static
+Peak_01	24	top3	Peak_07	bot3	73.11	300.5	1	1	0	0		static
+Peak_01	24	left1	Peak_02	right4	-0.5	261.0	1	1	0	0		static
+Peak_01	24	left4	Peak_02	right3	-0.5	71.0	1	1	0	0		static
+Peak_01	24	left3	Peak_02	right2	-0.5	90.0	1	1	0	0		static
+Peak_01	24	left2	Peak_02	right1	-0.5	251.0	1	1	0	0		static
+Peak_01	24	right1	Slab_16	left1	100.5	263.0	1	1	0	0		static
+Peak_01	24	top1	Peak_07	bot1	50.0	300.5	1	1	0	0		static
+Peak_01	24	right2	Slab_15	left1	100.5	229.0	1	1	0	0		static
+Peak_01	24	right4	Slab_06	left1	100.5	70.0	1	1	0	0		static
+Peak_02	24	right3	Peak_01	left4	100.5	11.0	1	1	0	0		static
+Peak_02	24	right4	Peak_01	left1	100.5	199.0	1	1	0	0		static
+Peak_02	24	left1	Peak_04d	right1	-0.5	109.0	1	1	0	0		static
+Peak_02	24	left2	Peak_10	right1	-0.5	17.0	1	1	0	0		static
+Peak_02	24	right1	Peak_01	left2	100.5	190.0	1	1	0	0		static
+Peak_02	24	right2	Peak_01	left3	100.5	30.0	1	1	0	0		static
+Peak_02	24	left3	Peak_05e	right1	-0.5	199.0	1	1	0	0		static
+Peak_04	24	left1	Bellway_Peak	right1	127.5	20.0	1	1	0	0		static
+Peak_04	24	right1	Peak_04d	left1	352.5	19.0	1	1	0	0		static
+Peak_04c	24	right2	Bellway_Peak	left2	103.5	6.0	1	1	0	0		static
+Peak_04c	24	right1	Bellway_Peak	left1	103.5	23.0	1	1	0	0		static
+Peak_04d	24	right1	Peak_02	left1	115.5	7.0	1	1	0	0		static
+Peak_04d	24	left1	Peak_04	right1	-0.5	7.0	1	1	0	0		static
+Peak_05	24	bot1	Bellway_Peak	top1	60.0	-0.5	1	1	0	0		static
+Peak_05	24	top2	Peak_08	bot1	219.0	179.5	1	1	0	0	Group	static
+Peak_05	24	right3	Peak_05c	left2	213.5	111.0	1	1	0	0		static
+Peak_05c	24	right1	Peak_05e	left1	268.5	71.0	1	1	0	0		static
+Peak_05c	24	left2	Peak_05	right3	178.0	114.0	1	1	0	0		static
+Peak_05d	24	bot1	Peak_08	top1	216.0	185.5	1	1	0	0		static
+Peak_05d	24	door1	Peak_Mask_Maker	right1	164.94	248.77	1	1	0	1		static
+Peak_05e	24	right2	Peak_06b	left1	115.5	58.0	1	1	0	0		static
+Peak_05e	24	right1	Peak_02	left3	115.5	8.0	1	1	0	0		static
+Peak_05e	24	left1	Peak_05c	right1	-0.5	8.0	1	1	0	0		static
+Peak_06	24	left1	Peak_06b	door1	0.5	7.0	1	1	0	0		static
+Peak_06b	24	left1	Peak_05e	right2	-0.5	37.0	1	1	0	0		static
+Peak_06b	24	door1	Peak_06	left1	29.94	35.69	1	1	0	1		static
+Peak_07	24	top2	Peak_08b	bot5	69.0	151.0	1	1	0	0		static
+Peak_07	24	bot5	Peak_01	top3	110.0	-0.5	1	1	0	0		static
+Peak_07	24	top3	Peak_08b	bot5	89.16	151.0	1	1	0	0		static
+Peak_07	24	bot1	Peak_01	top1	48.0	-0.5	1	1	0	0		static
+Peak_07	24	top1	Peak_08b	bot4	38.0	150.5	1	1	0	0		static
+Peak_07	24	bot2	Peak_01	top2	64.0	-0.5	1	1	0	0		static
+Peak_07	24	bot4	Peak_01	top3	83.5	-0.5	1	1	0	0		static
+Peak_07	24	bot3	Peak_01	top3	72.75	-0.5	1	1	0	0		static
+Peak_08	24	bot1	Peak_05	top2	76.0	-0.5	1	1	0	0		static
+Peak_08	24	top1	Peak_05d	bot1	39.0	57.5	1	1	0	0		static
+Peak_08	24	right1	Peak_08b	left1	343.5	172.0	1	1	0	0		static
+Peak_08b	24	left2	Peak_12	right1	277.0	67.0	1	1	0	0		static
+Peak_08b	24	bot6	Peak_07	top2	336.17	-0.5	1	1	0	0		static
+Peak_08b	24	left1	Peak_08	right1	209.0	80.0	1	1	0	0		static
+Peak_08b	24	bot4	Peak_07	top1	272.0	-0.5	1	1	0	0		static
+Peak_08b	24	bot5	Peak_07	top2	310.0	-0.5	1	1	0	0		static
+Peak_10	24	right1	Peak_02	left2	80.5	38.0	1	1	0	0		static
+Peak_12	24	right1	Peak_08b	left2	33.5	8.0	1	1	0	0		static
+Peak_Mask_Maker	24	right1	Peak_05d	door1	28.0	7.0	1	1	0	0		static
+Room_Caravan_Interior	0	right1	Greymoor_08	door1	23.0	7.0	1	1	0	0		missingEntry
+Room_Caravan_Spa	0	left1	[dynamic]	door2	12.0	8.5	1	1	0	0		dynamic
+Room_CrowCourt	3	bot1	Room_CrowCourt_02	top1	60.0	5.5	1	1	0	0		static
+Room_CrowCourt	3	left1	Greymoor_15b	door1	0.5	31.0	1	1	0	0		static
+Room_CrowCourt_02	3	top1	Room_CrowCourt	bot1	60.0	92.5	1	1	0	0		static
+Room_Diving_Bell	15	left1	Dock_12	door1	21.0	8.0	1	1	0	0		static
+Room_Diving_Bell	15	door_cinematicEnd			25.98	6.69	1	1	1	0	Travel Sequence Control	entryOnly
+Room_Diving_Bell_Abyss	37	left1	Abyss_03	door1	21.5	8.0	1	1	0	0		static
+Room_Diving_Bell_Abyss	37	door_wakeOnGround			26.85	6.67	1	1	1	0	Wake Up Scene	entryOnly
+Room_Diving_Bell_Abyss_Fixed	37	left1	Abyss_03	door2	21.5	8.0	1	1	0	0		static
+Room_Diving_Bell_Abyss_Fixed	37	door_cinematicEnd			25.98	6.69	1	1	1	0	Travel Sequence Control	entryOnly
+Room_Forge	15	right1	Dock_02	left1	138.0	14.0	1	1	0	0		static
+Room_Forge	15	left1	Dock_04	right1	-0.5	8.0	1	1	0	0		static
+Room_Forge	15	top1	Bone_East_12	bot1	39.0	60.0	1	1	0	0		static
+Room_Huntress	38	left1	Aqueduct_04	door1	3.0	7.0	1	1	0	0		static
+Room_Pinstress	32	left1	Coral_34	door1	10.5	8.0	1	1	0	0		static
+Room_Witch	4	left1	Shellwood_Witch	door1	4.5	7.0	1	1	0	0		static
+Shadow_01	9	right1	Shadow_16	left1	87.5	53.0	1	1	0	0		static
+Shadow_01	9	right3	Shadow_18	left1	87.5	138.0	1	1	0	0		static
+Shadow_01	9	right2	Shadow_26	left1	87.5	8.0	1	1	0	0		static
+Shadow_01	9	left3	Shadow_15	right2	17.5	62.0	1	1	0	0		static
+Shadow_01	9	left1	Shadow_15	right1	17.5	99.0	1	1	0	0		static
+Shadow_01	9	left2	Shadow_14	right1	17.5	13.0	1	1	0	0		static
+Shadow_01	9	top1	Aqueduct_04	bot1	47.0	177.5	1	1	0	0		static
+Shadow_02	36	right2	Shadow_03	left1	70.5	25.0	1	1	0	0		static
+Shadow_02	36	right1	Shadow_26	left2	70.5	140.0	1	1	0	0		static
+Shadow_02	36	left2	Shadow_04b	right1	-0.5	25.0	1	1	0	0		static
+Shadow_02	36	right3	Shadow_23	left1	70.5	73.0	1	1	0	0		static
+Shadow_02	36	left1	Shadow_14	right2	-0.5	196.0	1	1	0	0		static
+Shadow_03	9	right1	Shadow_09	left1	145.5	11.0	1	1	0	0		static
+Shadow_03	9	top1	Shadow_21	bot1	40.0	43.5	1	1	0	0		static
+Shadow_03	9	left1	Shadow_02	right2	-0.5	27.0	1	1	0	0		static
+Shadow_04	36	right2	Bellway_Shadow	left1	78.5	8.0	1	1	0	0		static
+Shadow_04	36	left1	[dynamic]	right1	-0.5	8.0	1	1	0	0		dynamic
+Shadow_04	36	top1	Shadow_20	bot1	60.0	89.5	1	1	0	0		static
+Shadow_04	36	right1	Shadow_04b	left1	64.5	68.0	1	1	0	0		static
+Shadow_04b	36	left1	Shadow_04	right1	61.5	68.0	1	1	0	0		static
+Shadow_04b	36	right1	Shadow_02	left2	185.5	58.0	1	1	0	0	Shadow_04b	static
+Shadow_05	9	right1	Shadow_09	left2	212.5	36.0	1	1	0	0		static
+Shadow_05	9	left1	Dust_06	right1	-0.5	7.0	1	1	0	0		static
+Shadow_08	36	top1	Shadow_10	bot1	89.0	55.5	1	1	0	0		static
+Shadow_08	36	left1	Shadow_27	right1	-0.5	8.0	1	1	0	0		static
+Shadow_09	9	right1	Shadow_Weavehome	left1	152.0	58.0	1	1	0	0		static
+Shadow_09	9	left3	Shadow_28	right1	22.0	88.0	1	1	0	0		static
+Shadow_09	9	left1	Shadow_03	right1	15.0	126.0	1	1	0	0		static
+Shadow_09	9	left2	Shadow_05	right1	15.0	55.0	1	1	0	0		static
+Shadow_10	9	bot1	Shadow_08	top1	201.0	-0.5	1	1	0	0		static
+Shadow_10	9	left1	Shadow_16	right1	-0.5	23.0	1	1	0	0		static
+Shadow_10	9	right1	Shadow_19	left2	210.5	46.0	1	1	0	0		static
+Shadow_11	9	right1	Shadow_13	left1	29.5	46.0	1	1	0	0		static
+Shadow_11	9	left1	Shadow_26	right1	-0.5	26.0	1	1	0	0		static
+Shadow_12	9	right1	Shadow_19	left1	210.5	10.0	1	1	0	0		static
+Shadow_12	9	left1	Shadow_18	right1	-0.5	17.0	1	1	0	0		static
+Shadow_13	9	left1	Shadow_11	right1	-0.5	19.0	1	1	0	0		static
+Shadow_14	9	right1	Shadow_01	left2	29.5	42.0	1	1	0	0		static
+Shadow_14	9	right2	Shadow_02	left1	29.5	8.0	1	1	0	0		static
+Shadow_15	36	right2	Shadow_01	left3	55.5	9.0	1	1	0	0		static
+Shadow_15	36	right1	Shadow_01	left1	55.5	47.0	1	1	0	0		static
+Shadow_16	9	right1	Shadow_10	left1	122.5	36.0	1	1	0	0		static
+Shadow_16	9	left1	Shadow_01	right1	-0.5	7.0	1	1	0	0		static
+Shadow_18	36	right1	Shadow_12	left1	117.5	13.0	1	1	0	0		static
+Shadow_18	36	door1	Shadow_Bilehaven_Room	left1	33.31	14.72	1	1	0	1		static
+Shadow_18	36	left1	Shadow_01	right3	-0.5	16.0	1	1	0	0		static
+Shadow_19	9	left1	Shadow_12	right1	-0.5	61.0	1	1	0	0		static
+Shadow_19	9	right2	Shadow_24	left1	45.5	88.0	1	1	0	0		static
+Shadow_19	9	right1	Shadow_25	left1	80.5	10.0	1	1	0	0		static
+Shadow_19	9	left2	Shadow_10	right1	-0.5	32.0	1	1	0	0		static
+Shadow_20	9	bot1	Shadow_04	top1	126.0	-0.5	1	1	0	0		static
+Shadow_20	9	top1	Shadow_22	bot1	184.0	65.5	1	1	0	0		static
+Shadow_21	36	bot1	Shadow_03	top1	49.0	0.5	1	1	0	0		static
+Shadow_22	9	bot1	Shadow_20	top1	64.0	-0.5	1	1	0	0		static
+Shadow_22	9	top3	Library_07	bot3	35.5	95.0	1	1	0	0		static
+Shadow_22	9	top1	Library_07	bot1	25.0	95.0	1	1	0	0		static
+Shadow_22	9	top2	Library_07	bot2	30.5	95.0	1	1	0	0		static
+Shadow_23	9	left1	Shadow_02	right3	-0.5	8.0	1	1	0	0		static
+Shadow_23	9	right1	Bay_04	left1	51.0	9.43	1	1	0	0		static
+Shadow_24	36	left1	Shadow_19	right2	95.5	21.0	1	1	0	0		static
+Shadow_25	36	left1	Shadow_19	right1	-0.5	10.0	1	1	0	0		static
+Shadow_26	9	left1	Shadow_01	right2	-0.5	94.0	1	1	0	0		static
+Shadow_26	9	left2	Shadow_02	right1	-0.5	7.0	1	1	0	0		static
+Shadow_26	9	right1	Shadow_11	left1	29.5	7.0	1	1	0	0		static
+Shadow_26	9	right2	Shadow_27	left1	29.5	105.0	1	1	0	0		static
+Shadow_27	36	left1	Shadow_26	right2	-0.5	11.0	1	1	0	0		static
+Shadow_27	36	right1	Shadow_08	left1	205.5	13.0	1	1	0	0		static
+Shadow_28	9	right1	Shadow_09	left3	64.5	7.0	1	1	0	0		static
+Shadow_Bilehaven_Room	9	left1	Shadow_18	door1	7.0	8.0	1	1	0	0		static
+Shadow_Weavehome	9	left1	Shadow_09	right1	0.0	57.0	1	1	0	0		static
+Shellgrave	4	bot1	Shellwood_04b	top2	122.0	0.5	1	1	0	0		static
+Shellwood_01	4	right1	Belltown_Room_shellwood	left1	129.0	37.0	1	1	0	0		static
+Shellwood_01	4	left1	Shellwood_01b	right2	46.5	81.0	1	1	0	0		static
+Shellwood_01	4	right2	Belltown_07	left1	130.0	8.0	1	1	0	0		static
+Shellwood_01	4	left2	Shellwood_02	right2	0.0	12.0	1	1	0	0		static
+Shellwood_01b	4	right2	Shellwood_01	left1	48.5	23.0	1	1	0	0		static
+Shellwood_01b	4	right1	Shellwood_13	left2	48.5	92.0	1	1	0	0		static
+Shellwood_01b	4	right3	Shellwood_15	left1	48.5	59.0	1	1	0	0		static
+Shellwood_01b	4	left1	Shellwood_20	right1	-0.5	79.0	1	1	0	0		static
+Shellwood_01b	4	left2	Shellwood_02	right1	-0.5	29.0	1	1	0	0		static
+Shellwood_02	4	right1	Shellwood_01b	left2	79.5	91.0	1	1	0	0		static
+Shellwood_02	4	left2	Shellwood_16	right1	3.0	14.0	1	1	0	0		static
+Shellwood_02	4	left3	Shellwood_Witch	right1	-0.5	61.0	1	1	0	0		static
+Shellwood_02	4	right2	Shellwood_01	left2	79.0	12.0	1	1	0	0		static
+Shellwood_03	4	left1	Shellwood_19	right1	-0.5	124.0	1	1	0	0		static
+Shellwood_03	4	bot1	Mosstown_03	top1	27.0	8.5	1	1	0	0		static
+Shellwood_03	4	right2	Shellwood_14	left1	40.5	104.0	1	1	0	0		static
+Shellwood_03	4	left3	Shellwood_04b	right1	-0.5	21.0	1	1	0	0		static
+Shellwood_03	4	right1	Shellwood_10	left3	40.5	124.0	1	1	0	0		static
+Shellwood_03	4	right3	Shellwood_16	left1	40.5	13.0	1	1	0	0		static
+Shellwood_04b	4	right1	Shellwood_03	left3	230.0	10.0	1	1	0	0		static
+Shellwood_04b	4	top2	Shellgrave	bot1	202.0	26.5	1	1	0	0		static
+Shellwood_04b	4	left1	Shellwood_08c	right1	28.5	9.0	1	1	0	0		static
+Shellwood_04b	4	top1	Shellwood_04c	bot1	41.0	26.5	1	1	0	0		static
+Shellwood_04c	4	top1	Shellwood_08	bot1	15.0	80.5	1	1	0	0		static
+Shellwood_04c	4	bot1	Shellwood_04b	top1	15.0	-0.5	1	1	0	0		static
+Shellwood_08	4	right1	Bellshrine_03	left1	93.5	5.0	1	1	0	0		static
+Shellwood_08	4	left1	Coral_19	right1	-0.5	6.0	1	1	0	0		static
+Shellwood_08	4	bot1	Shellwood_04c	top1	34.0	-0.5	1	1	0	0		static
+Shellwood_08c	4	left1	Aspid_01	right2	0.5	6.0	1	1	0	0		static
+Shellwood_08c	4	right1	Shellwood_04b	left1	40.5	5.0	1	1	0	0		static
+Shellwood_10	4	right1	Shellwood_26	left1	79.5	94.0	1	1	0	0		static
+Shellwood_10	4	right2	Shellwood_20	left1	79.5	27.0	1	1	0	0		static
+Shellwood_10	4	left2	Shellwood_11	right2	-0.5	65.0	1	1	0	0		static
+Shellwood_10	4	left1	Shellwood_11	right1	-0.5	80.0	1	1	0	0		static
+Shellwood_10	4	right3	Shellwood_18	left1	79.5	65.0	1	1	0	0		static
+Shellwood_10	4	left3	Shellwood_03	right1	-0.5	12.0	1	1	0	0		static
+Shellwood_11	4	right2	Shellwood_10	left2	102.5	18.0	1	1	0	0		static
+Shellwood_11	4	right1	Shellwood_10	left1	102.5	33.0	1	1	0	0		static
+Shellwood_11b	4	right1	Shellwood_22	door1	118.0	151.0	1	1	0	0		static
+Shellwood_11b	4	door_wakeOnGround			18.9	148.09	1	1	1	0		entryOnly
+Shellwood_11b_Memory	33	door_wakeInMemory			99.5	148.51	1	1	1	0		entryOnly
+Shellwood_13	4	left1	Shellwood_18	right1	-0.5	31.0	1	1	0	0		static
+Shellwood_13	4	right1	Belltown_04	left1	141.5	33.0	1	1	0	0		static
+Shellwood_13	4	left2	Shellwood_01b	right1	-0.5	6.0	1	1	0	0		static
+Shellwood_14	4	left1	Shellwood_03	right2	-0.5	7.0	1	1	0	0		static
+Shellwood_15	4	left1	Shellwood_01b	right3	-0.5	19.0	1	1	0	0		static
+Shellwood_15	4	right1	Belltown_04	left2	135.5	9.0	1	1	0	0		static
+Shellwood_16	4	left1	Shellwood_03	right3	-0.5	11.0	1	1	0	0		static
+Shellwood_16	4	right1	Shellwood_02	left2	83.5	13.0	1	1	0	0		static
+Shellwood_18	4	left1	Shellwood_10	right3	-0.5	9.0	1	1	0	0		static
+Shellwood_18	4	right1	Shellwood_13	left1	140.5	9.0	1	1	0	0		static
+Shellwood_18	4	top1	Shellwood_26	bot1	121.0	35.5	1	1	0	0		static
+Shellwood_19	4	right1	Shellwood_03	left1	127.5	7.0	1	1	0	0		static
+Shellwood_19	4	left1	Bellshrine_03	right1	14.5	9.0	1	1	0	0		static
+Shellwood_19	4	door_fastTravelExit			58.54	6.3	1	1	1	1		entryOnly
+Shellwood_20	4	right1	Shellwood_01b	left1	95.5	9.0	1	1	0	0		static
+Shellwood_20	4	left1	Shellwood_10	right2	-0.5	9.0	1	1	0	0		static
+Shellwood_22	4	right1	Under_27	left1	182.5	9.0	1	1	0	0	Group	static
+Shellwood_22	4	door1	Shellwood_11b	right1	21.57	4.93	1	1	0	1	Group	static
+Shellwood_25	4	left1	Mosstown_03	right2	-0.5	6.0	1	1	0	0		static
+Shellwood_25	4	door1	Shellwood_25b	left1	204.94	10.82	1	1	1	1		static
+Shellwood_25b	4	left1	Shellwood_25	door1	0.5	6.0	1	1	0	0		static
+Shellwood_25b	4	door_curseSequenceEnd			20.18	5.41	1	1	1	0		entryOnly
+Shellwood_26	4	left1	Shellwood_10	right1	-0.5	60.0	1	1	0	0		static
+Shellwood_26	4	bot1	Shellwood_18	top1	107.0	54.5	1	1	0	0		static
+Shellwood_Witch	4	door1	Room_Witch	left1	17.63	6.81	1	1	0	1		static
+Shellwood_Witch	4	right1	Shellwood_02	left3	50.5	8.0	1	1	0	0		static
+Slab_01	6	left1	Slab_02	right1	25.5	17.0	1	1	0	0		static
+Slab_01	6	right1	Song_04	left1	200.5	17.0	1	1	0	0		static
+Slab_02	7	left1	Slab_03	right5	-0.5	8.0	1	1	0	0		static
+Slab_02	7	right1	Slab_01	left1	125.5	10.0	1	1	0	0		static
+Slab_03	7	left1	Slab_16	right1	-0.5	245.0	1	1	0	0		static
+Slab_03	7	right3	Slab_20	left1	29.5	175.0	1	1	0	0		static
+Slab_03	7	left5	Slab_04	right1	-0.5	114.0	1	1	0	0		static
+Slab_03	7	left4	Slab_13	right1	-0.5	153.0	1	1	0	0		static
+Slab_03	7	right1	Slab_17	left1	29.5	245.0	1	1	0	0		static
+Slab_03	7	right5	Slab_02	left1	29.5	114.0	1	1	0	0		static
+Slab_03	7	left2	Slab_15	right1	-0.5	204.0	1	1	0	0		static
+Slab_03	7	right7	Slab_19b	left1	29.5	49.0	1	1	0	0		static
+Slab_03	7	left6	Slab_05	right1	-0.5	81.0	1	1	0	0		static
+Slab_03	7	left8	Slab_07	right2	-0.5	7.0	1	1	0	0		static
+Slab_03	7	left7	Slab_07	right1	-0.5	27.0	1	1	0	0		static
+Slab_03	7	left3	Slab_14	right1	-0.5	175.0	1	1	0	0		static
+Slab_03	7	right9	Slab_12	left1	29.5	8.0	1	1	0	0		static
+Slab_03	7	right4	Slab_23	left1	29.5	153.0	1	1	0	0		static
+Slab_03	7	right8	Slab_08	left1	29.5	81.0	1	1	0	0		static
+Slab_03	7	right2	Slab_18	left1	29.5	204.0	1	1	0	0		static
+Slab_03	7	door_slabCaged			14.42	272.13	1	1	1	1		entryOnly
+Slab_04	7	door1	Slab_Cell_Quiet	left1	10.22	9.72	0	1	0	1	Cell_Door_States/Open	static
+Slab_04	7	right1	Slab_03	left5	100.5	8.0	1	1	0	0		static
+Slab_04	7	top1	Slab_13	bot1	56.0	37.5	1	1	0	0		static
+Slab_04	7	bot1	Slab_05	top1	34.5	-0.5	1	1	0	0		static
+Slab_05	7	bot1	Slab_06	top1	66.5	-1.0	1	1	0	0		static
+Slab_05	7	top1	Slab_04	bot1	35.0	36.5	1	1	0	0		static
+Slab_05	7	right1	Slab_03	left6	99.5	10.0	1	1	0	0		static
+Slab_06	7	top1	Slab_05	bot1	66.5	35.5	1	1	0	0		static
+Slab_06	7	door1	Slab_Cell_Quiet	left1	109.98	8.68	0	1	0	1		static
+Slab_06	7	left1	Peak_01	right4	-0.5	10.0	1	1	0	0		static
+Slab_06	7	door_fastTravelExit			44.65	5.9	1	1	1	1	Bellway_pieces	entryOnly
+Slab_07	7	right2	Slab_03	left8	88.5	9.0	1	1	0	0		static
+Slab_07	7	right1	Slab_03	left7	88.5	30.0	1	1	0	0		static
+Slab_08	7	door1	Slab_Cell_Quiet	left2	12.49	30.92	1	1	0	1		static
+Slab_08	7	left1	Slab_03	right8	-0.5	10.0	1	1	0	0		static
+Slab_10b	7	left1	Slab_10c	door1	18.0	10.0	1	1	0	0	Cage_Scene	static
+Slab_10b	7	door_wakeOnGround			38.67	8.87	1	1	1	0		entryOnly
+Slab_10c	7	door1	Slab_10b	left1	22.82	11.81	1	1	0	1	Break Gate Group	static
+Slab_10c	7	left1	Slab_19b	right1	-0.5	55.0	1	1	0	0		static
+Slab_12	7	left1	Slab_03	right9	-0.5	29.0	1	1	0	0		static
+Slab_13	7	left1	Peak_01	right3	-0.5	4.0	1	1	0	0		static
+Slab_13	7	bot1	Slab_04	top1	56.0	-0.5	1	1	0	0		static
+Slab_13	7	right1	Slab_03	left4	100.5	10.0	1	1	0	0		static
+Slab_13	7	door1	Slab_Cell	left1	35.97	8.8	1	1	0	1		static
+Slab_14	7	top1	Slab_15	bot1	73.0	29.5	1	1	0	0		static
+Slab_14	7	right1	Slab_03	left3	100.5	4.0	1	1	0	0		static
+Slab_15	7	left1	Peak_01	right2	-0.5	4.0	1	1	0	0		static
+Slab_15	7	bot1	Slab_14	top1	73.0	-0.5	1	1	0	0		static
+Slab_15	7	top1	Slab_16	bot1	43.0	25.5	1	1	0	0		static
+Slab_15	7	right1	Slab_03	left2	100.5	4.0	1	1	0	0		static
+Slab_16	7	bot1	Slab_15	top1	43.0	-0.5	1	1	0	0		static
+Slab_16	7	door1	Slab_16b	left1	28.55	18.79	0	1	0	1	Broodmother_Gate	static
+Slab_16	7	left1	Peak_01	right1	8.5	13.0	1	1	0	0		static
+Slab_16	7	top1	Slab_22	bot1	19.0	80.5	1	1	0	0		static
+Slab_16	7	right1	Slab_03	left1	100.5	20.0	1	1	0	0		static
+Slab_16	7	door1	Slab_16b	left1	28.55	18.79	0	1	0	1	Event Control/Broodmother Scene/Broodmother_Gate	static
+Slab_16b	7	left1	Slab_16	door1	2.0	23.0	1	1	0	0		static
+Slab_17	7	left1	Slab_03	right1	-0.5	17.0	1	1	0	0		static
+Slab_18	7	right1	Slab_21	left1	99.5	50.0	1	1	0	0		static
+Slab_18	7	left1	Slab_03	right2	-0.5	10.0	1	1	0	0		static
+Slab_19b	7	left1	Slab_03	right7	-0.5	10.0	1	1	0	0		static
+Slab_19b	7	right1	Slab_10c	left1	44.5	29.0	1	1	0	0		static
+Slab_20	7	left1	Slab_03	right3	-0.5	10.0	1	1	0	0		static
+Slab_21	7	left3	Slab_23	right1	-0.5	10.0	1	1	0	0		static
+Slab_21	7	top1	Slab_22	bot2	5.0	163.5	1	1	0	0		static
+Slab_21	7	left1	Slab_18	right1	3.0	102.0	1	1	0	0		static
+Slab_22	7	bot1	Slab_16	top1	19.0	-0.5	1	1	0	0		static
+Slab_22	7	bot2	Slab_21	top1	234.0	-0.5	1	1	0	0		static
+Slab_23	7	left1	Slab_03	right4	-0.5	10.0	1	1	0	0		static
+Slab_23	7	right1	Slab_21	left3	102.5	10.0	1	1	0	0		static
+Slab_23	7	door1	Slab_Cell_Creature	left1	37.6	8.68	1	1	0	1		static
+Slab_23	7	door2	Slab_Cell_Quiet	left1	15.04	2.85	1	1	0	1		static
+Slab_Cell	7	left1	Slab_13	door1	37.5	6.0	1	1	0	0		static
+Slab_Cell_Creature	7	left1	Slab_23	door1	37.5	6.0	1	1	0	0		static
+Slab_Cell_Quiet	7	left1	Slab_23	door2	2.5	54.0	1	1	0	0		static
+Slab_Cell_Quiet	7	left2	Slab_08	door1	2.5	9.0	1	1	0	0		static
+Song_01	6	bot1	Song_01c	top1	24.0	32.5	1	1	0	0		static
+Song_01	6	top1	Song_01b	bot1	112.0	150.5	1	1	0	0		static
+Song_01	6	right2	Under_07b	left1	162.5	67.5	1	1	0	0	GameObject (3)	static
+Song_01b	6	top1	Song_03	bot1	33.0	19.5	1	1	0	0	GameObject (3)	static
+Song_01b	6	right1	Song_02	left2	124.5	7.0	1	1	0	0	GameObject (3)	static
+Song_01b	6	bot1	Song_01	top1	75.0	0.0	1	1	0	0		static
+Song_01b	6	door_tubeEnter			48.01	4.24	1	1	1	1	City Travel Tube	entryOnly
+Song_01c	6	left1	Song_19_entrance	right1	0.5	5.0	1	1	0	0		static
+Song_01c	6	top1	Song_01	bot1	22.0	34.0	1	1	0	0		static
+Song_02	6	right1	Song_05	left5	187.0	22.0	1	1	0	0		static
+Song_02	6	left2	Song_01b	right1	-0.5	15.0	1	1	0	0		static
+Song_03	6	bot1	Song_01b	top1	51.0	-0.5	1	1	0	0		static
+Song_03	6	top1	Song_04	bot1	30.0	40.5	1	1	0	0		static
+Song_04	6	bot1	Song_03	top1	28.0	-0.5	1	1	0	0		static
+Song_04	6	left1	Slab_01	right1	87.5	57.0	1	1	0	0		static
+Song_04	6	right1	Song_12	left1	143.5	55.0	1	1	0	0		static
+Song_04	6	right2	Song_10	left1	142.5	11.0	1	1	0	0		static
+Song_05	6	right4	Song_27	left1	49.0	52.0	1	1	0	0		static
+Song_05	6	right3	Ward_01	left1	49.5	7.0	1	1	0	0		static
+Song_05	6	left5	Song_02	right1	1.0	7.0	1	1	0	0		static
+Song_05	6	left4	Song_07	right1	-0.5	46.0	1	1	0	0		static
+Song_05	6	left3	Song_11	right3	-0.5	75.0	1	1	0	0		static
+Song_05	6	right2	Song_18	left1	50.5	103.0	1	1	0	0		static
+Song_07	6	right1	Song_05	left4	80.5	5.0	1	1	0	0		static
+Song_08	6	right1	Song_12	left3	76.5	5.0	1	1	0	0		static
+Song_09	6	right1	Cog_05	left1	50.5	43.0	1	1	0	0		static
+Song_09	6	top1	Hang_07	bot1	25.0	85.5	1	1	0	0		static
+Song_09	6	bot1	Song_09b	top1	26.0	-0.5	1	1	0	0		static
+Song_09b	6	top1	Song_09	bot1	24.0	145.5	1	1	0	0		static
+Song_09b	6	left1	Song_11	right1	1.26	121.0	1	1	0	0		static
+Song_10	6	left1	Song_04	right2	1.0	30.0	1	1	0	0		static
+Song_10	6	right1	Song_11	left4	127.5	63.0	1	1	0	0		static
+Song_11	6	left1	Song_17	right1	-0.5	171.0	1	1	0	0		static
+Song_11	6	left2	Song_15	right1	-0.5	124.0	1	1	0	0		static
+Song_11	6	right2	Hang_07	left1	59.5	181.0	1	1	0	0		static
+Song_11	6	left4	Song_10	right1	3.5	39.0	1	1	0	0		static
+Song_11	6	right3	Song_05	left3	60.5	17.0	1	1	0	0		static
+Song_11	6	left3	Song_13	right1	-0.5	51.5	1	1	0	0		static
+Song_11	6	right1	Song_09b	left1	60.5	64.0	1	1	0	0		static
+Song_12	6	left2	Song_26	right1	-0.5	71.0	1	1	0	0		static
+Song_12	6	left1	Song_04	right1	-0.5	17.0	1	1	0	0		static
+Song_12	6	right1	Song_15	left1	35.5	102.0	1	1	0	0		static
+Song_12	6	left3	Song_08	right1	-0.5	102.0	1	1	0	0		static
+Song_12	6	left4	Song_28	right1	-0.5	38.0	1	1	0	0		static
+Song_12	6	right2	Song_14	left1	35.5	55.0	1	1	0	0		static
+Song_12	6	right3	Song_13	left1	35.5	17.0	1	1	0	0		static
+Song_13	6	right1	Song_11	left3	85.5	7.0	1	1	0	0		static
+Song_13	6	left1	Song_12	right3	-0.5	7.0	1	1	0	0		static
+Song_14	6	left1	Song_12	right2	-0.5	7.0	1	1	0	0		static
+Song_15	6	right1	Song_11	left2	85.5	7.0	1	1	0	0		static
+Song_15	6	left1	Song_12	right1	-0.5	20.0	1	1	0	0		static
+Song_17	6	right1	Song_11	left1	135.5	58.0	1	1	0	0		static
+Song_17	6	left1	Hang_01	right2	-0.5	56.0	1	1	0	0		static
+Song_18	6	left1	Song_05	right2	-0.5	58.0	1	1	0	0		static
+Song_18	6	bot1	Song_27	top1	70.0	18.0	1	1	0	0		static
+Song_19_entrance	6	left1	Coral_10	right1	2.5	11.0	1	1	0	0		static
+Song_19_entrance	6	right1	Song_01c	left1	66.0	68.0	1	1	0	0		static
+Song_19_entrance	6	right2	Under_01	left1	75.5	7.0	1	1	0	0		static
+Song_20	6	left1	Song_27	right1	-0.5	63.0	1	1	0	0		static
+Song_20	6	top1	Song_20b	bot1	15.0	165.5	1	1	0	0		static
+Song_20	6	right_cutsceneEntry	Bellway_City	left1	49.0	12.5	1	1	1	0		static
+Song_20	6	right4	Library_03	left1	50.5	141.0	1	1	0	0		static
+Song_20	6	right5	Library_13	left1	48.5	49.5	1	1	0	0		static
+Song_20	6	right6	Bellway_City	left1	49.0	12.5	1	1	0	0		static
+Song_20	6	left2	Song_24	right1	-0.5	25.0	1	1	0	0		static
+Song_20b	6	top1	Song_25	bot1	6.0	243.5	1	1	0	0		static
+Song_20b	6	left2	Song_29	right1	-0.5	221.0	1	1	0	0		static
+Song_20b	6	bot1	Song_20	top1	15.0	167.0	1	1	0	0		static
+Song_20b	6	right3	Library_02	left1	50.5	190.0	1	1	0	0		static
+Song_20b	6	right2	Library_02	left2	50.0	229.0	1	1	0	0		static
+Song_20b	6	left4	Cog_06	right1	1.0	190.0	1	1	0	0		static
+Song_24	6	right1	Song_20	left2	61.5	39.0	1	1	0	0		static
+Song_25	6	top1	Arborium_01	bot1	92.0	28.5	1	1	0	0	GameObject (6)	static
+Song_25	6	bot1	Song_20b	top1	92.0	1.5	1	1	0	0	GameObject (6)	static
+Song_25	6	top2	Cog_10_Destroyed	bot1	10.0	28.5	1	1	0	0		static
+Song_25	6	right1	Song_Enclave	left1	252.5	7.0	1	1	0	0	GameObject (6)	static
+Song_25	6	left1	Cog_Dancers	right1	0.5	9.0	1	1	0	0	GameObject (6)	static
+Song_26	6	right1	Song_12	left2	35.5	6.0	1	1	0	0	_Transition Gates	static
+Song_27	6	top1	Song_18	bot1	56.5	15.5	1	1	0	0		static
+Song_27	6	right1	Song_20	left1	215.5	5.0	1	1	0	0		static
+Song_27	6	left1	Song_05	right4	1.5	5.0	1	1	0	0		static
+Song_28	6	right1	Song_12	left4	41.5	7.0	1	1	0	0		static
+Song_29	6	right1	Song_20b	left2	41.5	7.0	1	1	0	0		static
+Song_Enclave	6	left2	Library_02	right2	10.5	8.0	1	1	0	0		static
+Song_Enclave	6	left1	Song_25	right1	10.5	24.0	1	1	0	0		static
+Song_Enclave	6	door_act3_wakeUp			56.37	6.82	1	1	1	1		entryOnly
+Song_Enclave	6	bot1	Library_04	top1	86.0	3.0	1	1	0	0		static
+Song_Enclave	6	top1	Song_Enclave_Tube	bot1	31.0	33.5	1	1	0	0		static
+Song_Enclave	6	door1	Bellshrine_Enclave	left1	65.79	6.63	0	1	0	1	Black Thread States/Normal World	static
+Song_Enclave_Tube	6	bot1	Song_Enclave	top1	30.0	1.5	1	1	0	0		static
+Song_Enclave_Tube	6	door_tubeEnter			16.08	6.24	1	1	1	1	City Travel Tube	entryOnly
+Song_Tower_01	29	right1	Tube_Hub	left1	81.5	101.0	1	1	0	0		static
+Song_Tower_01	29	door_cutsceneEndLaceTower			49.27	100.01	1	1	1	0		entryOnly
+Song_Tower_01	29	door_cinematicEnd			54.32	98.99	1	1	1	0	Boss Scene/Silk Heart Memory Return	entryOnly
+Song_Tower_Destroyed	29	bot1	Cog_09_Destroyed	top1	41.5	86.5	1	1	0	0		static
+Song_Tower_Destroyed	29	top1	Cradle_01_Destroyed	bot1	40.0	144.5	1	1	0	0		static
+Sprintmaster_Cave	16	left1	Bone_East_18b	door1	-0.5	24.0	1	1	0	0		static
+Tube_Hub	6	left1	Song_Tower_01	right1	19.0	25.0	1	1	0	0		static
+Tube_Hub	6	left4	Cradle_01	right1	12.29	86.0	1	1	0	0		static
+Tube_Hub	6	left3	Cradle_03	right2	12.29	129.0	1	1	0	0		static
+Tube_Hub	6	door_tubeEnter			75.95	39.18	1	1	1	1	City Travel Tube	entryOnly
+Tut_01	13	top1	Bonetown	bot2	49.0	120.5	1	1	0	0		static
+Tut_01	13	left2	Tut_02	right1	-0.5	33.0	1	1	0	0		static
+Tut_01	13	right2	Tut_01b	left2	80.5	38.0	1	1	0	0		static
+Tut_01	13	left3	Tut_02	right2	-0.5	14.0	1	1	0	0		static
+Tut_01	13	left1	Tut_03	right1	5.5	100.0	1	1	0	0	_Transition Gates	static
+Tut_01	13	right1	Tut_01b	left1	80.5	91.0	1	1	0	0		static
+Tut_01b	13	right1	Weave_04	left1	150.5	63.0	1	1	0	0		static
+Tut_01b	13	left2	Tut_01	right2	58.0	38.0	1	1	0	0		static
+Tut_01b	13	left1	Tut_01	right1	58.0	91.0	1	1	0	0	_Transition Gates	static
+Tut_02	13	right1	Tut_01	left2	150.5	33.0	1	1	0	0		static
+Tut_02	13	right2	Tut_01	left3	150.5	12.0	1	1	0	0		static
+Tut_03	12	top1	Bonetown	bot1	28.0	31.0	1	1	0	0		static
+Tut_03	12	door1 firstExit	Bonetown	bot1 firstEntry	28.02	16.89	1	1	0	1		static
+Tut_03	12	right1	Tut_01	left1	122.5	4.0	1	1	0	0		static
+Tut_03	12	door1	Bonetown	bot1	28.02	16.89	1	1	0	1		static
+Tut_03	12	door2	Tut_04	left1	10.01	16.86	0	1	0	1	Sanctum Door/Opened	static
+Tut_04	12	right1	Tut_05	left1	87.0	29.0	1	1	0	0		static
+Tut_04	12	left1	Tut_03	door2	1.5	15.0	1	1	0	0		static
+Tut_04	12	door_memoryEnd			47.78	5.32	1	1	1	0		entryOnly
+Tut_04	12	door_ritualEnd			47.77	5.32	0	1	1	0	States/Outro Scene	entryOnly
+Tut_05	13	left1	Tut_04	right1	222.0	140.0	1	1	0	0		static
+Tut_05	13	door_memoryEnd			283.6	57.8	1	1	1	0		entryOnly
+Under_01	22	left1	Song_19_entrance	right2	-0.5	124.0	1	1	0	0		static
+Under_01	22	left3	Under_27	right2	2.0	13.0	1	1	0	0		static
+Under_01	22	left2	Under_27	right1	-0.5	33.0	1	1	0	0		static
+Under_01	22	right1	Under_01b	left1	54.5	11.0	1	1	0	0		static
+Under_01b	22	left1	Under_01	right1	-0.5	5.0	1	1	0	0		static
+Under_01b	22	right1	Under_02	left1	48.5	5.0	1	1	0	0		static
+Under_02	22	right3	Under_03b	left1	42.5	156.0	1	1	0	0		static
+Under_02	22	right2	Under_07	left3	42.5	200.0	1	1	0	0		static
+Under_02	22	left1	Under_01b	right1	-0.5	60.0	1	1	0	0	door states	static
+Under_02	22	right4	Under_14	left1	42.5	7.0	1	1	0	0		static
+Under_02	22	left3	Under_16	right1	-0.5	146.0	1	1	0	0		static
+Under_02	22	right1	Under_07c	left2	42.5	217.0	1	1	0	0		static
+Under_03	22	right1	Under_03c	left2	60.0	5.0	1	1	0	0		static
+Under_03b	22	left1	Under_02	right3	-0.5	23.0	1	1	0	0		static
+Under_03b	22	right1	Under_03c	left1	95.5	23.0	1	1	0	0		static
+Under_03c	22	left1	Under_03b	right1	-0.5	48.0	1	1	0	0		static
+Under_03c	22	left2	Under_03	right1	-0.5	5.0	1	1	0	0		static
+Under_03c	22	right1	Under_04	left1	29.5	9.0	1	1	0	0		static
+Under_03d	22	bot1	Under_04	top1	49.0	-0.5	1	1	0	0		static
+Under_04	22	left1	Under_03c	right1	-0.5	9.0	1	1	0	0		static
+Under_04	22	top1	Under_03d	bot1	59.0	31.5	1	1	0	0		static
+Under_04	22	right1	Under_05	left2	120.5	12.0	1	1	0	0		static
+Under_05	22	left1	Under_06	right1	-0.5	123.0	1	1	0	0		static
+Under_05	22	right2	Under_12	left1	29.5	93.0	1	1	0	0		static
+Under_05	22	left2	Under_04	right1	-0.5	58.0	1	1	0	0		static
+Under_05	22	right3	Under_10	left1	29.5	58.0	1	1	0	0		static
+Under_05	22	left3	Under_23	right1	-0.5	32.0	1	1	0	0		static
+Under_05	22	right1	Under_11	left1	29.5	123.0	1	1	0	0		static
+Under_06	22	left1	Under_07	right2	-0.5	12.0	1	1	0	0		static
+Under_06	22	top1	Under_08	bot1	96.0	24.5	1	1	0	0		static
+Under_06	22	right1	Under_05	left1	155.5	8.0	1	1	0	0		static
+Under_07	22	right2	Under_06	left1	85.5	9.0	1	1	0	0		static
+Under_07	22	top1	Under_07c	bot1	17.0	27.5	0	1	0	0		static
+Under_07	22	left3	Under_02	right2	-0.5	17.0	1	1	0	0		static
+Under_07b	6	bot1	Under_07c	top1	68.0	76.5	1	1	0	0		static
+Under_07b	6	left1	Song_01	right2	22.0	81.0	1	1	0	0		static
+Under_07c	22	bot1	Under_07	top1	17.0	30.5	0	1	0	0		static
+Under_07c	22	left2	Under_02	right1	-0.5	35.0	1	1	0	0		static
+Under_07c	22	top1	Under_07b	bot1	57.0	106.0	1	1	0	0		static
+Under_08	22	top1	Ward_02	bot1	111.0	58.5	1	1	0	0		static
+Under_08	22	bot1	Under_06	top1	96.0	13.5	1	1	0	0		static
+Under_10	22	left1	Under_05	right3	-0.5	6.0	1	1	0	0		static
+Under_10	22	right1	Under_13	left2	80.5	6.0	1	1	0	0		static
+Under_11	22	left1	Under_05	right1	-0.5	6.0	1	1	0	0		static
+Under_11	22	right1	Under_13	left1	80.5	6.0	1	1	0	0		static
+Under_12	22	left1	Under_05	right2	-0.5	5.0	1	1	0	0		static
+Under_13	22	left3	Under_21	right1	-0.5	11.0	1	1	0	0		static
+Under_13	22	right3	Under_19	left1	52.5	17.0	1	1	0	0		static
+Under_13	22	left1	Under_11	right1	-0.5	100.0	1	1	0	0		static
+Under_13	22	right1	Under_17	left1	52.5	121.0	1	1	0	0		static
+Under_13	22	left4	Under_22	right1	-0.5	79.0	1	1	0	0		static
+Under_13	22	right2	Under_18	left1	52.5	66.0	1	1	0	0		static
+Under_13	22	left2	Under_10	right1	-0.5	35.0	1	1	0	0		static
+Under_14	22	left1	Under_02	right4	-0.5	7.0	1	1	0	0		static
+Under_16	22	right1	Under_02	left3	80.5	37.0	1	1	0	0		static
+Under_17	22	left1	Under_13	right1	-0.5	20.0	1	1	0	0		static
+Under_17	22	right1	Library_11b	left3	164.5	15.0	1	1	0	0		static
+Under_17	22	bot1	Under_18	top1	24.0	-0.5	1	1	0	0		static
+Under_17	22	door1	Under_20	left1	26.26	34.7	1	1	0	1	Architect Shrine Door	static
+Under_17	22	bot2	Under_18	top2	124.0	-0.5	1	1	0	0		static
+Under_17	22	top1	Ward_06	bot1	144.5	48.5	1	1	0	0		static
+Under_18	22	top2	Under_17	bot2	128.0	48.5	1	1	0	0		static
+Under_18	22	left1	Under_13	right2	-0.5	18.0	1	1	0	0		static
+Under_18	22	right1	Under_19c	left1	145.0	15.0	1	1	0	0		static
+Under_18	22	top1	Under_17	bot1	27.0	50.5	1	1	0	0		static
+Under_19	6	top1	Under_19c	bot1	150.0	23.5	1	1	0	0		static
+Under_19	6	left1	Under_13	right3	-0.5	16.0	1	1	0	0		static
+Under_19b	6	right1	Under_19c	left2	135.5	10.0	1	1	0	0		static
+Under_19c	22	left1	Under_18	right1	8.0	39.0	1	1	0	0		static
+Under_19c	22	left2	Under_19b	right1	-0.0	15.0	1	1	0	0		static
+Under_19c	22	bot1	Under_19	top1	15.0	-0.5	1	1	0	0		static
+Under_20	0	left1	Under_17	door1	0.5	13.0	1	1	0	0	GameObject (6)	static
+Under_20	0	door_memoryEnd			30.52	10.99	1	1	1	0		entryOnly
+Under_21	22	right1	Under_13	left3	87.5	11.0	1	1	0	0		static
+Under_22	22	right1	Under_13	left4	81.5	5.0	1	1	0	0		static
+Under_22	22	door_tubeEnter			66.21	4.25	1	1	1	1	City Travel Tube	entryOnly
+Under_23	22	right1	Under_05	left3	160.5	24.0	1	1	0	0		static
+Under_23	22	bot1	Wisp_09	top1	150.0	-0.5	1	1	0	0		static
+Under_27	4	left1	Shellwood_22	right1	-0.5	45.0	1	1	0	0		static
+Under_27	4	right2	Under_01	left3	128.5	62.0	1	1	0	0	Group (1)	static
+Under_27	4	right1	Under_01	left2	130.5	79.5	1	1	0	0	Group (1)	static
+Ward_01	26	left3	Ward_02	right1	-0.5	22.0	1	1	0	0		static
+Ward_01	26	right3	Ward_05	left1	75.5	84.0	1	1	0	0		static
+Ward_01	26	left1	Song_05	right3	1.5	101.0	1	1	0	0		static
+Ward_01	26	left2	Ward_02b	right1	-0.5	54.0	1	1	0	0		static
+Ward_01	26	right2	Ward_04	left1	72.5	54.0	1	1	0	0		static
+Ward_01	26	right1	Ward_03	left1	75.5	22.0	1	1	0	0		static
+Ward_02	26	right1	Ward_01	left3	150.5	62.0	1	1	0	0		static
+Ward_02	26	bot1	Under_08	top1	91.0	0.5	1	1	0	0		static
+Ward_02	26	top1	Ward_02b	bot1	20.0	90.5	1	1	0	0		static
+Ward_02	26	door_cinematicEnd			51.0	5.95	1	1	1	0	Boss Scene Parent/Silk Heart Memory Return	entryOnly
+Ward_02b	26	bot1	Ward_02	top1	20.0	-0.5	1	1	0	0		static
+Ward_02b	26	right1	Ward_01	left2	151.5	6.0	1	1	0	0		static
+Ward_03	26	door1	Ward_09	left1	119.59	31.79	0	1	0	1	Sherma_Door_Open/Open	static
+Ward_03	26	bot1	Ward_06	top1	213.0	-0.5	1	1	0	0		static
+Ward_03	26	left1	Ward_01	right1	-0.5	16.0	1	1	0	0		static
+Ward_03	26	top1	Ward_07	bot1	186.5	51.0	1	1	0	0		static
+Ward_04	26	left1	Ward_01	right2	1.5	7.0	1	1	0	0		static
+Ward_05	26	left1	Ward_01	right3	-0.5	11.0	1	1	0	0		static
+Ward_06	26	top1	Ward_03	bot1	104.0	60.5	1	1	0	0		static
+Ward_06	26	bot1	Under_17	top1	104.0	-0.5	1	1	0	0		static
+Ward_07	26	bot1	Ward_03	top1	80.0	2.5	1	1	0	0	Group	static
+Ward_09	26	left1	Ward_03	door1	1.0	7.0	1	1	0	0		static
+Weave_02	17	left3	Weave_11	right1	-0.5	128.0	1	1	0	0		static
+Weave_02	17	left4	Weave_07	right1	-0.5	107.0	1	1	0	0		static
+Weave_02	17	right3	Weave_10	left1	45.5	110.0	1	1	0	0		static
+Weave_02	17	right1	Weave_12	left1	45.5	179.0	1	1	0	0		static
+Weave_02	17	right2	Weave_13	left1	45.5	163.0	1	1	0	0		static
+Weave_02	17	left2	Weave_04	right2	-0.5	179.0	1	1	0	0		static
+Weave_03	17	right1	Weave_07	left1	284.5	27.0	1	1	0	0		static
+Weave_04	17	right2	Weave_02	left2	90.5	94.0	1	1	0	0		static
+Weave_04	17	left1	Tut_01b	right1	0.5	96.0	1	1	0	0		static
+Weave_05b	17	left1	Weave_08	right1	99.5	10.0	1	1	0	0		static
+Weave_07	17	right1	Weave_02	left4	60.5	107.0	1	1	0	0		static
+Weave_07	17	left1	Weave_03	right1	-0.5	107.0	1	1	0	0		static
+Weave_08	17	left1	Weave_13	right1	31.5	41.0	1	1	0	0		static
+Weave_08	17	right1	Weave_05b	left1	77.5	18.0	1	1	0	0		static
+Weave_10	17	left1	Weave_02	right3	32.5	35.0	1	1	0	0		static
+Weave_11	17	right1	Weave_02	left3	130.5	7.0	1	1	0	0		static
+Weave_11	17	top1	Weave_14	bot1	96.0	32.5	1	1	0	0		static
+Weave_12	17	left1	Weave_02	right1	-0.5	11.0	1	1	0	0		static
+Weave_13	17	left1	Weave_02	right2	-0.5	11.0	1	1	0	0		static
+Weave_13	17	right1	Weave_08	left1	60.5	11.0	1	1	0	0		static
+Weave_14	17	bot1	Weave_11	top1	42.0	-0.5	1	1	0	0		static
+Wisp_02	35	top1	Wisp_05	bot1	110.0	47.5	1	1	0	0		static
+Wisp_02	35	right1	Wisp_04	left1	230.5	19.0	1	1	0	0		static
+Wisp_02	35	left1	Belltown_08	right1	-0.5	33.0	1	1	0	0		static
+Wisp_03	3	door1	Belltown_Room_doctor	left1	50.79	5.92	1	1	0	1	bell bits	static
+Wisp_03	3	top1	Wisp_06	bot1	54.0	47.0	1	1	0	0		static
+Wisp_03	3	right1	Greymoor_06	left1	179.5	9.0	1	1	0	0	Group	static
+Wisp_04	35	left1	Wisp_02	right1	-0.5	20.0	1	1	0	0		static
+Wisp_04	35	right1	Wisp_08	left1	79.5	20.0	1	1	0	0		static
+Wisp_04	35	bot1	Greymoor_06	top1	10.0	2.0	1	1	0	0		static
+Wisp_05	22	bot1	Wisp_02	top1	7.0	-0.5	1	1	0	0		static
+Wisp_05	22	left1	Wisp_09	right1	1.5	55.0	1	1	0	0		static
+Wisp_06	35	bot1	Wisp_03	top1	11.0	-0.5	1	1	0	0		static
+Wisp_07	35	left1	Wisp_08	right1	90.0	26.0	1	1	0	0		static
+Wisp_08	35	left1	Wisp_04	right1	-0.0	11.0	1	1	0	0		static
+Wisp_08	35	right1	Wisp_07	left1	30.0	55.0	1	1	0	0		static
+Wisp_09	35	right1	Wisp_05	left1	98.5	26.0	1	1	0	0		static
+Wisp_09	35	top1	Under_23	bot1	27.0	39.5	1	1	0	0		static

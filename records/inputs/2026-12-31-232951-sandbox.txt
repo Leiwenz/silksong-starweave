@@ -1,0 +1,26 @@
+2026-12-31 23:29:51 START 1.1.33502 sandbox
+23:30:07.578 mybpzzlz437 Pre_Menu_Intro   | 65:z 144:- 21000:-:ui=StartGameButton 770:- 65:z 144:- 1710:- snap
+ -> Menu_Title MAIN_MENU _UIManager/UICanvas/SaveProfileScreen/Content/SaveSlots/SlotOne
+23:30:29.433 mybq0gib995 Menu_Title MAIN_MENU _UIManager/UICanvas/SaveProfileScreen/Content/SaveSlots/SlotOne | 65:r 144:- 230:- 65:z 144:- 12500:-:in=Bellshrine_05 2600:- here=Bellshrine_05 65:j 144:- 1520:- safe trace 300:rj 630:r 90:a 200:- room near bag snap
+ -> Bellshrine_05 PLAYING 28.10,4.57 hp5/5 silk1 geo0 Hunter ok g> atk
+ [pause] Bellshrine_05 PLAYING 28.10,4.57 hp5/5 silk1 geo0 Hunter ok g>
+23:30:51.289 mybq0xax565 Bellshrine_05 PAUSED/pause 28.10,4.57 hp5/5 silk1 geo0 Hunter lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bellshrine_05 1400:r:scene 1500:- 2500:@44,6,c trace 3500:@83,14,ca 440:- room near snap
+ -> Bone_East_02 PLAYING 60.27,1.44 hp3/5 silk1 geo0 Hunter ok air> hazard _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bone_East_02 PLAYING 50.39,7.56 hp3/5 silk1 geo0 Hunter ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bone_East_02 PLAYING 50.39,7.57 hp3/5 silk1 geo0 Hunter ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bone_East_02 PLAYING 50.39,7.57 hp3/5 silk1 geo0 Hunter ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bone_East_02 PLAYING 50.39,7.57 hp3/5 silk1 geo0 Hunter ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:31:13.514 mybq1een40 Bone_East_02 PAUSED/pause 50.39,7.57 hp3/5 silk1 geo0 Hunter lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 1650:~40 260:- 88:r 1450:rc:x>51 465:rcj 430:rc 540:- room near snap
+ -> Bone_East_02 PLAYING 62.65,12.57 hp3/5 silk1 geo0 Hunter ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bone_East_02 PLAYING 62.65,12.57 hp3/5 silk1 geo0 Hunter ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:31:28.716 mybq1q72253 Bone_East_02 PAUSED/pause 62.65,12.57 hp3/5 silk1 geo0 Hunter lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | 1220:rc:x>71 410:rcj 610:r:x>84 270:- 310:rj 980:* 320:- room near snap
+ -> Bone_East_02 PLAYING 84.28,15.57 hp3/5 silk1 geo0 Hunter ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bone_East_02 PLAYING 84.28,15.57 hp3/5 silk1 geo0 Hunter ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:31:36.665 mybq1wcf460 Bone_East_02 PAUSED/pause 84.28,15.57 hp3/5 silk1 geo0 Hunter lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | 390:j 90:a 590:- room
+ -> Bone_East_02 PLAYING 84.28,15.57 hp3/5 silk1 geo0 Hunter ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bone_East_02 PLAYING 84.28,15.57 hp3/5 silk1 geo0 Hunter ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:31:44.876 mybq22nr450 Bone_East_02 PAUSED/pause 84.28,15.57 hp3/5 silk1 geo0 Hunter lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | 340:j 130:ua 65:- room snap
+ -> Bone_East_02 PLAYING 84.28,19.66 hp3/5 silk1 geo0 Hunter ok air> atk _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bone_East_02 PLAYING 84.28,15.57 hp3/5 silk1 geo0 Hunter ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:31:51.979 mybq284p919 Bone_East_02 PAUSED/pause 84.28,15.57 hp3/5 silk1 geo0 Hunter lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | menu 65:d 144:- 65:d 144:- 65:z 144:- 500:- 65:u 144:- 65:z 144:- 7000:-:in=Menu_Title 1300:-
+ -> Menu_Title MAIN_MENU _UIManager/UICanvas/MainMenuScreen/MainMenuButtons/StartGameButton

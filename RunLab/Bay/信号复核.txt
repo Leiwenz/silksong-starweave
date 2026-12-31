@@ -1,0 +1,6 @@
+丝之歌 1.1.33502 投线器观察组件验证
+FishingSignalsCheck.csproj 仅观察类 netstandard2.1 编译通过，0 警告，0 错误。
+FishingSignalsCheck.csproj 设置 CheckPad=true，在本目录连同相邻 Pad 源码编译通过，0 警告，0 错误。
+SignalTests/SignalTests.csproj 仅针对模拟类型运行，不载入游戏、Unity、Steam，28 项通过。
+逐项核对工具 4 个、浮标 12 个、收获对象 3 个变量，29 个直接比较的状态名均存在于当前模板。
+主要输入与时限均取自安装包的静态状态机。未测试实际帧序、界面状态、实收物品和 Steam 解锁。

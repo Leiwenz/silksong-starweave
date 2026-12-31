@@ -1,0 +1,132 @@
+category	index	name	game	scene	unitsPerPoint	routeMix	hint
+工具	1	Straight Pin	Base	Bone_12	1	1	髓骨洞窟牢房，挑战奖励另算工具袋
+工具	2	Threefold Pin	Base	Greymoor_15b	1	1	鸦湖右上
+工具	3	Sting Shard	Base	Room_Forge	1	1	锻造之女
+工具	4	Tacks	Base	Dust_Shack	1	1	罪途交 Roach Guts
+工具	5	Longpin	Base	Belltown_Room_shellwood	1	1	壳木林东面小室
+工具	6	Curveclaw	Base	Ant_Merchant	1	1	猎者小径商人。交给无名斯卡尔后，务必去 Bone_East_22 取 Curvesickle 恢复这 1 点
+工具	7	Throwing Ring	Base	Shadow_24	1	1	沙克拉 Trail's End
+工具	8	Pimpillo	Base	Wisp_06	1	1	火灵竹，带工艺金属
+工具	9	Conchcutter	Base	Coral_Tower_01	1	1	卡拉卡沙丘珊瑚塔
+工具	10	Silkshot	Base	Peak_12	1	1	残损工具修好即可。也可选 Room_Forge 或 Under_17，总共仅 1 点
+工具	11	Delver's Drill	Base	Under_14	1	1	圣堡工场西侧
+工具	12	Cogwork Wheel	Base	Under_17	1	1	第十二建筑师
+工具	13	Cogfly	Base	Hang_09	1	1	高庭下降大井 Hang_08 左中段，带工艺金属
+工具	14	Rosary Cannon	Base	Hang_06_bank	1	1	高庭金库，隐藏墙内
+工具	15	Voltvessels	Base	Arborium_07	1	1	忆廊连战
+工具	16	Flintslate	Base	Dock_02b	1	1	深坞
+工具	17	Flea Brew	Base	Greymoor_08	1	1	5 只跳蚤后找迁移旅团领奖，起点 Bone_10
+工具	18	Plasmium Phial	Base	Crawl_08	1	1	炼金术士任务
+工具	19	Druid's Eye	Base	Mosstown_02c	1	1	德鲁伊收集苔莓
+工具	20	Magma Bell	Base	Room_Forge	1	1	锻造之女
+工具	21	Warding Bell	Base	Dock_03b	1	1	远野低处往左通深坞
+工具	22	Pollip Pouch	Base	Room_Witch	1	1	花心任务
+工具	23	Fractured Mask	Base	Ant_Merchant	1	1	猎者小径商人，钢魂优先保命
+工具	24	Multibinder	Base	Belltown	1	1	钟心镇 Frey
+工具	25	Weavelight	Base	Weave_03	1	1	阿特拉织巢连战
+工具	26	Sawtooth Circlet	Base	Under_17	1	1	第十二建筑师
+工具	27	Injector Band	Base	Ward_03	1	1	白愈厅
+工具	28	Spool Extender	Base	Song_Enclave	1	1	营救商人、补足商店库存
+工具	29	Reserve Bind	Base	Hang_17b	1	1	三枚机心碎片，复苏并跟完第二哨兵线
+工具	30	Claw Mirror	Base	Library_13	1	1	特罗比奥掉落
+工具	31	Memory Crystal	Base	Bellway_Peak_02	1	1	费耶山钟道侧室
+工具	32	Snitch Pick	Base	Coral_42	1	1	Grindle
+工具	33	Volt Filament	Base	Coral_29	1	1	卡拉卡沙丘
+工具	34	Quick Sling	Base	Shadow_11	1	1	腐汁泽
+工具	35	Wreath of Purity	Base	Aqueduct_06	1	1	腐殖渠
+工具	36	Longclaw	Base	Room_Huntress	1	1	猎人任务 Broodfeast
+工具	37	Wispfire Lantern	Base	Belltown_08	1	1	经 Wisp_02 到火焰之父
+工具	38	Egg of Flealia	Base	Aqueduct_05	1	0	30 只跳蚤全部回归，乐园领奖
+工具	39	Pin Badge	Act3	Peak_07	1	1	第三幕 Fatal Resolve，先学 Needle Strike
+工具	40	Compass	Base	Bone_04	1	1	沙克拉，其他售图点也可
+工具	41	Shard Pendant	Base	Bone_17	1	1	髓骨纵井左侧支路
+工具	42	Magnetite Brooch	Base	Bonetown	1	1	镇上商店，建议在第二幕结束前买齐原镇库存
+工具	43	Weighted Belt	Base	Bone_East_10_Room	1	1	远野 Mort 商店，建议第二幕结束前购买
+工具	44	Barbed Bracelet	Base	Dust_Barb	1	1	罪途
+工具	45	Shell Satchel	Base	Crawl_01	1	1	钢魂物品。普通模式同一位置为 Dead Bug's Purse。两者共占一个点
+工具	46	Magnetite Dice	Base	Coral_33	1	1	蚀阶偏西尸体
+工具	47	Scuttlebrace	Base	Under_17	1	1	第十二建筑师
+工具	48	Ascendant's Grip	Base	Song_Enclave	1	1	盟地商店
+工具	49	Spider Strings	Base	Song_Enclave	1	1	盟地商店，完成商人两阶段
+工具	50	Silkspeed Anklets	Base	Bone_East_Weavehome	1	1	远野东边织巢
+工具	51	Thief's Mark	Base	Coral_42	1	1	Grindle
+丝技	1	Silkspear	Base	Mosstown_02	1	1	开局织者像
+丝技	2	Thread Storm	Base	Greymoor_22	1	1	鸦湖顶出口
+丝技	3	Cross Stitch	Base	Organ_01	1	1	打幽影。五钟线进城仍须补
+丝技	4	Sharpdart	Base	Crawl_05	1	1	沙噬虫道织巢
+丝技	5	Rune Rage	Base	Slab_10b	1	1	罪石牢狱首位罪人
+丝技	6	Pale Nails	Act3	Cradle_03_Destroyed	1	1	第三幕取得 Silk Soar 后回摇篮最高处吸收断臂
+纹章	1	Reaper Crest	Base	Greymoor_20c	1	1	从 Greymoor_07 进左侧教堂
+纹章	2	Wanderer Crest	Base	Chapel_Wanderer	1	1	大落穴教堂
+纹章	3	Beast Crest	Base	Ant_19	1	1	猎者小径
+纹章	4	Witch Crest	Base	Belltown_Room_doctor	1	1	灰沼西塔走 Wisp_03 找 Yarnaby。做完诅咒与治疗流程，确保实际拿到纹章
+纹章	5	Architect Crest	Base	Under_20	1	1	收足工具后从第十二建筑师买钥匙
+纹章	6	Shaman Crest	Act3	Tut_05	1	1	第三幕教堂内层挑战
+能力	1	Needolin	Base	Belltown_Shrine	1	1	黑寡妇
+能力	2	Swift Step	Base	Bone_East_05	1	1	深坞
+能力	3	Cling Grip	Base	Shellwood_10	1	1	壳木林
+能力	4	Clawline	Base	Under_18	1	1	熔炉
+能力	5	Silk Soar	Act3	Abyss_08	1	1	第三幕深渊
+能力	6	Sylphsong	Base	Weave_10	1	1	开足 32 个原生纹章槽位，包括技能槽，再找 Eva 绑定
+能力	7	Needle Strike	Base	Room_Pinstress	1	1	从 Coral_34 进屋
+丝心	1	Bell Beast	Base	Bone_05	1	1	钟兽战后收取
+丝心	2	The Unravelled	Base	Ward_02	1	1	白愈厅首领战后收取
+丝心	3	Lace II	Base	Song_Tower_01	1	1	摇篮二战后收取
+强化针	1	Sharpened Needle	Base	Belltown_Room_pinsmith	1	1	打黑寡妇后免费
+强化针	2	Shining Needle	Base	Belltown_Room_pinsmith	1	1	第一瓶苍白油。建议取 Library_03
+强化针	3	Hivesteel Needle	Base	Belltown_Room_pinsmith	1	1	第二瓶苍白油加 450 念珠。建议做 Song_09b 纺络珍馐
+强化针	4	Pale Steel Needle	Act3	Belltown_Room_pinsmith	1	0	第三幕，第三瓶油加 680 念珠。Aqueduct_05 跳蚤节
+制作套件	1	Forge Daughter	Base	Room_Forge	1	1	锻造之女
+制作套件	2	Crawbug Clearing	Base	Halfway_01	1	1	交鸦虫任务给 Creige
+制作套件	3	Twelfth Architect	Base	Under_17	1	1	第十二建筑师
+制作套件	4	Grindle	Base	Coral_42	1	1	蚀阶西侧商人
+工具袋	1	Mort	Base	Bone_East_10_Room	1	1	远野商店
+工具袋	2	Loddie	Base	Bone_12	1	1	黑寡妇后投针游戏首档
+工具袋	3	Bugs of Pharloom	Base	Halfway_01	1	1	交日志任务
+工具袋	4	Fleatopia	Base	Aqueduct_05	1	1	旅团搬到苍白湖后领奖
+面具碎片	1	Bone Bottom shop	Base	Bonetown	4	1	商店
+面具碎片	2	Deep Docks passage	Base	Dock_08	4	1	入深坞的上路试炼
+面具碎片	3	Above the Seamstress	Base	Bone_East_20	4	1	裁缝上方
+面具碎片	4	Skull Arena	Base	Bone_East_LavaChallenge	4	1	远野东侧挑战
+面具碎片	5	Fastest in Pharloom	Base	Sprintmaster_Cave	4	1	竞速第三场
+面具碎片	6	Shellwood	Base	Shellwood_14	4	1	壳木林竖井次高右口
+面具碎片	7	Wormways	Base	Crawl_02	4	1	沙噬虫道
+面具碎片	8	Weavenest Atla	Base	Weave_05b	4	1	织巢
+面具碎片	9	Blasted Steps	Base	Coral_19b	4	1	蚀阶
+面具碎片	10	Wisp Thicket	Base	Wisp_07	4	1	火灵竹
+面具碎片	11	The Hidden Hunter	Base	Belltown	4	1	隐藏猎人任务
+面具碎片	12	Savage Beastfly	Base	Belltown	4	1	心愿墙交单，目标 Bone_East_08
+面具碎片	13	Cogwork Core	Base	Song_09	4	1	餐厅上方
+面具碎片	14	Whispering Vaults	Base	Library_05	4	1	低语书库上下两层之间的箱子谜题
+面具碎片	15	Songclave shop	Base	Song_Enclave	4	1	商店
+面具碎片	16	Bilewater	Base	Shadow_13	4	1	腐汁泽
+面具碎片	17	The Slab	Base	Slab_17	4	1	需叛教者钥匙
+面具碎片	18	Mount Fay	Base	Peak_04c	4	1	费耶山
+面具碎片	19	Brightvein	Base	Peak_06	4	1	费耶山支路
+面具碎片	20	Dark Hearts	Act3	Belltown	4	1	第三幕心愿墙，清除 12 个虚空团块
+丝轴碎片	1	Bone Bottom	Base	Bone_11b	2	1	骸底镇上方
+丝轴碎片	2	Deep Docks Central	Base	Bone_East_13	2	1	深坞
+丝轴碎片	3	Deep Docks Southeast	Base	Dock_03c	2	1	深坞东南
+丝轴碎片	4	Greymoor	Base	Greymoor_02	2	1	鸦湖西侧
+丝轴碎片	5	Flea Caravan	Base	Greymoor_08	2	1	旅团进度奖励，达到迁移门槛后持续找团长领取，最晚到乐园再核对
+丝轴碎片	6	Frey	Base	Belltown	2	1	钟心镇商店
+丝轴碎片	7	Weavenest Atla	Base	Weave_11	2	1	通往布陷器的上行前厅
+丝轴碎片	8	Grindle	Base	Coral_42	2	1	蚀阶西侧商人
+丝轴碎片	9	Grand Gate	Base	Song_19_entrance	2	1	大门天平厅
+丝轴碎片	10	Cogwork Core	Base	Cog_07	2	1	下半区东侧连战
+丝轴碎片	11	Whiteward	Base	Ward_01	2	1	白愈厅
+丝轴碎片	12	Balm for the Wounded	Base	Ward_09	2	1	援救 Sherma
+丝轴碎片	13	Underworks East	Base	Library_11b	2	1	下电梯后去熔炉的路上
+丝轴碎片	14	Underworks Gauntlet	Base	Under_10	2	1	圣堡工场东侧连战
+丝轴碎片	15	Songclave shop	Base	Song_Enclave	2	1	商店
+丝轴碎片	16	High Halls	Base	Hang_03_top	2	1	高庭竖井顶部
+丝轴碎片	17	Memorium	Base	Arborium_09	2	1	忆廊
+丝轴碎片	18	The Slab	Base	Peak_01	2	1	罪石牢狱至费耶山连接道
+主线物品	1	Everbloom	Act3	Tut_04	1	1	第三幕三颗古心仪式完成赤红记忆
+Sea of Sorrow	1	Trextant	DLC	Bay_Shop	1	1	海湾 Squill 店 350 念珠
+Sea of Sorrow	2	Salt Satchel	DLC	Bay_01	1	1	海湾心愿墙交四个钓具。Bay_06、Bay_Island_Twins、Bay_Island_Clam、Bay_Island_Test 的 Fishing Hook 静态点
+Sea of Sorrow	3	Linecaster	DLC	Bay_Mansion_Interior	1	0	Saltbreak Manor 找 Scratch
+Sea of Sorrow	4	Saltpillo	DLC	Bay_Fort_11	1	0	Scourer's Fort 拾取
+Sea of Sorrow	5	Seafarer Crest	DLC	Bay_Fort_08	1	0	Scourer's Fort 顶部神龛
+Sea of Sorrow	6	Evolved Seafarer Crest	DLC	Bay_Treasure_Island	1	0	击败 Captain Blueblood 最后一战后绑定，实机按任务指引为准
+Sea of Sorrow	7	Deep Pearl	DLC	Bay_Cave_10	1	0	完成钓鱼前置并击败 Plasmidia

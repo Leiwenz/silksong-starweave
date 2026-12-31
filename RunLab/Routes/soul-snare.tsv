@@ -1,0 +1,48 @@
+questID	required	points	suggested17	label	relatedScene	note
+Mossberry Collection 1	0	1.0	1	Berry Picking	Mosstown_02c	苔莓交给德鲁伊，顺取 Druid's Eye
+Brolly Get	1	0.0	0	Flexile Spines	Bone_East_Umbrella	交 25 枚刺芯得漂浮斗篷
+Building Materials	1	0.0	0	Bone Bottom Repairs	Bonetown	修镇，捐 200
+Building Materials (Bridge)	1	0.0	0	A Lifesaving Bridge	Bonetown	修镇后进过灰沼或已打黑寡妇，捐 300
+Building Materials (Statue)	0	1.0	2	An Icon of Hope	Bonetown	第二幕修桥后做塑像
+Crow Feathers	1	0.0	0	Crawbug Clearing	Halfway_01	黑寡妇后找 Creige 本人，再打鸦虫交材料。也给制作套件
+Shell Flowers	0	1.0	3	Rite of the Pollip	Room_Witch	采花交 Greyroot，同时拿 Pollip Pouch
+Rock Rollers	0	1.0	4	Volatile Flintbeetles	Bonetown	顺拿记忆盒
+Save Courier Short	0	1.0	5	My Missing Courier	Aspid_01	先接钟心镇任务。也算 Pavo 四选二之一
+Save Courier Tall	0	1.0	6	My Missing Brother	Dust_04	先开快递业务。也算 Pavo 四选二之一
+A Pinsmiths Tools	0	1.0	7	Pinmaster's Oil	Belltown_Room_pinsmith	带苍白油完成第二次强化，单取油不结算
+Skull King	0	1.0	8	The Terrible Tyrant	Bonetown	Bone_15 的头冠碎片回骸底镇交。错过用备用项
+Songclave Donation 1	1	0.0	0	Building Up Songclave	Song_Enclave	圣歌盟地首捐 300
+Songclave Donation 2	1	0.0	0	Strengthening Songclave	Song_Enclave	首捐和当地另三愿望后再捐 500
+Fine Pins	0	1.0	9	Fine Pins	Song_Enclave	兼作圣歌盟地进度
+Roach Killing	0	1.0	10	Roach Guts	Dust_Shack	罪途支线，顺拿 Tacks
+Great Gourmand	0	1.0	0	Great Taste of Pharloom	Song_09b	多地食材换第二瓶苍白油，打算升三级针时做
+Extractor Blue	0	1.0	11	Alchemist's Assistant	Crawl_08	做炼金支线，顺取 Plasmium Phial
+Belltown House Start	1	0.0	0	Restoration of Bellhart	Belltown	黑寡妇后与接待者说话、磨针并卖遗物，捐 250
+Belltown House Mid	1	0.0	0	Bellhart's Glory	Belltown	前项后取得飞针索，捐 400
+Journal	0	1.0	12	Bugs of Pharloom	Halfway_01	早拿猎人日志，达标后交，顺拿工具袋
+Shakra Final Quest	1	0.0	0	Trail's End	Shadow_24	买齐沙克拉本人售图、得二段跳、已学两旋律或打败 Groal 后，在钟心镇接。腐汁泽东北随环刃进洞合奏
+Shiny Bell Goomba	0	1.0	13	Silver Bells	Belltown	钟心镇交。也算 Pavo 四选二之一
+Beastfly Hunt	0	1.0	14	Savage Beastfly	Belltown	先击败初遇兽蝇，再接任务回远野 Bone_East_08。面具碎片，Pavo 四选二之一
+Courier Delivery Bonebottom	0	0.5	0	Bone Bottom Supplies	Bonetown	快递首送
+Courier Delivery Pilgrims Rest	0	0.5	0	Pilgrim's Rest Supplies	Bone_East_10_Room	快递首送
+Courier Delivery Songclave	0	0.5	0	Songclave Supplies	Song_Enclave	快递首送
+Courier Delivery Fleatopia	0	0.5	0	Fleatopia Supplies	Aqueduct_05	快递首送
+Courier Delivery Dustpens Slave	0	0.5	0	Queen's Egg	Dust_11	钢魂中不可用，不列入推荐组合
+Huntress Quest	0	1.0	0	Broodfeast	Room_Huntress	备用，顺取 Longclaw
+Pilgrim Rags	0	1.0	15	Garb of the Pilgrims	Bonetown	先接任务再收朝圣者材料，第二幕结束前交
+Save City Merchant	0	1.0	16	The Wandering Merchant	Song_07	救商人，先开盟地商店
+Save City Merchant Bridge	0	1.0	0	The Lost Merchant	Arborium_11	备用，盟地加固后到忆廊救商人
+Save Sherma	1	0.0	0	Balm for the Wounded	Ward_09	盟地首捐后另做一愿，见 Sherma、进白愈厅，接单后去白愈厅东室连战。拿丝轴碎片
+Song Knight	0	1.0	0	Final Audience	Hang_17b	备用，第二哨兵终战。若走此线先凑三片机心
+Song Pilgrim Cloaks	0	1.0	17	Cloaks of the Choir	Song_Enclave	兼作圣歌盟地进度
+Broodmother Hunt	0	1.0	0	The Wailing Mother	Song_Enclave	备用，盟地交
+Courier Delivery Mask Maker	0	0.5	0	Liquid Lacquer	Peak_Mask_Maker	快递首送
+Bay Donation 1	0	1.0	0	Bay Donation 1	Bay_01	海湾第一笔捐赠，按内部 ID 区分
+Bay Donation 2	0	1.0	0	Bay Donation 2	Bay_01	海湾第二笔捐赠，按内部 ID 区分
+Bay Final Treasure Final	0	1.0	0	Bay Final Treasure Final	Bay_01	海湾主线末段，按内部 ID 区分
+Bay Gull Eggs	0	1.0	0	Bay Gull Eggs	Bay_02	海湾拾蛋，按内部 ID 区分
+Bay Linecaster	0	1.0	0	Bay Linecaster	Bay_Mansion_Interior	海湾钓具任务，按内部 ID 区分
+Courier Delivery Bay	0	0.5	0	Pharloom Bay Supplies	Bay_01	海湾快递首送
+Giant Gull Hunt	0	1.0	0	Giant Gull Hunt	Bay_01	海湾狩猎，按内部 ID 区分
+Obtain Lightning Shield	0	1.0	0	Obtain Lightning Shield	Bay_01	海湾支线，按内部 ID 区分
+Retrieve Fishing Hooks	0	1.0	0	Retrieve Fishing Hooks	Bay_Island_Clam	海湾钓具支线，按内部 ID 区分

@@ -1,0 +1,267 @@
+2026-12-31 23:32:45 START 1.1.33502 live
+23:33:00.087 mybq3opm147 Pre_Menu_Intro   | 65:z 144:- 20500:-:ui=StartGameButton 740:- 65:z 144:- 1780:- snap
+ -> Menu_Title MAIN_MENU _UIManager/UICanvas/SaveProfileScreen/Content/SaveSlots/SlotTwo
+23:33:24.056 mybq476e852 Menu_Title MAIN_MENU _UIManager/UICanvas/SaveProfileScreen/Content/SaveSlots/SlotTwo | 65:l 144:- 190:- 65:z 144:- 13500:-:in=Bay_Island_Clam 3280:- room map scan near bag read=DiscoveredLocation,pickedUpLightning,hasSuperJump snap
+ -> Bay_Island_Clam PLAYING 290.26,7.32 hp10/10 silk4 geo41809 Hunter_v3 lock air<
+23:33:44.488 mybq4myb485 Bay_Island_Clam PLAYING 290.26,7.60 hp10/10 silk21 geo41809 Hunter_v3 lock air<  | 65:j 144:- 1520:- 295:rj 155:rc 700:r 810:~315 380:- near snap
+ -> Bay_Island_Clam PLAYING 312.71,7.58 hp10/10 silk21 geo41809 Hunter_v3 ok g>
+23:33:58.186 mybq4xi9753 Bay_Island_Clam PLAYING 312.71,7.58 hp10/10 silk21 geo41809 Hunter_v3 ok g>  | 980:~307.95 250:- near scan
+ -> Bay_Island_Clam PLAYING 308.09,7.40 hp10/10 silk21 geo41809 Hunter_v3 ok g<
+23:34:05.482 mybq5359113 Bay_Island_Clam PLAYING 308.09,7.40 hp10/10 silk21 geo41809 Hunter_v3 ok g<  | trace 4800:%72.7 105:rj 255:r 380:- scan near snap
+ -> Bay_Island_Clam PLAYING 311.06,7.52 hp10/10 silk20 geo41809 Hunter_v3 ok g>
+23:34:15.914 mybq5b8m610 Bay_Island_Clam PLAYING 311.06,7.52 hp10/10 silk20 geo41809 Hunter_v3 ok g>  | trace 2650:%43.5 95:lj 330:l 340:- scan snap
+ -> Bay_Island_Clam PLAYING 309.91,7.47 hp10/10 silk19 geo41809 Hunter_v3 ok g<
+23:34:24.113 mybq5hjj3 Bay_Island_Clam PLAYING 309.91,7.47 hp10/10 silk19 geo41809 Hunter_v3 ok g<  | 3750:~354.5,0,c 300:- near scan snap
+ -> Bay_Island_Clam PLAYING 313.57,7.62 hp10/10 silk19 geo41809 Hunter_v3 ok g>
+23:34:33.338 mybq5om1805 Bay_Island_Clam PLAYING 313.57,7.62 hp10/10 silk19 geo41809 Hunter_v3 ok g>  | trace 3100:rc:x>352.5 320:- near scan snap
+ -> Bay_Island_Clam PLAYING 353.50,7.16 hp10/10 silk19 geo41809 Hunter_v3 ok g>
+ [pause] Bay_Island_Clam PLAYING 353.50,7.16 hp10/10 silk19 geo41809 Hunter_v3 ok g>
+23:34:48.616 mybq60gm342 Bay_Island_Clam PAUSED/pause 353.50,7.16 hp10/10 silk19 geo41809 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | safe trace 85:a 220:- 960:rj:x>358.56 62:- 1750:j:y>29.5 near scan snap
+ -> Bay_Island_Clam PLAYING 358.62,29.54 hp10/10 silk19 geo41809 Hunter_v3 lock air> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 358.62,29.21 hp10/10 silk19 geo41809 Hunter_v3 ok air> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:35:05.526 mybq6di0951 Bay_Island_Clam PAUSED/pause 358.62,29.17 hp10/10 silk19 geo41809 Hunter_v3 lock air> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 550:rj 70:r 330:rj 114:r 342:rj 255:r near scan snap
+ -> Bay_Island_Clam PLAYING 361.61,28.79 hp10/10 silk19 geo41809 Hunter_v3 ok air> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 361.61,20.63 hp10/10 silk19 geo41809 Hunter_v3 ok air> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:35:19.262 mybq6o38483 Bay_Island_Clam PAUSED/pause 361.61,20.47 hp10/10 silk19 geo41809 Hunter_v3 lock air> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 480:l:x<358.95 2300:j:y>34 100:- 340:lj 260:l scan near snap
+ -> Bay_Island_Clam PLAYING 356.62,10.31 hp9/10 silk19 geo41799 Hunter_v3 ok air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 356.01,7.16 hp9/10 silk19 geo41799 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:35:38.034 mybq72jk783 Bay_Island_Clam PAUSED/pause 356.01,7.16 hp9/10 silk19 geo41799 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 530:rj:x>358.7 60:- 2850:j:y>34 45:- 380:lj 260:l scan near snap
+ -> Bay_Island_Clam PLAYING 355.12,38.94 hp9/10 silk19 geo41799 Hunter_v3 ok air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 354.52,37.99 hp9/10 silk19 geo41799 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:35:55.094 mybq7fq3413 Bay_Island_Clam PAUSED/pause 354.52,37.99 hp9/10 silk19 geo41799 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | 2050:~342.1 320:- 1450:n near scan snap
+ -> Bay_Island_Clam PLAYING 342.14,37.99 hp9/10 silk19 geo41799 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 342.14,37.99 hp9/10 silk19 geo41799 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:36:10.018 mybq7r9n200 Bay_Island_Clam PAUSED/pause 342.14,37.99 hp9/10 silk19 geo41799 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 1340:lj:x<335.5 75:- 2350:j:y>55 70:l 330:lj 1300:l:x<324 850:- near scan snap
+ -> Bay_Island_Clam PLAYING 323.85,52.69 hp9/10 silk19 geo41799 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 323.85,52.69 hp9/10 silk19 geo41799 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:36:20.026 mybq7yzp364 Bay_Island_Clam PAUSED/pause 323.85,52.69 hp9/10 silk19 geo41799 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | 1250:~316.5 200:- 1130:n scan near snap
+ -> Bay_Island_Clam PLAYING 316.59,52.69 hp9/10 silk19 geo41799 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 316.59,52.69 hp9/10 silk19 geo41799 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:36:27.827 mybq84yp327 Bay_Island_Clam PAUSED/pause 316.59,52.69 hp9/10 silk19 geo41799 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 300:- 75:lj 320:lc 590:l:x<306.65 2420:j:y>69 450:rj 290:r 490:- scan near snap
+ -> Bay_Island_Clam PLAYING 312.02,70.57 hp9/10 silk19 geo41799 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 312.02,70.57 hp9/10 silk19 geo41799 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:36:47.875 mybq8ke7805 Bay_Island_Clam PAUSED/pause 312.02,70.57 hp9/10 silk19 geo41799 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 80:a 290:- 1120:rj:x>319.06 66:- 2480:j:y>89.2 148:lj 110:la 290:lc 890:l:x<301.94 480:j near scan snap
+ -> Bay_Island_Clam PLAYING 300.10,72.34 hp5/10 silk20 geo41753 Hunter_v3 ok air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 299.89,70.02 hp5/10 silk20 geo41753 Hunter_v3 ok air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:37:02.399 mybq8voo417 Bay_Island_Clam PAUSED/pause 299.89,69.95 hp5/10 silk20 geo41753 Hunter_v3 lock air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 1160:rj:x>306.2 65:- 1750:j:y>69.5 370:rj 365:r 520:- 850:b 320:- scan near snap
+ -> Bay_Island_Clam PLAYING 308.84,7.43 hp9/10 silk11 geo41753 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 308.84,7.43 hp9/10 silk11 geo41753 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:37:13.667 mybq94d0940 Bay_Island_Clam PAUSED/pause 308.84,7.43 hp9/10 silk11 geo41753 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | 380:- 3100:rc:x>352.5 560:- 1350:n 380:- 1050:rj:x>358.68 72:- 3100:j:y>34 50:- 380:lj 430:l 630:- scan near snap
+ -> Bay_Island_Clam PLAYING 358.36,7.16 hp7/10 silk12 geo41728 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 358.36,7.16 hp5/10 silk12 geo41710 Hunter_v3 ok air> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 356.86,7.16 hp5/10 silk12 geo41710 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:37:29.529 mybq9gmc317 Bay_Island_Clam PAUSED/pause 356.86,7.16 hp5/10 silk12 geo41710 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | 1300:l:x<353.2 300:- 1120:b 890:- scan near
+ -> Bay_Island_Clam PLAYING 353.06,7.16 hp10/10 silk3 geo41713 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 353.06,7.16 hp10/10 silk3 geo41713 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:37:37.573 mybq9msy997 Bay_Island_Clam PAUSED/pause 353.06,7.16 hp10/10 silk3 geo41713 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | 5200:- 1610:n scan near snap
+ -> Bay_Island_Clam PLAYING 353.06,7.16 hp10/10 silk4 geo41713 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 353.06,7.16 hp10/10 silk4 geo41713 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:37:50.248 mybq9wlx535 Bay_Island_Clam PAUSED/pause 353.06,7.16 hp10/10 silk4 geo41713 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 1100:rj:x>358.65 70:- 2960:j:y>34 45:- 380:lj 360:l 440:- near scan
+ -> Bay_Island_Clam PLAYING 351.56,7.16 hp6/10 silk5 geo41671 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 351.56,7.16 hp6/10 silk5 geo41671 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:38:03.646 mybqa6xd592 Bay_Island_Clam PAUSED/pause 351.56,7.16 hp6/10 silk5 geo41671 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 670:~355.06 150:- 790:rj:x>358.7 64:- 310:j 66:- 2780:j:y>34 50:- 370:lj 365:l 380:- near scan snap
+ -> Bay_Island_Clam PLAYING 354.19,37.99 hp6/10 silk5 geo41671 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 354.19,37.99 hp6/10 silk5 geo41671 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:38:16.862 mybqah3t990 Bay_Island_Clam PAUSED/pause 354.19,37.99 hp6/10 silk5 geo41671 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 2020:~342.1 250:- 1480:n 570:- 1280:lj:x<335.53 73:- 2490:j:y>55 70:l 335:lj 1380:l:x<324 650:- scan near
+ -> Bay_Island_Clam PLAYING 323.84,8.55 hp4/10 silk6 geo41644 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 323.84,8.55 hp4/10 silk6 geo41644 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:38:37.427 mybqax01400 Bay_Island_Clam PAUSED/pause 323.84,8.55 hp4/10 silk6 geo41644 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | normal 1510:- 1370:b 790:- near bag snap
+ -> Bay_Island_Clam PLAYING 323.84,8.55 hp8/10 silk6 geo41644 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:38:46.675 mybqb440880 Bay_Island_Clam PLAYING 323.84,8.55 hp8/10 silk6 geo41644 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 3500:%31 120:rj 710:r scan near snap
+ -> Bay_Island_Clam PLAYING 330.62,8.55 hp8/10 silk5 geo41644 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:38:55.234 mybqbarc851 Bay_Island_Clam PLAYING 331.26,8.55 hp8/10 silk5 geo41644 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | safe 1690:rc:x>352.3 300:- 1530:n 1100:- scan near
+ -> Bay_Island_Clam PLAYING 353.53,7.16 hp8/10 silk5 geo41644 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 353.53,7.16 hp8/10 silk5 geo41644 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:39:05.377 mybqbik1415 Bay_Island_Clam PAUSED/pause 353.53,7.16 hp8/10 silk5 geo41644 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 1700:n 920:- 730:~355.08 150:- 790:rj:x>358.7 64:- 310:j 66:- 2780:j:y>34 50:- 370:lj 365:l 380:- near scan
+ -> Bay_Island_Clam PLAYING 354.21,7.16 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 354.21,7.16 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:39:17.964 mybqbs90973 Bay_Island_Clam PAUSED/pause 354.21,7.16 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 670:~355.06 150:- 790:rj:x>358.7 64:- 310:j 66:- 2780:j:y>34 50:- 370:lj 365:l 380:- near scan
+ -> Bay_Island_Clam PLAYING 354.02,37.99 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 354.02,37.99 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:39:28.103 mybqc02y550 Bay_Island_Clam PAUSED/pause 354.02,37.99 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | 2000:~342.14 340:- 1550:n 1900:- scan near
+ -> Bay_Island_Clam PLAYING 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:39:37.901 mybqc7nj301 Bay_Island_Clam PAUSED/pause 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 1340:lj:x<335.5 75:- 2350:j:y>55 70:l 330:lj 1300:l:x<324 850:- near scan
+ -> Bay_Island_Clam PLAYING 323.97,52.69 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 323.97,52.69 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:39:47.460 mybqcf1z747 Bay_Island_Clam PAUSED/pause 323.97,52.69 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 1250:~316.5 220:- 1320:n 1410:- 75:lj 320:lc 650:l:x<306.65 2420:j:y>69 450:rj 290:r 490:- scan near
+ -> Bay_Island_Clam PLAYING 304.04,6.97 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 304.04,6.97 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:40:08.395 mybqcv79865 Bay_Island_Clam PAUSED/pause 304.04,6.97 hp6/10 silk5 geo41623 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | 3650:rc:x>352.4 560:- 980:~354.8 300:- 1550:n 1850:- near scan
+ -> Bay_Island_Clam PLAYING 354.67,7.16 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 354.67,7.16 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:40:20.147 mybqd49d355 Bay_Island_Clam PAUSED/pause 354.67,7.16 hp6/10 silk5 geo41623 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | 1900:n scan snap
+ -> Bay_Island_Clam PLAYING 354.67,7.16 hp6/10 silk5 geo41623 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 354.67,7.16 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:40:27.394 mybqd9uh968 Bay_Island_Clam PAUSED/pause 354.67,7.16 hp6/10 silk5 geo41623 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | 110:a 1120:- scan
+ -> Bay_Island_Clam PLAYING 354.37,7.16 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 354.37,7.16 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:40:33.096 mybqde8h963 Bay_Island_Clam PAUSED/pause 354.37,7.16 hp6/10 silk5 geo41623 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 670:~355.06 150:- 790:rj:x>358.7 64:- 310:j 66:- 2780:j:y>34 50:- 370:lj 365:l 380:- near scan 2130:~342.14 400:- 1450:n 1700:- scan
+ -> Bay_Island_Clam PLAYING 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:40:46.309 mybqdofs193 Bay_Island_Clam PAUSED/pause 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 1340:lj:x<335.5 75:- 2350:j:y>55 70:l 330:lj 1300:l:x<324 850:- 1500:~316.2 380:- 1530:n 1600:- scan
+ -> Bay_Island_Clam PLAYING 316.22,52.69 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 316.22,52.69 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:40:59.548 mybqdynm409 Bay_Island_Clam PAUSED/pause 316.22,52.69 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | 1380:n scan
+ -> Bay_Island_Clam PLAYING 316.22,52.69 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 316.22,52.69 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:41:05.612 mybqe3c437 Bay_Island_Clam PAUSED/pause 316.22,52.69 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | 3650:n scan snap
+ -> Bay_Island_Clam PLAYING 316.22,52.69 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 316.22,52.69 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:41:15.081 mybqeamc848 Bay_Island_Clam PAUSED/pause 316.22,52.69 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 300:- 80:lj 295:lc 640:l:x<306.95 2390:j:y>69 430:rj 288:r 565:- near scan
+ -> Bay_Island_Clam PLAYING 303.30,6.86 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 303.30,6.86 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:41:25.659 mybqeisd795 Bay_Island_Clam PAUSED/pause 303.30,6.86 hp6/10 silk5 geo41623 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 3890:rc:x>352.55 570:- 950:~354.55 285:- 90:a 1370:- scan near
+ -> Bay_Island_Clam PLAYING 354.23,7.16 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 354.23,7.16 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:41:38.257 mybqesh4393 Bay_Island_Clam PAUSED/pause 354.23,7.16 hp6/10 silk5 geo41623 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 670:~355.06 150:- 790:rj:x>358.7 64:- 310:j 66:- 2780:j:y>34 50:- 370:lj 365:l 380:- 2130:~342.14 400:- 3150:n 1540:- scan
+ -> Bay_Island_Clam PLAYING 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:42:01.436 mybqfaal594 Bay_Island_Clam PAUSED/pause 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | 2080:n scan
+ -> Bay_Island_Clam PLAYING 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:42:07.833 mybqffdr330 Bay_Island_Clam PAUSED/pause 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 1340:lj:x<335.5 75:- 2350:j:y>55 70:l 330:lj 1300:l:x<324 850:- 1500:~316.58 390:- 2900:n scan
+ -> Bay_Island_Clam PLAYING 316.71,52.69 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 316.71,52.69 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:42:23.164 mybqfr86157 Bay_Island_Clam PAUSED/pause 316.71,52.69 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 270:- 75:lj 320:lc 590:l:x<306.65 2420:j:y>69 450:rj 290:r 490:- scan near
+ -> Bay_Island_Clam PLAYING 304.77,7.08 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 304.77,7.08 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:42:48.984 p1ce4ca9b77d0 Bay_Island_Clam PAUSED/pause 304.77,7.08 hp6/10 silk5 geo41623 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam safe 4200:rc:x>352.45 590:- scan near status
+ -> Bay_Island_Clam PLAYING 353.90,7.16 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 353.90,7.16 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:42:52.578 p1ce5a0cbda0c Bay_Island_Clam PAUSED/pause 353.90,7.16 hp6/10 silk5 geo41623 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam 1150:~354.56 210:- 90:a 1390:- scan near status
+ -> Bay_Island_Clam PAUSED/pause 353.90,7.16 hp6/10 silk5 geo41623 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:42:55.666 p1ce6580b14a8 Bay_Island_Clam PAUSED/pause 353.90,7.16 hp6/10 silk5 geo41623 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam 2120:n scan near status
+ -> Bay_Island_Clam PAUSED/pause 353.90,7.16 hp6/10 silk5 geo41623 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:42:58.394 p1ce6fa4a7998 Bay_Island_Clam PAUSED/pause 353.90,7.16 hp6/10 silk5 geo41623 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam 3100:n scan near status
+ -> Bay_Island_Clam PAUSED/pause 353.90,7.16 hp6/10 silk5 geo41623 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:43:02.107 p1ce7d7a9230c Bay_Island_Clam PAUSED/pause 353.90,7.16 hp6/10 silk5 geo41623 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam 1860:n scan near status
+ -> Bay_Island_Clam PAUSED/pause 353.90,7.16 hp6/10 silk5 geo41623 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:43:11.562 p1cea0b000084 Bay_Island_Clam PAUSED/pause 353.90,7.16 hp6/10 silk5 geo41623 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- 1150:~354.56 210:- 90:a 1390:- scan near status
+ -> Bay_Island_Clam PLAYING 354.26,7.16 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 354.26,7.16 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:43:15.139 p1ceae0315ec4 Bay_Island_Clam PAUSED/pause 354.26,7.16 hp6/10 silk5 geo41623 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- trace 670:~355.06 150:- 790:rj:x>358.7 64:- 310:j 66:- 2780:j:y>34 50:- 370:lj 365:l 380:- scan near status
+ -> Bay_Island_Clam PLAYING 354.02,37.99 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 354.02,37.99 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:43:21.011 p1cec3fa4552c Bay_Island_Clam PAUSED/pause 354.02,37.99 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- 2150:~342.1 370:- scan near status
+ -> Bay_Island_Clam PLAYING 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:43:24.615 p1ced16567384 Bay_Island_Clam PAUSED/pause 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- 2120:n scan near status
+ -> Bay_Island_Clam PLAYING 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:43:28.535 p1cedfff055f0 Bay_Island_Clam PAUSED/pause 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- 3100:n scan near status
+ -> Bay_Island_Clam PLAYING 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:43:33.448 p1cef247a869c Bay_Island_Clam PAUSED/pause 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- 1860:n scan near status
+ -> Bay_Island_Clam PLAYING 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:43:44.626 mybqhi33269 Bay_Island_Clam PAUSED/pause 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | scan
+ -> Bay_Island_Clam PAUSED/pause 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:43:48.560 mybqhl48581 Bay_Island_Clam PAUSED/pause 342.14,37.99 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | 74:l 240:- 2560:n scan snap
+ -> Bay_Island_Clam PLAYING 341.64,37.99 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 341.64,37.99 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:43:55.841 mybqhqol460 Bay_Island_Clam PAUSED/pause 341.64,37.99 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 1340:lj:x<335.5 75:- 2350:j:y>55 70:l 330:lj 1300:l:x<324 850:- 1500:~316.04 400:- 3150:n scan
+ -> Bay_Island_Clam PLAYING 316.19,52.69 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 316.19,52.69 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:44:14.760 mybqi5cl449 Bay_Island_Clam PAUSED/pause 316.19,52.69 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 610:~319 175:- 75:lj 260:lc 880:l:x<306.7 2370:j:y>69 440:rj 321:r 480:- scan near
+ -> Bay_Island_Clam PLAYING 308.47,7.42 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 308.47,7.42 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:44:34.104 p1cfd4357e790 Bay_Island_Clam PAUSED/pause 308.47,7.42 hp6/10 silk5 geo41623 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- safe 4200:rc:x>352.45 590:- scan near status
+ -> Bay_Island_Clam PLAYING 353.48,7.16 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 353.48,7.16 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:44:38.923 p1cfe63534d04 Bay_Island_Clam PAUSED/pause 353.48,7.16 hp6/10 silk5 geo41623 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- 1150:~354.56 210:- 90:a 1390:- scan near status
+ -> Bay_Island_Clam PLAYING 354.17,7.16 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 354.17,7.16 hp6/10 silk5 geo41623 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:44:42.542 p1cff3b4c27e4 Bay_Island_Clam PAUSED/pause 354.17,7.16 hp6/10 silk5 geo41623 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- trace 670:~355.06 150:- 790:rj:x>358.7 64:- 310:j 66:- 2780:j:y>34 50:- 370:lj 365:l 380:- scan near status
+ -> Bay_Island_Clam PLAYING 354.19,37.99 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 354.19,37.99 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:44:48.411 p1d0097b73d4c Bay_Island_Clam PAUSED/pause 354.19,37.99 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- 2150:~341.50 420:- scan near status
+ -> Bay_Island_Clam PLAYING 341.64,37.99 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 341.64,37.99 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:44:52.188 p1d0179e2acc4 Bay_Island_Clam PAUSED/pause 341.64,37.99 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- 2740:n scan near status
+ -> Bay_Island_Clam PLAYING 341.64,37.99 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 341.64,37.99 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:44:56.758 p1d0289b3b714 Bay_Island_Clam PAUSED/pause 341.64,37.99 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- trace 1340:lj:x<335.5 75:- 2350:j:y>55 70:l 330:lj 1300:l:x<324 850:- scan near status
+ -> Bay_Island_Clam PLAYING 323.85,52.69 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 323.85,52.69 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:45:03.156 p1d0406d3c1d4 Bay_Island_Clam PAUSED/pause 323.85,52.69 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- 1800:~316.2 440:- scan near status
+ -> Bay_Island_Clam PLAYING 316.26,52.69 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 316.26,52.69 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:45:06.323 p1d04c47bb82c Bay_Island_Clam PAUSED/pause 316.26,52.69 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- 2740:n scan near status
+ -> Bay_Island_Clam PLAYING 316.26,52.69 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 316.26,52.69 hp6/10 silk5 geo41623 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:45:17.982 mybqji11917 Bay_Island_Clam PAUSED/pause 316.26,52.69 hp6/10 silk5 geo41623 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 115:r 120:- 86:lj 305:lc 800:l:x<307.12 64:- 320:j 85:- 2060:j:y>69 440:rj 288:r 415:- near scan
+ -> Bay_Island_Clam PLAYING 304.06,45.17 hp4/10 silk6 geo41595 Hunter_v3 ok air> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 304.06,40.08 hp4/10 silk6 geo41595 Hunter_v3 ok air> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:45:36.885 mybqjwp2378 Bay_Island_Clam PAUSED/pause 304.06,40.00 hp4/10 silk6 geo41595 Hunter_v3 lock air> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | 1850:-:land 1270:b 1240:- room
+ -> Bay_Island_Clam PLAYING 304.06,7.00 hp4/10 silk6 geo41595 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 304.06,7.00 hp4/10 silk6 geo41595 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:45:45.825 mybqk3m9352 Bay_Island_Clam PAUSED/pause 304.06,7.00 hp4/10 silk6 geo41595 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 210:lj 320:lc 460:l:x<290.8 710:- 880:~290.2 240:- 65:d 144:- 1830:- scan near snap
+ -> Bay_Island_Clam PLAYING 290.26,7.70 hp10/10 silk9 geo41595 Hunter_v3 lock air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:45:55.002 mybqkapa284 Bay_Island_Clam PLAYING 290.26,7.39 hp10/10 silk21 geo41595 Hunter_v3 lock air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | 65:j 144:- 1560:- 300:rj 175:rc 730:r 310:- room
+ -> Bay_Island_Clam PLAYING 305.58,7.21 hp10/10 silk21 geo41595 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 305.58,7.21 hp10/10 silk21 geo41595 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:46:05.514 p1d128b0ef064 Bay_Island_Clam PAUSED/pause 305.58,7.21 hp10/10 silk21 geo41595 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- safe 4200:rc:x>352.45 590:- scan near status
+ -> Bay_Island_Clam PLAYING 353.47,7.16 hp10/10 silk21 geo41595 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 353.47,7.16 hp10/10 silk21 geo41595 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:46:10.160 p1d13a0e273ec Bay_Island_Clam PAUSED/pause 353.47,7.16 hp10/10 silk21 geo41595 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- 1150:~354.56 210:- 90:a 1390:- scan near status
+ -> Bay_Island_Clam PLAYING 354.16,7.16 hp10/10 silk21 geo41595 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 354.16,7.16 hp10/10 silk21 geo41595 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:46:13.809 p1d147a77cd3c Bay_Island_Clam PAUSED/pause 354.16,7.16 hp10/10 silk21 geo41595 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- trace 670:~355.06 150:- 790:rj:x>358.7 64:- 310:j 66:- 2780:j:y>34 50:- 370:lj 365:l 380:- scan near status
+ -> Bay_Island_Clam PLAYING 354.02,37.99 hp10/10 silk21 geo41595 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 354.02,37.99 hp10/10 silk21 geo41595 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:46:19.680 p1d15d85df664 Bay_Island_Clam PAUSED/pause 354.02,37.99 hp10/10 silk21 geo41595 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- 2150:~341.50 420:- scan near status
+ -> Bay_Island_Clam PLAYING 341.64,37.99 hp10/10 silk21 geo41595 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 341.64,37.99 hp10/10 silk21 geo41595 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:46:23.431 p1d16b7dfe630 Bay_Island_Clam PAUSED/pause 341.64,37.99 hp10/10 silk21 geo41595 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- 1170:n 1250:- scan near status
+ -> Bay_Island_Clam PLAYING 341.64,37.99 hp10/10 silk21 geo41595 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 341.64,37.99 hp10/10 silk21 geo41595 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:46:27.668 p1d17b4b1da80 Bay_Island_Clam PAUSED/pause 341.64,37.99 hp10/10 silk21 geo41595 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- trace 1340:lj:x<335.5 75:- 2350:j:y>55 70:l 330:lj 1300:l:x<324 850:- scan near status
+ -> Bay_Island_Clam PLAYING 323.81,52.69 hp10/10 silk21 geo41595 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 323.81,52.69 hp10/10 silk21 geo41595 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:46:34.067 p1d1931b919fc Bay_Island_Clam PAUSED/pause 323.81,52.69 hp10/10 silk21 geo41595 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- 1800:~316.2 440:- scan near status
+ -> Bay_Island_Clam PLAYING 316.22,52.69 hp10/10 silk21 geo41595 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 316.22,52.69 hp10/10 silk21 geo41595 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:46:37.233 p1d19ef29dbe8 Bay_Island_Clam PAUSED/pause 316.22,52.69 hp10/10 silk21 geo41595 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- 1170:n 1250:- scan near status
+ -> Bay_Island_Clam PLAYING 316.22,52.69 hp10/10 silk21 geo41595 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 316.22,52.69 hp10/10 silk21 geo41595 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:46:41.476 p1d1aebf48440 Bay_Island_Clam PAUSED/pause 316.22,52.69 hp10/10 silk21 geo41595 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- 1030:n 1250:- scan near status
+ -> Bay_Island_Clam PLAYING 316.22,52.69 hp10/10 silk21 geo41595 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 316.22,52.69 hp10/10 silk21 geo41595 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:46:45.580 p1d1bdfbd1088 Bay_Island_Clam PAUSED/pause 316.22,52.69 hp10/10 silk21 geo41595 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- 1300:n 1250:- scan near status
+ -> Bay_Island_Clam PLAYING 316.22,52.69 hp10/10 silk21 geo41595 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 316.22,52.69 hp10/10 silk21 geo41595 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:46:49.947 p1d1ce549b7a8 Bay_Island_Clam PAUSED/pause 316.22,52.69 hp10/10 silk21 geo41595 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- 1150:n 1250:- scan near status
+ -> Bay_Island_Clam PLAYING 316.22,52.69 hp10/10 silk21 geo41595 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 316.22,52.69 hp10/10 silk21 geo41595 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:46:54.162 p1d1ddf4a8e1c Bay_Island_Clam PAUSED/pause 316.22,52.69 hp10/10 silk21 geo41595 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- 1130:n 1250:- scan near status
+ -> Bay_Island_Clam PLAYING 316.22,52.69 hp10/10 silk21 geo41595 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 316.22,52.69 hp10/10 silk21 geo41595 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:47:03.197 mybqlrb0577 Bay_Island_Clam PAUSED/pause 316.22,52.69 hp10/10 silk21 geo41595 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 610:~319 175:- 75:lj 260:lc 880:l:x<306.7 2370:j:y>69 440:rj 321:r 480:- scan near
+ -> Bay_Island_Clam PLAYING 312.14,70.57 hp10/10 silk21 geo41595 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 312.14,70.57 hp10/10 silk21 geo41595 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:47:15.978 mybqm13k408 Bay_Island_Clam PAUSED/pause 312.14,70.57 hp10/10 silk21 geo41595 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | 550:~315.85 230:- 1120:n 1300:- scan near snap
+ -> Bay_Island_Clam PLAYING 315.77,70.57 hp10/10 silk21 geo41595 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 315.77,70.57 hp10/10 silk21 geo41595 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:47:24.359 mybqm7mm509 Bay_Island_Clam PAUSED/pause 315.77,70.57 hp10/10 silk21 geo41595 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | 1320:n 820:- scan
+ -> Bay_Island_Clam PLAYING 315.77,70.57 hp10/10 silk21 geo41595 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 315.77,70.57 hp10/10 silk21 geo41595 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:47:31.054 mybqmcrb142 Bay_Island_Clam PAUSED/pause 315.77,70.57 hp10/10 silk21 geo41595 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | 70:a 1120:- scan near
+ -> Bay_Island_Clam PLAYING 315.47,70.57 hp10/10 silk21 geo41595 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 315.47,70.57 hp10/10 silk21 geo41595 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:47:46.163 mybqmogb171 Bay_Island_Clam PAUSED/pause 315.47,70.57 hp10/10 silk21 geo41595 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 890:rj:x>319.15 72:- 2200:j:y>89.1 130:lj 315:lc 810:l:x<302.4 100:da 70:- 420:j 80:- 1510:j:y>109.8 near scan snap
+ -> Bay_Island_Clam PLAYING 303.55,69.91 hp10/10 silk21 geo41595 Hunter_v3 lock air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 303.55,66.32 hp10/10 silk21 geo41595 Hunter_v3 ok air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:48:04.827 mybqn2um810 Bay_Island_Clam PAUSED/pause 303.55,66.25 hp10/10 silk21 geo41595 Hunter_v3 lock air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 520:rj:x>306.18 1620:j:y<54 130:da 132:- 290:j 45:- 2710:j:y>69 440:rj 320:r 470:- near scan snap
+ -> Bay_Island_Clam PLAYING 314.25,7.64 hp10/10 silk21 geo41595 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 314.25,7.64 hp10/10 silk21 geo41595 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:48:22.101 p1d325a2c7fa0 Bay_Island_Clam PAUSED/pause 314.25,7.64 hp10/10 silk21 geo41595 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- safe 220:rj 390:r 4200:rc:x>352.45 590:- scan near status
+ -> Bay_Island_Clam PLAYING 353.61,7.16 hp10/10 silk21 geo41595 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 353.61,7.16 hp10/10 silk21 geo41595 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:48:26.721 p1d336d515424 Bay_Island_Clam PAUSED/pause 353.61,7.16 hp10/10 silk21 geo41595 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- 1150:~354.56 210:- 90:a 1390:- scan near status
+ -> Bay_Island_Clam PLAYING 354.13,7.16 hp10/10 silk21 geo41595 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 354.13,7.16 hp10/10 silk21 geo41595 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:48:30.333 p1d3443d7ebe8 Bay_Island_Clam PAUSED/pause 354.13,7.16 hp10/10 silk21 geo41595 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- trace 670:~355.06 150:- 790:rj:x>358.7 64:- 310:j 66:- 2780:j:y>34 50:- 370:lj 365:l 380:- scan near status
+ -> Bay_Island_Clam PLAYING 354.19,37.99 hp10/10 silk21 geo41595 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Clam PLAYING 354.19,37.99 hp10/10 silk21 geo41595 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:48:36.224 p1d35a3227c20 Bay_Island_Clam PAUSED/pause 354.19,37.99 hp10/10 silk21 geo41595 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | here=Bay_Island_Clam menu 80:p 560:- 2150:~341.50 420:- scan near status

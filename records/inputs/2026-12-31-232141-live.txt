@@ -1,0 +1,50 @@
+2026-12-31 23:21:41 START 1.1.33502 live
+23:21:59.585 mybppj16470 Pre_Menu_Intro   | 80:z 420:-
+ -> Pre_Menu_Intro
+23:22:13.158 mybpptj3171 Menu_Title MAIN_MENU _UIManager/UICanvas/MainMenuScreen/MainMenuButtons/StartGameButton | 80:z 1680:- snap
+ -> Menu_Title MAIN_MENU _UIManager/UICanvas/SaveProfileScreen/Content/SaveSlots/SlotOne
+23:22:20.394 mybppz2o724 Menu_Title MAIN_MENU _UIManager/UICanvas/SaveProfileScreen/Content/SaveSlots/SlotOne | 85:z 12000:-:scene 2600:- here=Bay_Island_Tavern_Interior journal fish 130:j 1620:- 230:eU 720:eL 1230:l:scene 1600:- scan map room snap
+23:22:38.411 mybpqcz0367 Bay_Island_Tavern_Interior PLAYING 31.09,7.10 hp10/10 silk21 geo41880 Hunter_v3 lock air<  | journal fish 110:j 1520:- 205:eU 900:eL 1150:l:scene 1150:- scan map room snap
+ -> Bay_Island_Tavern PLAYING 289.20,12.17 hp10/10 silk21 geo41880 Hunter_v3 ok g<
+23:22:47.597 mybpqk49739 Bay_Island_Tavern PLAYING 289.20,12.17 hp10/10 silk21 geo41880 Hunter_v3 ok g<  | 2000:^244,13 780:- 90:u 610:- scan snap
+ -> Bay_Island_Tavern PLAYING 247.53,6.85 hp10/10 silk21 geo41880 Hunter_v3 lock g<
+23:22:57.215 mybpqrjh161 Bay_Island_Tavern PLAYING 247.86,6.56 hp10/10 silk21 geo41880 Hunter_v3 lock g<  | snap
+ -> Bay_Island_Tavern PLAYING 247.86,6.56 hp10/10 silk21 geo41880 Hunter_v3 lock g<
+23:23:03.326 mybpqw9o15 Bay_Island_Tavern PLAYING 247.86,6.35 hp10/10 silk21 geo41880 Hunter_v3 lock g<  | 65:z 144:- 65:z 144:- 65:z 144:- 65:z 144:- 450:- snap
+ -> Bay_Island_Tavern PLAYING 247.86,6.27 hp10/10 silk21 geo41880 Hunter_v3 lock g<
+23:23:08.083 mybpqzx2609 Bay_Island_Tavern PLAYING 247.86,6.81 hp10/10 silk21 geo41880 Hunter_v3 lock g<  | 65:z 144:- 720:- snap
+ -> Bay_Island_Tavern PLAYING 247.86,6.57 hp10/10 silk21 geo41880 Hunter_v3 lock g<
+23:23:12.484 mybpr3ci823 Bay_Island_Tavern PLAYING 247.86,6.88 hp10/10 silk21 geo41880 Hunter_v3 lock g<  | 65:z 144:- 65:z 144:- 65:z 144:- 700:- read=boatbugtargetscene
+ -> Bay_Island_Tavern PLAYING 247.86,7.36 hp10/10 silk21 geo41880 Hunter_v3 lock g<
+23:23:23.079 mybprbhg940 Bay_01 PLAYING 153.25,9.58 hp10/10 silk21 geo41880 Hunter_v3 ok g<  | scan room read=simplekey,DiscoveredLocation snap
+ -> Bay_01 PLAYING 153.25,9.58 hp10/10 silk21 geo41880 Hunter_v3 ok g<
+23:23:26.817 mybpree6681 Bay_01 PLAYING 153.25,9.58 hp10/10 silk21 geo41880 Hunter_v3 ok g<  | 65:u 144:- 950:- 65:z 144:- 65:z 144:- 65:z 144:- 530:- snap
+ -> Bay_01 PLAYING 153.25,9.58 hp10/10 silk21 geo41880 Hunter_v3 lock g<
+23:23:32.226 mybprijn220 Bay_01 PLAYING 153.25,9.58 hp10/10 silk21 geo41880 Hunter_v3 lock g<  | 65:d 144:- 65:z 144:- 630:- snap
+ -> Bay_01 PLAYING 153.25,9.58 hp10/10 silk21 geo41880 Hunter_v3 lock g<
+23:23:36.701 mybprm1p357 Bay_01 PLAYING 153.25,9.58 hp10/10 silk21 geo41880 Hunter_v3 lock g<  | 65:z 144:- 1280:- 65:z 144:- 65:z 144:- 65:z 144:- 65:z 144:- 420:- read=boatbugtargetscene snap
+ -> Bay_01 PLAYING 153.25,9.58 hp10/10 silk21 geo41850 Hunter_v3 lock g<
+23:23:45.110 mybprshd728 Bay_01 PLAYING 153.25,9.58 hp10/10 silk21 geo41850 Hunter_v3 lock g<  | scan map room snap
+ -> Bay_01 PLAYING 153.25,9.58 hp10/10 silk21 geo41850 Hunter_v3 lock g<
+23:23:55.787 mybps0pa298 Bay_Island_Clam PLAYING 290.26,6.32 hp10/10 silk21 geo41850 Hunter_v3 ok g>  | scan map room snap
+ -> Bay_Island_Clam PLAYING 290.26,6.32 hp10/10 silk21 geo41850 Hunter_v3 ok g>
+23:24:06.617 mybps92e925 Bay_Island_Clam PLAYING 290.26,7.06 hp10/10 silk21 geo41850 Hunter_v3 ok g>  | 2440:^301,72.1 710:^312,72 890:- room snap
+ -> Bay_Island_Clam PLAYING 311.90,70.57 hp10/10 silk21 geo41850 Hunter_v3 ok g>
+23:24:21.312 mybpskf1465 Bay_Island_Clam PLAYING 311.90,70.57 hp10/10 silk21 geo41850 Hunter_v3 ok g>  | 620:^295.8,74 730:^295.8,91 410:^301.4,91 540:*de 400:- room journal snap
+ -> Bay_Island_Clam PLAYING 299.80,83.23 hp9/10 silk21 geo41832 Hunter_v3 ok air>
+23:24:33.504 mybpstuh486 Bay_Island_Clam PLAYING 299.80,6.35 hp9/10 silk21 geo41832 Hunter_v3 ok g>  | 580:b 420:- 2370:^301,72.2 770:^312,72 880:- read=SuperDash,silksoar,superjump room
+ -> Bay_Island_Clam PLAYING 311.99,70.57 hp10/10 silk12 geo41832 Hunter_v3 ok g<
+23:24:42.484 mybpt0p2959 Bay_Island_Clam PLAYING 311.99,70.57 hp10/10 silk12 geo41832 Hunter_v3 ok g<  | 800:^294,73 1660:^294,112 850:^311,112 970:- room snap
+ -> Bay_Island_Clam PLAYING 311.13,109.30 hp8/10 silk12 geo41809 Hunter_v3 ok air< hazard
+23:24:55.173 mybptaj3360 Bay_Island_Clam PLAYING 310.66,70.57 hp8/10 silk12 geo41809 Hunter_v3 ok g>  | 700:b 380:- 185:lj 790:^294.5,74.5 290:j 2410:^294.5,149.5 590:^286.2,149.5 950:- room snap
+ -> Bay_Island_Clam PLAYING 294.27,82.55 hp10/10 silk4 geo41809 Hunter_v3 ok air<
+23:25:18.599 mybptsnd673 Bay_Island_Clam PLAYING 293.97,5.21 hp0/10 silk0 geo20904 Hunter_v3 lock air> dead  | 65:p 144:- 440:- snap
+ -> Bay_Island_Clam EXITING_LEVEL 293.97,5.21 hp0/10 silk0 geo20904 Hunter_v3 lock air> dead trans
+23:25:24.130 mybptwvo93 Bay_Island_Clam PLAYING 290.26,8.28 hp10/10 silk6 geo20904 Hunter_v3 lock air<  | room read=shade,cocoon,death,deathScene,shadeScene,silkgrave snap
+ -> Bay_Island_Clam PLAYING 290.26,8.28 hp10/10 silk6 geo20904 Hunter_v3 lock air<
+23:25:29.844 mybpu19f612 Bay_Island_Clam PLAYING 290.26,7.02 hp10/10 silk12 geo20904 Hunter_v3 lock air<  | 65:j 144:- 1330:- scan room
+ -> Bay_Island_Clam PLAYING 290.26,6.86 hp10/10 silk12 geo20904 Hunter_v3 ok g<
+23:25:35.951 mybpu61a40 Bay_Island_Clam PLAYING 290.26,7.58 hp10/10 silk12 geo20904 Hunter_v3 ok g<  | 270:rj 120:rc 140:ra 320:r 560:*r 310:- 90:p 340:- room scan snap
+ -> Bay_Island_Clam PAUSED/pause 307.76,7.39 hp10/10 silk21 geo41809 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+23:25:53.526 mybpujl6540 Bay_Island_Clam PAUSED/pause 307.76,7.39 hp10/10 silk21 geo41809 Hunter_v3 lock g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | 65:d 144:- 65:d 144:- 65:z 144:- 500:- 65:u 144:- 65:z 144:- 6200:-
+ -> Menu_Title MAIN_MENU _UIManager/UICanvas/MainMenuScreen/MainMenuButtons/StartGameButton

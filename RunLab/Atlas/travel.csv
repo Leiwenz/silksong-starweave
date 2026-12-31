@@ -1,0 +1,34 @@
+system,label,room,id,name,x,y,active,parent
+bellway,Bonetown,Bellway_01,841,door_fastTravelExit,73.2,8.85,True,_Transition Gates
+bellway,Docks,Bellway_02,823,door_fastTravelExit,81.78,17.11,True,_Transition Gates
+bellway,BoneforestEast,Bellway_03,1867,door_fastTravelExit,70.78,8.9,True,
+bellway,Greymoor,Bellway_04,1220,door_fastTravelExit,70.98,8.88,True,
+bellway,Belltown,Belltown_basement,1225,door_fastTravelExit,27.59,95.75,True,
+bellway,CoralTower,Bellway_08,775,door_fastTravelExit,93.168,12.64,True,
+bellway,City,Bellway_City,1809,door_fastTravelExit,41.29,10.64,True,
+bellway,Peak,Slab_06,1231,door_fastTravelExit,44.65,5.9,True,Bellway_pieces
+bellway,Shellwood,Shellwood_19,1068,door_fastTravelExit,58.54,6.3,True,
+bellway,Bone,Bone_05,1617,door_fastTravelExit,104.66,5.85,True,
+bellway,Shadow,Bellway_Shadow,917,door_fastTravelExit,53.014,22.458,True,Group
+bellway,Aqueduct,Bellway_Aqueduct,1141,door_fastTravelExit,53.014,22.458,True,Group
+tube,Hub,Tube_Hub,2754,door_tubeEnter,75.95,39.18,True,City Travel Tube
+tube,Song,Song_01b,1159,door_tubeEnter,48.01,4.238,True,City Travel Tube
+tube,Under,Under_22,278,door_tubeEnter,66.209,4.25,True,City Travel Tube
+tube,CityBellway,Bellway_City,1687,door_tubeEnter,81.66,11.28,True,City Travel Tube
+tube,Hang,Hang_06b,583,door_tubeEnter,31.501,4.27,True,new_scene/City Travel Tube
+tube,Enclave,Song_Enclave_Tube,515,door_tubeEnter,16.077,6.24,True,City Travel Tube
+tube,Arborium,Arborium_Tube,284,door_tubeEnter,16.077,6.24,True,City Travel Tube
+sub,Bay,Bay_01,4522,door_fastTravelExit,48.47,11.78,True,Ocean Parent/submersible_outer
+sub,Twins,Bay_Island_Twins,5060,door_fastTravelExit,141.15,10.28,True,Ocean Parent/submersible_outer
+sub,Tavern,Bay_Island_Tavern,685,door_fastTravelExit,245.66,10.28,True,Ocean Parent/submersible_outer
+sub,Clam,Bay_Island_Clam,4162,door_fastTravelExit,287.096,10.28,True,Ocean Parent/submersible_outer
+sub,Long,Bay_Island_Test,5110,door_fastTravelExit,248.121,10.28,True,Ocean Parent/submersible_outer
+sub,PirateCove,Bay_Fort_01,1092,door_fastTravelExit,332.792,10.28,True,Ocean Parent/submersible_outer
+sub,BlueIsland,Bay_Island,9575,door_fastTravelExit,201.096,10.28,True,Ocean Parent/submersible_outer
+sub,BlueIslandBasement,Bay_Island_Basement_03,4253,door_fastTravelExit,42.92,16.917,True,submersible_drop_sequence/sway_parent/submersible parent/submersible_outer
+sub,Mansion,Bay_Mansion,3291,door_fastTravelExit,308.096,10.28,True,Ocean Parent/submersible_outer
+sub,KelpCaves,Bay_Cave_01,827,door_fastTravelExit,20.715,33.471,True,Group/submersible_outer
+sub,Armada,Bay_Armada,1758,door_fastTravelExit,62.096,10.28,True,Ocean Parent fast flow/submersible_outer
+sub,Pillars,Bay_Island_Pillars,2977,door_fastTravelExit,91.8,10.88,True,Ocean Parent/submersible_outer
+sub,TreasureIsland,Bay_Treasure_Island,1257,door_fastTravelExit,217.31,9.57,False,Scene States/Storm/Ocean Parent/submersible_outer
+sub,TreasureIsland,Bay_Treasure_Island,1258,door_fastTravelExit,268.99,58.18,False,Scene States/Sink/Ocean Parent Return/submersible_outer

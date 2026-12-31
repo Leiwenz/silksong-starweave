@@ -1,0 +1,17 @@
+{
+  "version": "1.1.33502",
+  "missing": 98,
+  "remaining": 746,
+  "linkedCounts": 137,
+  "sceneBundles": 662,
+  "journalRooms": 206,
+  "points": 2072,
+  "paths": 41,
+  "transitions": 94,
+  "benchCandidates": 201,
+  "fishingRooms": 152,
+  "sameRooms": 69,
+  "reelbugs": 60,
+  "stops": 25,
+  "querySmokeTests": 9
+}

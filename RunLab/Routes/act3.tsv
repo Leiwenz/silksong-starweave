@@ -1,0 +1,83 @@
+section	seq	scene	exit	target	entry	x	y	initial	door	advice
+T1.keys	1	Belltown	door1	Belltown_basement	left1	84.63	6.65	1	1	去钟心镇地下
+T1.keys	2	Belltown_basement	bot1	Belltown_basement_03	top1	81.0	92.0	1	0	下到钟道下方
+T1.keys	3	Belltown_basement_03	top1	Belltown_basement	bot1	136.0	150.5	1	0	找 Bell Hermit 交谈，拿 Hermit's Soul，向上返回
+T1.keys	4	Belltown_basement	left1	Belltown	door1	44.53	116.0	1	0	回镇
+T2.setter	1	Bonetown	bot1	Tut_03	top1	54.0	3.0	1	0	找 Chapel Maid 交谈拿 Maiden's Soul，再从教堂下到旧战场
+T2.setter	2	Tut_03	right1	Tut_01	left1	122.5	4.0	1	0	经下层往右去苔穴
+T2.setter	3	Tut_01	right2	Tut_01b	left2	80.5	38.0	1	0	落到中下层 y38
+T2.setter	4	Tut_01b	right1	Weave_04	left1	150.5	63.0	1	0	弹奏织忆弦针开织巢
+T2.setter	5	Weave_04	right2	Weave_02	left2	90.5	94.0	1	0	进织巢中枢
+T2.setter	6	Weave_02	left3	Weave_11	right1	-0.5	128.0	1	0	找左侧隐藏入口。右侧 right3 进 Weave_10 可给 Eva 看槽位
+T2.setter	7	Weave_11	top1	Weave_14	bot1	96.0	32.5	1	0	带走丝轴碎片，往上
+T2.setter	8	Weave_14	bot1	Weave_11	top1	42.0	-0.5	1	0	右侧约 x66.53、y6.72 拿 Snare Setter，原路返回
+T3.seeker	1	Shadow_19	right2	Shadow_24	left1	45.5	88.0	1	0	按地面环刃提示往东北洞口
+T3.seeker	2	Shadow_24	left1	Shadow_19	right2	95.5	21.0	1	0	与沙克拉合奏，确认 Trail's End 完成交付及拿 Throwing Ring
+T3.seeker	3	Shadow_19	left1	Shadow_12	right1	-0.5	61.0	1	0	向西去腐汁泽聚落
+T3.seeker	4	Shadow_12	left1	Shadow_18	right1	-0.5	17.0	1	0	进入 Groal 所在区域
+T3.seeker	5	Shadow_18	door1	Shadow_Bilehaven_Room	left1	33.31	14.72	1	1	打败 Groal the Great 后进小室
+T3.seeker	6	Shadow_Bilehaven_Room	left1	Shadow_18	door1	7.0	8.0	1	0	搜蜗牛萨满遗体拿 Seeker's Soul，下一站找圣歌盟地 Caretaker
+T4.snare	1	Cradle_03	variable	Cinematic_Ending_C						打倒苍白之母，末尾选弹琴而非普通 Bind。走完结尾再正常继续该档
+T5.escape	1	Song_Tower_Destroyed	bot1	Cog_09_Destroyed	top1	41.5	86.5	1	0	强制猎人纹章、暂卸工具，先向下离开摇篮
+T5.escape	2	Cog_09_Destroyed	right1	Cog_10_Destroyed	left1	72.5	31.0	1	0	往右
+T5.escape	3	Cog_10_Destroyed	bot1	Song_25	top2	6.5	0.0	1	0	低配连战优先规避和回血，下行
+T5.escape	4	Song_25	right1	Song_Enclave	left1	252.5	7.0	1	0	返圣歌盟地椅子检查并重新装备工具、纹章
+T6.eater	1	Bellway_City	variable	Bellway_Centipede_Arena						呼唤钟兽，在噬钟者出现的同一站下洞。打完学兽灵呼唤，无需坐车
+T7.chapel	1	Tut_03	door2	Tut_04	left1	10.01	16.86	0	1	从旧战场进入内殿，向蜗牛萨满接 The Dark Below
+T8.descend	1	Room_Forge	left1	Dock_04	right1	-0.5	8.0	1	0	先和锻造之女旁的 Ballow 交谈。若暂不在看 Dock_10 桑拿间
+T8.descend	2	Dock_04	right3	Dock_10	left1	28.18	11.0	1	0	沿竖井下降到最低右口
+T8.descend	3	Dock_10	right1	Dock_15	left1	34.5	31.0	1	0	经过桑拿间
+T8.descend	4	Dock_15	right3	Dock_11	left1	29.5	9.0	1	0	进入低层右侧通道
+T8.descend	5	Dock_11	right1	Dock_12	left1	147.5	66.0	1	0	走到潜钟
+T8.descend	6	Dock_12	door1	Room_Diving_Bell	left1	30.35	27.74	0	1	在右上打开的通道找 Ballow 再谈，拿 Diving Bell Key，再进潜钟
+T8.descend	7	Room_Diving_Bell	variable	Room_Diving_Bell_Abyss						启动剧情下潜
+T8.descend	8	Room_Diving_Bell_Abyss	left1	Abyss_03	door1	21.5	8.0	1	0	出舱进入深渊
+T9.void	1	Abyss_03	left1	Abyss_02	right1	-0.5	6.0	1	0	从较低一层向左
+T9.void	2	Abyss_02	left1	Abyss_02b	right1	-0.5	11.0	1	0	横穿走廊
+T9.void	3	Abyss_02b	left2	Abyss_01	right2	-0.5	15.0	1	0	过尖刺区，向左
+T9.void	4	Abyss_01	right4	Abyss_07	left1	50.5	31.0	1	0	竖井至 y31 往右
+T9.void	5	Abyss_07	right1	Abyss_12	left1	130.5	9.0	1	0	越过崩塌走廊
+T9.void	6	Abyss_12	right2	Abyss_05	left2	33.5	9.0	1	0	湖边最后椅子，补齐资源
+T10.soar	1	Abyss_05	right1	Abyss_08	left1	178.0	94.0	1	0	过虚空触手湖，弹琴开织巢
+T10.soar	2	Abyss_08	left1	Abyss_05	right1	4.0	94.0	1	0	取 Silk Soar，一起取 Farsight（157.55,90.54）并制作后方便核完成度
+T10.soar	3	Abyss_05	left2	Abyss_12	right2	10.0	9.0	1	0	回湖畔椅子
+T10.soar	4	Abyss_12	left1	Abyss_07	right1	-0.5	9.0	1	0	往左
+T10.soar	5	Abyss_07	left1	Abyss_01	right4	-0.5	9.0	1	0	往左回大井
+T10.soar	6	Abyss_01	right2	Abyss_02b	left2	50.5	150.0	1	0	用纵丝飞升上到 y150 往右
+T10.soar	7	Abyss_02b	right1	Abyss_02	left1	228.5	17.0	1	0	初次顶口可能从另一侧封死，继续往右
+T10.soar	8	Abyss_02	right1	Abyss_03	left1	192.5	23.0	1	0	返着陆室
+T10.soar	9	Abyss_03	left2	Abyss_13	right1	-0.5	73.0	1	0	纵丝飞升到 y73，破高墙改走左上
+T10.soar	10	Abyss_13	top1	Abyss_09	bot1	21.0	36.5	1	0	西行到上方逃脱入口
+T10.soar	11	Abyss_09	top1	Dock_06_Church	bot1	30.0	1023.5	1	0	连续攀升逃出虚空。此房约千单位高，不把顶部坐标当单跳目标
+T10.soar	12	Dock_06_Church	right1	Dock_04	left1	74.5	24.0	1	0	从教堂出，回骸底镇旧教堂内室 Tut_04 学 Elegy of the Deep
+T11.nails	1	Song_25	top2	Cog_10_Destroyed	bot1	10.0	28.5	1	0	从舞者通路近左端升到废墟
+T11.nails	2	Cog_10_Destroyed	left1	Cog_09_Destroyed	right1	-0.5	176.0	1	0	逆走早期连战区域
+T11.nails	3	Cog_09_Destroyed	top1	Song_Tower_Destroyed	bot1	17.5	117.5	1	0	向上
+T11.nails	4	Song_Tower_Destroyed	top1	Cradle_01_Destroyed	bot1	40.0	144.5	1	0	继续向上
+T11.nails	5	Cradle_01_Destroyed	top1	Cradle_03_Destroyed	bot1	45.5	89.5	1	0	往上找断臂
+T11.nails	6	Cradle_03_Destroyed	bot1	Cradle_01_Destroyed	top1	47.0	49.5	1	0	在 x49.44、y133.4 附近绑定，确认获得 Pale Nails。下行原路回去
+T12.pollen	1	Song_19_entrance	right2	Under_01	left1	75.5	7.0	1	0	从大门大厅地面进故障升降机
+T12.pollen	2	Under_01	left2	Under_27	right1	-0.5	33.0	1	0	用纵丝飞升找左侧高道。left3 也到 Under_27，按实际可达口走
+T12.pollen	3	Under_27	left1	Shellwood_22	right1	-0.5	45.0	1	0	往左进守卫区
+T12.pollen	4	Shellwood_22	door1	Shellwood_11b	right1	21.57	4.93	1	1	击败 Seth，进尼莱斯神殿
+T12.pollen	5	Shellwood_11b	variable	Shellwood_11b_Memory						弹深渊挽歌，击败 Nyleth，确认花粉之心
+T13.crust	1	Coral_28	door1	Coral_Tower_01	left1	61.45	7.74	1	1	珊瑚塔入口
+T13.crust	2	Coral_Tower_01	variable	Memory_Coral_Tower						弹深渊挽歌，挑战甲壳王 Khann，确认壳王之心
+T14.hunter	1	Bone_East_10	right1	Bone_East_18c	left1	130.5	29.0	1	0	朝圣者歇脚处上方往右，进远野深处
+T14.hunter	2	Bone_East_18c	right1	Bone_East_18	left1	80.5	12.0	1	0	先开爆石
+T14.hunter	3	Bone_East_18	top1	Bone_East_24	bot1	110.0	62.5	1	0	攀升后向东
+T14.hunter	4	Bone_East_24	right1	Bone_East_27	left1	263.5	38.0	1	0	往右
+T14.hunter	5	Bone_East_27	right1	Bone_East_25	left1	50.5	8.0	1	0	椅子补给
+T14.hunter	6	Bone_East_25	door1	Ant_Queen	left1	59.69	6.79	1	1	进女王房
+T14.hunter	7	Ant_Queen	variable	Memory_Ant_Queen						弹深渊挽歌，连战和卡梅莉塔，确认猎人之心
+T15.ritual	1	Tut_04	variable	Memory_Red						交三心，完成赤红记忆，醒来确认 Everbloom。若未做萨满纹章，从本房 right1 进 Tut_05
+T16.last	1	Dock_12	door1	Room_Diving_Bell	left1	30.35	27.74	0	1	进入修复后的潜钟
+T16.last	2	Room_Diving_Bell	variable	Room_Diving_Bell_Abyss_Fixed						确认携带 Everbloom，再次下潜
+T16.last	3	Room_Diving_Bell_Abyss_Fixed	left1	Abyss_03	door2	21.5	8.0	1	0	出舱，重复 T9.void 到 Abyss_05
+T17.final	1	Abyss_05	variable	Last_Dive						在虚空湖按原生剧情提示潜入，与第一次去织巢分开
+T17.final	2	Last_Dive	variable	Abyss_Cocoon						继续剧情过渡
+T17.final	3	Abyss_Cocoon	variable	Cinematic_Ending_E						战胜失心蕾丝，完成收尾交互，继续到原生结算再检查
+T12v.green	1	Greymoor_15b	right1	Clover_01	left1	220.5	25.0	1	0	第三幕鸦湖东侧通翠庭
+T12v.green	2	Clover_01	variable	Clover_01b						在王子旁弹深渊挽歌
+T12v.green	3	Clover_01b	right1	Clover_02c	left1	175.5	9.0	1	0	进入记忆，激活至少 12 个记忆球，沿途分支自由安排
+T12v.palace	1	Clover_04b	door1	[dynamic]	left1	116.85	76.69	1	1	记忆球够后再进。门在数据里为动态目标，通常到 Clover_10，战胜舞者后回现实取连心

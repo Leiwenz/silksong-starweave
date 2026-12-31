@@ -31,3 +31,4 @@
 仓库只收录可公开的源码、工具、说明和脱敏记录。游戏本体、反编译结果、贴图、用户存档、账号缓存和第三方皮肤均需留在本机。
 
 [本地构建与验证](docs/build.md) · [战斗检查](records/sandbox/combat-checks.txt) · [静态检查](records/sandbox/build-checks.txt)
+[下载独立版 0.3.1](https://github.com/Leiwenz/silksong-starweave/releases/tag/v0.3.1) · [路线、工具与实战输入](RunLab/README.md)

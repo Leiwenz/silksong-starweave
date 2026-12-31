@@ -1,0 +1,598 @@
+{
+  "game": "1.1.33502",
+  "aim": "生质迪娅所需卧房钥匙",
+  "required": 36,
+  "ordinaryWaterCandidates": 47,
+  "selected": 42,
+  "notes": "普通水面的场景配置，已排除熔岩池、蓝血饵限定种、杂物与测试对象。每行列出此前各行没有的种类，累计数是假定前面全部钓齐的上限。",
+  "route": [
+    {
+      "room": "Bay_Mansion",
+      "group": "Bay Mansion",
+      "title": "盐沫庄园外海",
+      "water": "岸边，y≈3.6",
+      "tip": "领工具后直接在外面试钓",
+      "waterBoxes": [
+        [
+          -2417.0,
+          -1.13,
+          2834.97,
+          3.63
+        ]
+      ],
+      "species": [
+        "Reelbug Prawn Baby",
+        "Reelbug Flit",
+        "Reelbug Cucumber"
+      ],
+      "newSpecies": [
+        "Reelbug Prawn Baby",
+        "Reelbug Flit",
+        "Reelbug Cucumber"
+      ],
+      "newNames": [
+        "03 斯奎布幼虫",
+        "04 飞鳞",
+        "07 丘贡"
+      ],
+      "totalUnique": 3
+    },
+    {
+      "room": "Bay_01",
+      "group": "Bay Town",
+      "title": "纺络湾主码头",
+      "water": "主码头右侧，x>64、y≈5",
+      "tip": "选右边海面，西侧池缺一个种类",
+      "waterBoxes": [
+        [
+          64.25,
+          0.37,
+          1500.01,
+          5.13
+        ]
+      ],
+      "species": [
+        "Reelbug Sea Slug",
+        "Reelbug Prawn Baby",
+        "Reelbug Sea Crab"
+      ],
+      "newSpecies": [
+        "Reelbug Sea Slug",
+        "Reelbug Sea Crab"
+      ],
+      "newNames": [
+        "02 黏液虫",
+        "05 海洋克里格"
+      ],
+      "totalUnique": 5
+    },
+    {
+      "room": "Bay_Island_Test",
+      "group": "Bay Reef Mid",
+      "title": "尖滩礁中段",
+      "water": "x≈292～598，y≈3.6",
+      "tip": "左、中、右三段都有相同的三种隐士类",
+      "waterBoxes": [
+        [
+          292.05,
+          -1.13,
+          597.62,
+          3.63
+        ]
+      ],
+      "species": [
+        "Reelbug Hermit Basic",
+        "Reelbug Hermit Pod",
+        "Reelbug Hermit Point"
+      ],
+      "newSpecies": [
+        "Reelbug Hermit Basic",
+        "Reelbug Hermit Pod",
+        "Reelbug Hermit Point"
+      ],
+      "newNames": [
+        "08 壳隐士",
+        "09 荚隐士",
+        "10 锥隐士"
+      ],
+      "totalUnique": 8
+    },
+    {
+      "room": "Bay_Island_Clam",
+      "group": "Bay Clam",
+      "title": "蛤咬湾岸边",
+      "water": "岸边，y≈3.6",
+      "tip": "与蚌兽和鼓风蚌同趟",
+      "waterBoxes": [
+        [
+          -2417.0,
+          -1.13,
+          2834.97,
+          3.63
+        ]
+      ],
+      "species": [
+        "Reelbug Sea Crab",
+        "Reelbug Urchin",
+        "Reelbug Red Crab"
+      ],
+      "newSpecies": [
+        "Reelbug Urchin",
+        "Reelbug Red Crab"
+      ],
+      "newNames": [
+        "06 盐海胆",
+        "11 绯红格伦迪斯"
+      ],
+      "totalUnique": 10
+    },
+    {
+      "room": "Bay_Island_Tavern",
+      "group": "Bay Tavern",
+      "title": "咸壳酒馆外海",
+      "water": "岸边，y≈3.6",
+      "tip": "上屋顶或接狩猎前钓",
+      "waterBoxes": [
+        [
+          -2417.0,
+          -1.13,
+          2834.97,
+          3.63
+        ]
+      ],
+      "species": [
+        "Reelbug Spindle",
+        "Reelbug Sea Slug",
+        "Reelbug Urchin"
+      ],
+      "newSpecies": [
+        "Reelbug Spindle"
+      ],
+      "newNames": [
+        "01 纺鳍"
+      ],
+      "totalUnique": 11
+    },
+    {
+      "room": "Bay_Cave_02",
+      "group": "Bay Kelp East",
+      "title": "溺亡海渊东部",
+      "water": "x≈60～169，y≈6.7",
+      "tip": "06、05、07、11、12 也有同组普通种类",
+      "waterBoxes": [
+        [
+          60.09,
+          1.97,
+          169.28,
+          6.73
+        ]
+      ],
+      "species": [
+        "Reelbug Seahorse",
+        "Reelbug Worm",
+        "Reelbug Kelp Jelly",
+        "Reelbug Jelly"
+      ],
+      "newSpecies": [
+        "Reelbug Seahorse",
+        "Reelbug Worm",
+        "Reelbug Kelp Jelly",
+        "Reelbug Jelly"
+      ],
+      "newNames": [
+        "15 索莎",
+        "16 莉德拉",
+        "17 劳玛",
+        "18 海凝胶"
+      ],
+      "totalUnique": 15
+    },
+    {
+      "room": "Bay_04",
+      "group": "Swamp Bilewater Low",
+      "title": "纺络湾西侧绿水",
+      "water": "x≈15～34 或 88～108，y≈3",
+      "tip": "淤秽蛆所在的两片水，另两片清水种类不同",
+      "waterBoxes": [
+        [
+          14.65,
+          -1.73,
+          33.8,
+          3.03
+        ],
+        [
+          88.42,
+          -1.73,
+          107.58,
+          3.03
+        ]
+      ],
+      "species": [
+        "Reelbug Mucklip",
+        "Reelbug Mosquito Larva",
+        "Reelbug Swamp Worm",
+        "Reelbug Goldsack"
+      ],
+      "newSpecies": [
+        "Reelbug Mucklip",
+        "Reelbug Mosquito Larva",
+        "Reelbug Swamp Worm",
+        "Reelbug Goldsack"
+      ],
+      "newNames": [
+        "50 泥唇虫",
+        "51 沼栖飞蚋幼虫",
+        "52 莫格",
+        "54 金囊虫"
+      ],
+      "totalUnique": 19
+    },
+    {
+      "room": "Shadow_13",
+      "group": "Swamp Bilewater Pens",
+      "title": "腐汁泽沼蛆房",
+      "water": "x≈0～323，y≈13.3",
+      "tip": "当前钓池只含一种可入册水生虫，钓到就走",
+      "waterBoxes": [
+        [
+          -92.78,
+          8.51,
+          323.03,
+          13.27
+        ],
+        [
+          142.46,
+          32.7,
+          350.36,
+          37.46
+        ]
+      ],
+      "species": [
+        "Reelbug Muckbaby"
+      ],
+      "newSpecies": [
+        "Reelbug Muckbaby"
+      ],
+      "newNames": [
+        "53 沼蛆幼虫"
+      ],
+      "totalUnique": 20
+    },
+    {
+      "room": "Bay_05",
+      "group": "White Lake Descent",
+      "title": "苍湖下方水池",
+      "water": "x≈4～60，y≈116.1",
+      "tip": "可从 Bay_02 上方或 Aqueduct_05 进入",
+      "waterBoxes": [
+        [
+          50.03,
+          78.83,
+          94.84,
+          83.59
+        ],
+        [
+          52.69,
+          49.68,
+          66.66,
+          54.44
+        ],
+        [
+          4.06,
+          111.36,
+          59.63,
+          116.12
+        ],
+        [
+          20.56,
+          52.54,
+          40.16,
+          57.3
+        ],
+        [
+          102.0,
+          50.17,
+          112.02,
+          54.93
+        ],
+        [
+          -0.67,
+          47.29,
+          13.3,
+          52.05
+        ]
+      ],
+      "species": [
+        "Reelbug Redwing",
+        "Reelbug White Flit",
+        "Reelbug Long Kite"
+      ],
+      "newSpecies": [
+        "Reelbug Redwing",
+        "Reelbug White Flit",
+        "Reelbug Long Kite"
+      ],
+      "newNames": [
+        "57 白翼虫",
+        "58 芙蕾",
+        "59 芙露虫"
+      ],
+      "totalUnique": 23
+    },
+    {
+      "room": "Aqueduct_05",
+      "group": "Swamp Aqueduct High",
+      "title": "腐殖渠左侧池",
+      "water": "x≈13～40，y≈4.9",
+      "tip": "要选左池，右侧白色水池与上一站物种重合",
+      "waterBoxes": [
+        [
+          12.86,
+          0.14,
+          40.3,
+          4.91
+        ]
+      ],
+      "species": [
+        "Reelbug Swamp Worm",
+        "Reelbug Goldsack",
+        "Reelbug Mosquito Spit Larva",
+        "Reelbug Gourd"
+      ],
+      "newSpecies": [
+        "Reelbug Mosquito Spit Larva",
+        "Reelbug Gourd"
+      ],
+      "newNames": [
+        "55 酸涎飞蚋幼虫",
+        "56 戈拉格"
+      ],
+      "totalUnique": 25
+    },
+    {
+      "room": "Greymoor_16",
+      "group": "Greymoor Low",
+      "title": "灰沼螨母房",
+      "water": "x≈32～90，y≈3.9",
+      "tip": "Bellway_04 西南，底层钓",
+      "waterBoxes": [
+        [
+          31.52,
+          -0.89,
+          89.75,
+          3.87
+        ]
+      ],
+      "species": [
+        "Reelbug Redleaf",
+        "Reelbug Greyrag",
+        "Reelbug Chunky",
+        "Reelbug Scuttler"
+      ],
+      "newSpecies": [
+        "Reelbug Redleaf",
+        "Reelbug Greyrag",
+        "Reelbug Chunky",
+        "Reelbug Scuttler"
+      ],
+      "newNames": [
+        "33 灰叶虫",
+        "34 破布虫",
+        "35 斯奎霸",
+        "49 疾走虫"
+      ],
+      "totalUnique": 29
+    },
+    {
+      "room": "Shellwood_02",
+      "group": "Shellwood Low",
+      "title": "壳木林下部",
+      "water": "x≈6～73，y≈2.6",
+      "tip": "与两种碎裂者同趟",
+      "waterBoxes": [
+        [
+          5.87,
+          -2.15,
+          73.26,
+          2.61
+        ]
+      ],
+      "species": [
+        "Reelbug Pondskater",
+        "Reelbug Stick Insect",
+        "Reelbug Kite",
+        "Reelbug Scuttler"
+      ],
+      "newSpecies": [
+        "Reelbug Pondskater",
+        "Reelbug Stick Insect",
+        "Reelbug Kite"
+      ],
+      "newNames": [
+        "37 滑水者幼虫",
+        "38 水生碎裂者",
+        "39 曼达拉"
+      ],
+      "totalUnique": 32
+    },
+    {
+      "room": "Weave_03",
+      "group": "Moss Weave Low",
+      "title": "阿特拉织巢",
+      "water": "x≈208～254，y≈2.2",
+      "tip": "顺路打卷球幼兽，Weave_07 也有相同两种",
+      "waterBoxes": [
+        [
+          24.85,
+          -1.35,
+          63.7,
+          3.41
+        ],
+        [
+          208.06,
+          -2.6,
+          253.71,
+          2.16
+        ],
+        [
+          113.38,
+          -4.39,
+          133.91,
+          0.37
+        ]
+      ],
+      "species": [
+        "Reelbug Dragonfly",
+        "Reelbug Servitor"
+      ],
+      "newSpecies": [
+        "Reelbug Dragonfly",
+        "Reelbug Servitor"
+      ],
+      "newNames": [
+        "24 潘德拉幼虫",
+        "40 仆从利斯"
+      ],
+      "totalUnique": 34
+    },
+    {
+      "room": "Bonegrave",
+      "group": "Bonegrave",
+      "title": "骸冢右侧",
+      "water": "x≈244～278，y≈4.0",
+      "tip": "找年迈朝圣者时顺路，Crawl_02、Tut_02 可替代",
+      "waterBoxes": [
+        [
+          243.69,
+          -0.77,
+          277.54,
+          3.99
+        ]
+      ],
+      "species": [
+        "Reelbug Moss",
+        "Reelbug Dragonfly",
+        "Reelbug Bone Worm Tiny"
+      ],
+      "newSpecies": [
+        "Reelbug Moss",
+        "Reelbug Bone Worm Tiny"
+      ],
+      "newNames": [
+        "23 苔蒲虫",
+        "25 恰斯克"
+      ],
+      "totalUnique": 36
+    },
+    {
+      "room": "Peak_06",
+      "group": "Peak Core",
+      "title": "雪灵山水池",
+      "water": "x≈2～57，y≈2.4",
+      "tip": "Peak_05e 的 Peak High 可替代",
+      "waterBoxes": [
+        [
+          2.29,
+          -2.34,
+          56.78,
+          2.42
+        ]
+      ],
+      "species": [
+        "Reelbug Iceshard",
+        "Reelbug Iceflake",
+        "Reelbug Grand Iceflake"
+      ],
+      "newSpecies": [
+        "Reelbug Iceshard",
+        "Reelbug Iceflake",
+        "Reelbug Grand Iceflake"
+      ],
+      "newNames": [
+        "46 奥卡拉卡拉",
+        "47 涅米奈特",
+        "48 巨型涅米奈特"
+      ],
+      "totalUnique": 39
+    },
+    {
+      "room": "Wisp_02",
+      "group": "Greymoor Wisp",
+      "title": "火灵竹丛",
+      "water": "x≈88～150，y≈9.7",
+      "tip": "补灰沼其他水池没有的种类",
+      "waterBoxes": [
+        [
+          88.31,
+          4.98,
+          149.51,
+          9.74
+        ]
+      ],
+      "species": [
+        "Reelbug Redleaf",
+        "Reelbug Wispcroak",
+        "Reelbug Scuttler"
+      ],
+      "newSpecies": [
+        "Reelbug Wispcroak"
+      ],
+      "newNames": [
+        "36 乌格利"
+      ],
+      "totalUnique": 40
+    },
+    {
+      "room": "Slab_03",
+      "group": "Slab",
+      "title": "罪石牢狱",
+      "water": "x≈0～28，y≈1.6",
+      "tip": "Slab_07、Slab_12 亦可",
+      "waterBoxes": [
+        [
+          -5.05,
+          -3.12,
+          27.65,
+          1.64
+        ]
+      ],
+      "species": [
+        "Reelbug Coralnut",
+        "Reelbug Scuttler"
+      ],
+      "newSpecies": [
+        "Reelbug Coralnut"
+      ],
+      "newNames": [
+        "45 硬壳海胆"
+      ],
+      "totalUnique": 41
+    },
+    {
+      "room": "Arborium_09",
+      "group": "Memorium Verdania",
+      "title": "忆廊上层水池",
+      "water": "x≈38～63，y≈77.8",
+      "tip": "先打底层大型苔藓蠕虫，再走高处入口",
+      "waterBoxes": [
+        [
+          38.26,
+          75.75,
+          63.41,
+          77.8
+        ]
+      ],
+      "species": [
+        "Reelbug Dragonfly",
+        "Reelbug Cloverleaf"
+      ],
+      "newSpecies": [
+        "Reelbug Cloverleaf"
+      ],
+      "newNames": [
+        "60 绿叶虫"
+      ],
+      "totalUnique": 42
+    }
+  ]
+}

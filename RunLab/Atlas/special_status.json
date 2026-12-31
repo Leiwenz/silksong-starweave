@@ -1,0 +1,11 @@
+{
+  "scanned": 662,
+  "total": 662,
+  "counts": {
+    "object": 253,
+    "script": 101,
+    "boat": 8
+  },
+  "failures": {},
+  "elapsed": 101.4
+}

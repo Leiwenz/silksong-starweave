@@ -1,0 +1,814 @@
+{
+ "roster": {
+  "Reelbug Spindle": {
+   "id": 1,
+   "key": "INV_NAME_RB_SPINDLE",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Sea Slug": {
+   "id": 2,
+   "key": "INV_NAME_RB_SEASLUG",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Prawn Baby": {
+   "id": 3,
+   "key": "INV_NAME_RB_PRAWNBABY",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Flit": {
+   "id": 4,
+   "key": "INV_NAME_RB_FLIT",
+   "lure": -1,
+   "tier": 2
+  },
+  "Reelbug Sea Crab": {
+   "id": 5,
+   "key": "INV_NAME_RB_SEA_CRAB",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Urchin": {
+   "id": 6,
+   "key": "INV_NAME_RB_URCHIN",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Cucumber": {
+   "id": 7,
+   "key": "INV_NAME_RB_CUCUMBER",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Hermit Basic": {
+   "id": 8,
+   "key": "INV_NAME_RB_HERMITBASIC",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Hermit Pod": {
+   "id": 9,
+   "key": "INV_NAME_RB_HERMITPOD",
+   "lure": -1,
+   "tier": 1
+  },
+  "Reelbug Hermit Point": {
+   "id": 10,
+   "key": "INV_NAME_RB_HERMITPOINT",
+   "lure": -1,
+   "tier": 1
+  },
+  "Reelbug Red Crab": {
+   "id": 11,
+   "key": "INV_NAME_RB_RED_CRAB",
+   "lure": -1,
+   "tier": 1
+  },
+  "Reelbug Blue Prawn": {
+   "id": 12,
+   "key": "INV_NAME_RB_BLUEPRAWN",
+   "lure": 2,
+   "tier": 1
+  },
+  "Reelbug Blue Tock": {
+   "id": 13,
+   "key": "INV_NAME_RB_BLUETOCK",
+   "lure": 2,
+   "tier": 2
+  },
+  "Reelbug Deep Jelly": {
+   "id": 14,
+   "key": "INV_NAME_RB_DEEPJELLY",
+   "lure": 2,
+   "tier": 2
+  },
+  "Reelbug Seahorse": {
+   "id": 15,
+   "key": "INV_NAME_RB_SEAHORSE",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Worm": {
+   "id": 16,
+   "key": "INV_NAME_RB_WORM",
+   "lure": -1,
+   "tier": 1
+  },
+  "Reelbug Kelp Jelly": {
+   "id": 17,
+   "key": "INV_NAME_RB_KELP_JELLY",
+   "lure": -1,
+   "tier": 1
+  },
+  "Reelbug Jelly": {
+   "id": 18,
+   "key": "INV_NAME_RB_JELLY",
+   "lure": -1,
+   "tier": 1
+  },
+  "Reelbug Blue Jelly": {
+   "id": 19,
+   "key": "INV_NAME_RB_BLUEJELLY",
+   "lure": 2,
+   "tier": 2
+  },
+  "Reelbug Deep Worm": {
+   "id": 20,
+   "key": "INV_NAME_RB_DEEPWORM",
+   "lure": 2,
+   "tier": 1
+  },
+  "Reelbug Grand Jelly": {
+   "id": 21,
+   "key": "INV_NAME_RB_JELLYGRAND",
+   "lure": -1,
+   "tier": 2
+  },
+  "Reelbug Deep Fly": {
+   "id": 22,
+   "key": "INV_NAME_RB_DEEPFLY",
+   "lure": -1,
+   "tier": 2
+  },
+  "Reelbug Moss": {
+   "id": 23,
+   "key": "INV_NAME_RB_MOSS",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Dragonfly": {
+   "id": 24,
+   "key": "INV_NAME_RB_DRAGONFLY",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Bone Worm Tiny": {
+   "id": 25,
+   "key": "INV_NAME_RB_BONEWORM_TINY",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Bone Basic": {
+   "id": 26,
+   "key": "INV_NAME_RB_BONEBASIC",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Bone Worm": {
+   "id": 27,
+   "key": "INV_NAME_RB_BONEWORM",
+   "lure": -1,
+   "tier": 1
+  },
+  "Reelbug Rock": {
+   "id": 28,
+   "key": "INV_NAME_RB_ROCK",
+   "lure": -1,
+   "tier": 1
+  },
+  "Reelbug Rock Glow": {
+   "id": 29,
+   "key": "INV_NAME_RB_ROCKGLOW",
+   "lure": -1,
+   "tier": 2
+  },
+  "Reelbug Tar Slug": {
+   "id": 30,
+   "key": "INV_NAME_RB_TARSLUG",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Bone Urchin": {
+   "id": 31,
+   "key": "INV_NAME_RB_BONEURCHIN",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Sail": {
+   "id": 32,
+   "key": "INV_NAME_RB_SAIL",
+   "lure": -1,
+   "tier": 2
+  },
+  "Reelbug Redleaf": {
+   "id": 33,
+   "key": "INV_NAME_RB_REDLEAF",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Greyrag": {
+   "id": 34,
+   "key": "INV_NAME_RB_GREYRAG",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Chunky": {
+   "id": 35,
+   "key": "INV_NAME_RB_CHUNKY",
+   "lure": -1,
+   "tier": 1
+  },
+  "Reelbug Wispcroak": {
+   "id": 36,
+   "key": "INV_NAME_RB_WISPCROAK",
+   "lure": -1,
+   "tier": 2
+  },
+  "Reelbug Pondskater": {
+   "id": 37,
+   "key": "INV_NAME_RB_PONDSKATER",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Stick Insect": {
+   "id": 38,
+   "key": "INV_NAME_RB_STICKINSECT",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Kite": {
+   "id": 39,
+   "key": "INV_NAME_RB_KITE",
+   "lure": -1,
+   "tier": 1
+  },
+  "Reelbug Servitor": {
+   "id": 40,
+   "key": "INV_NAME_RB_SERVITOR",
+   "lure": -1,
+   "tier": 2
+  },
+  "Reelbug Gold Spindle": {
+   "id": 41,
+   "key": "INV_NAME_RB_GOLDSPINDLE",
+   "lure": -1,
+   "tier": 1
+  },
+  "Reelbug Angel": {
+   "id": 42,
+   "key": "INV_NAME_RB_ANGEL",
+   "lure": -1,
+   "tier": 2
+  },
+  "Reelbug Cauldron Bug": {
+   "id": 43,
+   "key": "INV_NAME_RB_CAULDRONBUG",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Shardswimmer": {
+   "id": 44,
+   "key": "INV_NAME_RB_SHARDSWIMMER",
+   "lure": -1,
+   "tier": 1
+  },
+  "Reelbug Coralnut": {
+   "id": 45,
+   "key": "INV_NAME_RB_CORALNUT",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Iceshard": {
+   "id": 46,
+   "key": "INV_NAME_RB_ICESHARD",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Iceflake": {
+   "id": 47,
+   "key": "INV_NAME_RB_ICEFLAKE",
+   "lure": -1,
+   "tier": 1
+  },
+  "Reelbug Grand Iceflake": {
+   "id": 48,
+   "key": "INV_NAME_RB_ICEFLAKEGRAND",
+   "lure": -1,
+   "tier": 2
+  },
+  "Reelbug Scuttler": {
+   "id": 49,
+   "key": "INV_NAME_RB_SCUTTLER",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Mucklip": {
+   "id": 50,
+   "key": "INV_NAME_RB_MUCKLIP",
+   "lure": -1,
+   "tier": 1
+  },
+  "Reelbug Mosquito Larva": {
+   "id": 51,
+   "key": "INV_NAME_RB_MOSQUITO",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Swamp Worm": {
+   "id": 52,
+   "key": "INV_NAME_RB_SWAMPWORM",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Muckbaby": {
+   "id": 53,
+   "key": "INV_NAME_RB_MUCKBABY",
+   "lure": -1,
+   "tier": 1
+  },
+  "Reelbug Goldsack": {
+   "id": 54,
+   "key": "INV_NAME_RB_GOLDSACK",
+   "lure": -1,
+   "tier": 2
+  },
+  "Reelbug Mosquito Spit Larva": {
+   "id": 55,
+   "key": "INV_NAME_RB_MOSQUITO_SPIT",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug Gourd": {
+   "id": 56,
+   "key": "INV_NAME_RB_GOURD",
+   "lure": -1,
+   "tier": 1
+  },
+  "Reelbug Redwing": {
+   "id": 57,
+   "key": "INV_NAME_RB_REDWING",
+   "lure": -1,
+   "tier": 0
+  },
+  "Reelbug White Flit": {
+   "id": 58,
+   "key": "INV_NAME_RB_WHITEFLIT",
+   "lure": -1,
+   "tier": 1
+  },
+  "Reelbug Long Kite": {
+   "id": 59,
+   "key": "INV_NAME_RB_LONGKITE",
+   "lure": -1,
+   "tier": 2
+  },
+  "Reelbug Cloverleaf": {
+   "id": 60,
+   "key": "INV_NAME_RB_CLOVERLEAF",
+   "lure": -1,
+   "tier": 1
+  }
+ },
+ "groups": {
+  "Peak High": {
+   "Reelbug Grand Iceflake": 0.25,
+   "Reelbug Iceflake": 1.0,
+   "Reelbug Iceshard": 0.3
+  },
+  "Lava Cauldron Core": {
+   "Reelbug Shardswimmer": 1.0,
+   "Reelbug Cauldron Bug": 1.0
+  },
+  "Moss": {
+   "Reelbug Bone Worm Tiny": 0.3,
+   "Reelbug Moss": 0.6,
+   "Reelbug Dragonfly": 1.0
+  },
+  "Lava Fields Left": {
+   "Reelbug Bone Worm Tiny": 0.4,
+   "Reelbug Bone Urchin": 0.5,
+   "Reelbug Tar Slug": 0.2,
+   "Reelbug Rock": 0.5
+  },
+  "Peak Core": {
+   "Reelbug Grand Iceflake": 1.0,
+   "Reelbug Iceflake": 0.5,
+   "Reelbug Iceshard": 0.5
+  },
+  "Greymoor Craw Room": {
+   "Reelbug Greyrag": 0.5,
+   "Reelbug Chunky": 1.0
+  },
+  "Bay Twins": {
+   "Reelbug Sea Slug": 0.8,
+   "Reelbug Prawn Baby": 0.8,
+   "Reelbug Spindle": 1.0
+  },
+  "Swamp Sinners Low": {
+   "Reelbug Mucklip": 1.0,
+   "Reelbug Swamp Worm": 0.6,
+   "Reelbug Scuttler": 0.2
+  },
+  "Bay Town": {
+   "Reelbug Sea Slug": 1.0,
+   "Reelbug Prawn Baby": 1.0,
+   "Reelbug Sea Crab": 0.5
+  },
+  "Citadel Towers High": {
+   "Reelbug Gold Spindle": 1.0,
+   "Reelbug Angel": 0.8
+  },
+  "Lava": {
+   "Reelbug Bone Basic": 1.0,
+   "Reelbug Bone Worm": 1.0,
+   "Reelbug Bone Worm Tiny": 1.0,
+   "Reelbug Bone Urchin": 1.0,
+   "Reelbug Tar Slug": 1.0,
+   "Reelbug Rock": 1.0,
+   "Reelbug Rock Glow": 1.0
+  },
+  "Swamp Aqueduct High": {
+   "Reelbug Mosquito Spit Larva": 1.0,
+   "Reelbug Swamp Worm": 0.3,
+   "Reelbug Gourd": 0.6,
+   "Reelbug Goldsack": 0.1
+  },
+  "Swamp Bilewater Low": {
+   "Reelbug Mosquito Larva": 1.0,
+   "Reelbug Mucklip": 0.3,
+   "Reelbug Swamp Worm": 0.5,
+   "Reelbug Goldsack": 0.05
+  },
+  "Lava Dock Mid": {
+   "Reelbug Tar Slug": 1.0,
+   "Reelbug Rock": 0.8,
+   "Reelbug Rock Glow": 0.5
+  },
+  "Shellwood": {
+   "Reelbug Scuttler": 0.3,
+   "Reelbug Stick Insect": 1.0,
+   "Reelbug Pondskater": 1.0,
+   "Reelbug Kite": 1.0,
+   "Reelbug Redleaf": 0.2
+  },
+  "Bay Kelp Entrance": {
+   "Reelbug Seahorse": 1.0,
+   "Reelbug Worm": 1.0,
+   "Reelbug Sea Slug": 1.0,
+   "Reelbug Kelp Jelly": 0.2,
+   "Reelbug Blue Jelly": 0.5,
+   "Reelbug Deep Worm": 0.3
+  },
+  "Bay Reef Mid": {
+   "Reelbug Hermit Basic": 0.8,
+   "Reelbug Hermit Point": 0.8,
+   "Reelbug Hermit Pod": 0.5
+  },
+  "Bay Pillars": {
+   "Reelbug Spindle": 1.0,
+   "Reelbug Cucumber": 1.0,
+   "Reelbug Red Crab": 1.0
+  },
+  "Bay Treasure Island": {
+   "Reelbug Blue Prawn": 0.5,
+   "Reelbug Red Crab": 0.5,
+   "Reelbug Flit": 0.1
+  },
+  "Shellwood Under": {
+   "Reelbug Scuttler": 0.5,
+   "Reelbug Stick Insect": 1.0,
+   "Reelbug Pondskater": 1.0
+  },
+  "Moss Crawl": {
+   "Reelbug Bone Worm Tiny": 0.8,
+   "Reelbug Moss": 0.6,
+   "Reelbug Dragonfly": 0.3
+  },
+  "White Lake Descent": {
+   "Reelbug White Flit": 0.5,
+   "Reelbug Redwing": 1.0,
+   "Reelbug Long Kite": 0.8
+  },
+  "Lava Marrow Right": {
+   "Reelbug Bone Basic": 0.4,
+   "Reelbug Bone Worm": 0.8,
+   "Reelbug Bone Worm Tiny": 0.8,
+   "Reelbug Rock": 0.3
+  },
+  "Shakra Master Cave Outer": {
+   "Reelbug Long Kite": 0.6,
+   "Reelbug Redwing": 0.6
+  },
+  "Swamp Aqueduct Low": {
+   "Reelbug Mosquito Spit Larva": 0.8,
+   "Reelbug Swamp Worm": 0.3,
+   "Reelbug Gourd": 0.5,
+   "Reelbug Goldsack": 0.2
+  },
+  "Lava Dock High": {
+   "Reelbug Tar Slug": 0.8,
+   "Reelbug Bone Basic": 0.3,
+   "Reelbug Bone Worm": 0.3,
+   "Reelbug Rock": 0.5
+  },
+  "Greymoor": {
+   "Reelbug Redleaf": 1.0,
+   "Reelbug Scuttler": 1.0,
+   "Reelbug Wispcroak": 1.0,
+   "Reelbug Kite": 1.0,
+   "Reelbug Greyrag": 1.0,
+   "Reelbug Chunky": 1.0
+  },
+  "Swamp Bilewater Pens Outer": {
+   "Reelbug Mosquito Larva": 0.3,
+   "Reelbug Swamp Worm": 0.5,
+   "Reelbug Muckbaby": 0.6
+  },
+  "White Lake": {
+   "Reelbug White Flit": 1.0,
+   "Reelbug Redwing": 0.5,
+   "Reelbug Long Kite": 0.5
+  },
+  "Bay Fort Inside": {
+   "Reelbug Sea Slug": 0.5,
+   "Reelbug Prawn Baby": 1.0
+  },
+  "Bay Blue Island Left": {
+   "Reelbug Blue Prawn": 1.0,
+   "Reelbug Blue Tock": 0.6,
+   "Reelbug Deep Jelly": 0.4
+  },
+  "Verdania": {
+   "Reelbug Cloverleaf": 1.0,
+   "Reelbug Dragonfly": 0.8
+  },
+  "Bay Blue Island Basement": {
+   "Reelbug Blue Prawn": 0.5,
+   "Reelbug Blue Tock": 0.25,
+   "Reelbug Deep Jelly": 0.15
+  },
+  "Bay Kelp Upper": {
+   "Reelbug Seahorse": 1.0,
+   "Reelbug Worm": 1.0,
+   "Reelbug Jelly": 1.0,
+   "Reelbug Kelp Jelly": 0.4,
+   "Reelbug Blue Jelly": 0.5,
+   "Reelbug Deep Worm": 0.3
+  },
+  "Lava Marrow Left": {
+   "Reelbug Bone Basic": 0.8,
+   "Reelbug Bone Worm": 0.5,
+   "Reelbug Bone Worm Tiny": 0.4,
+   "Reelbug Rock": 0.1
+  },
+  "Bay Kelp Deep": {
+   "Reelbug Deep Fly": 0.8,
+   "Reelbug Grand Jelly": 0.5,
+   "Reelbug Deep Worm": 0.3
+  },
+  "Memorium Shellwood": {
+   "Reelbug Stick Insect": 0.5,
+   "Reelbug Pondskater": 0.8,
+   "Reelbug Scuttler": 0.4
+  },
+  "Swamp Bilewater Weavehome Salt": {
+   "Reelbug Sea Slug": 0.5,
+   "Reelbug Prawn Baby": 0.5,
+   "Reelbug Servitor": 0.8
+  },
+  "Sprintmaster Cave": {
+   "Reelbug Redwing": 0.5,
+   "Reelbug Sail": 1.0
+  },
+  "Bay Mansion": {
+   "Reelbug Flit": 1.0,
+   "Reelbug Cucumber": 1.0,
+   "Reelbug Blue Prawn": 0.15,
+   "Reelbug Prawn Baby": 1.0
+  },
+  "Lava Marrow Weave": {
+   "Reelbug Bone Worm": 0.3,
+   "Reelbug Bone Worm Tiny": 0.3,
+   "Reelbug Rock": 0.5,
+   "Reelbug Rock Glow": 0.1
+  },
+  "Lava Cauldron": {
+   "Reelbug Shardswimmer": 0.5,
+   "Reelbug Cauldron Bug": 0.5
+  },
+  "Bay Kelp East": {
+   "Reelbug Seahorse": 1.0,
+   "Reelbug Jelly": 0.8,
+   "Reelbug Worm": 1.0,
+   "Reelbug Kelp Jelly": 1.0,
+   "Reelbug Blue Jelly": 1.0,
+   "Reelbug Deep Worm": 0.5
+  },
+  "Bay Clam": {
+   "Reelbug Urchin": 1.0,
+   "Reelbug Sea Crab": 1.0,
+   "Reelbug Red Crab": 0.5
+  },
+  "Bay Mansion Basement": {
+   "Reelbug Blue Prawn": 1.0
+  },
+  "Shellwood Low": {
+   "Reelbug Scuttler": 0.2,
+   "Reelbug Stick Insect": 0.2,
+   "Reelbug Pondskater": 1.0,
+   "Reelbug Kite": 0.5
+  },
+  "Swamp Bilewater Pens": {
+   "Reelbug Muckbaby": 1.0
+  },
+  "Peak Mid": {
+   "Reelbug Iceflake": 0.5,
+   "Reelbug Iceshard": 0.8
+  },
+  "Bay Reef Right": {
+   "Reelbug Hermit Basic": 0.4,
+   "Reelbug Hermit Point": 1.0,
+   "Reelbug Hermit Pod": 0.5
+  },
+  "Greymoor Wisp": {
+   "Reelbug Scuttler": 0.8,
+   "Reelbug Wispcroak": 1.0,
+   "Reelbug Redleaf": 0.2
+  },
+  "Citadel Towers Low": {
+   "Reelbug Gold Spindle": 1.0,
+   "Reelbug Angel": 0.3
+  },
+  "Swamp Sinners High": {
+   "Reelbug Mucklip": 0.8,
+   "Reelbug Swamp Worm": 1.0,
+   "Reelbug Scuttler": 0.1
+  },
+  "Bay Raft": {
+   "Reelbug Blue Prawn": 0.5,
+   "Reelbug Flit": 0.3
+  },
+  "Swamp Sinners Mid": {
+   "Reelbug Mucklip": 0.8,
+   "Reelbug Swamp Worm": 1.0,
+   "Reelbug Scuttler": 0.1
+  },
+  "Moss Weave": {
+   "Reelbug Bone Worm Tiny": 0.3,
+   "Reelbug Moss": 0.6,
+   "Reelbug Dragonfly": 1.0,
+   "Reelbug Scuttler": 0.5
+  },
+  "Greymoor High": {
+   "Reelbug Redleaf": 1.0,
+   "Reelbug Scuttler": 0.3,
+   "Reelbug Greyrag": 1.0
+  },
+  "Peak Low": {
+   "Reelbug Iceflake": 0.2,
+   "Reelbug Iceshard": 1.0
+  },
+  "Bay Tavern": {
+   "Reelbug Sea Slug": 1.0,
+   "Reelbug Spindle": 0.5,
+   "Reelbug Urchin": 1.0
+  },
+  "Bay Reef Left": {
+   "Reelbug Hermit Basic": 1.0,
+   "Reelbug Hermit Point": 0.4,
+   "Reelbug Hermit Pod": 0.3
+  },
+  "Lava Marrow Low": {
+   "Reelbug Bone Worm": 0.3,
+   "Reelbug Bone Worm Tiny": 0.3,
+   "Reelbug Rock": 0.5,
+   "Reelbug Rock Glow": 0.1
+  },
+  "Greymoor Low": {
+   "Reelbug Redleaf": 0.8,
+   "Reelbug Scuttler": 0.2,
+   "Reelbug Greyrag": 1.0,
+   "Reelbug Chunky": 0.1
+  },
+  "Pharloom Generic": {
+   "Reelbug Scuttler": 1.0
+  },
+  "Swamp Bilewater Weavehome": {
+   "Reelbug Mosquito Larva": 0.8,
+   "Reelbug Swamp Worm": 0.5,
+   "Reelbug Servitor": 1.0
+  },
+  "Bay Generic": {
+   "Reelbug Hermit Basic": 1.0,
+   "Reelbug Hermit Point": 1.0,
+   "Reelbug Hermit Pod": 1.0,
+   "Reelbug Prawn Baby": 1.0,
+   "Reelbug Sea Slug": 1.0,
+   "Reelbug Seahorse": 1.0,
+   "Reelbug Urchin": 1.0,
+   "Reelbug Jelly": 1.0,
+   "Reelbug Grand Jelly": 1.0,
+   "Reelbug Worm": 1.0,
+   "Reelbug Flit": 1.0
+  },
+  "Bay Kelp Lower": {
+   "Reelbug Seahorse": 1.0,
+   "Reelbug Jelly": 0.5,
+   "Reelbug Worm": 1.0,
+   "Reelbug Kelp Jelly": 0.4,
+   "Reelbug Blue Jelly": 1.0,
+   "Reelbug Deep Worm": 0.8
+  },
+  "Test Reelbug Group": {
+   "Reelbug Servitor": 1.0
+  },
+  "Bonegrave": {
+   "Reelbug Bone Worm Tiny": 0.3,
+   "Reelbug Moss": 0.5,
+   "Reelbug Dragonfly": 1.0
+  },
+  "Bay Blue Island Right": {
+   "Reelbug Blue Prawn": 0.8,
+   "Reelbug Blue Tock": 0.4,
+   "Reelbug Deep Jelly": 0.7
+  },
+  "Lava Dock Low": {
+   "Reelbug Tar Slug": 1.0,
+   "Reelbug Rock": 0.5,
+   "Reelbug Rock Glow": 1.0
+  },
+  "Lava Fields Right": {
+   "Reelbug Bone Urchin": 1.0,
+   "Reelbug Rock": 0.2,
+   "Reelbug Shardswimmer": 1.0
+  },
+  "Shellwood High": {
+   "Reelbug Stick Insect": 1.0,
+   "Reelbug Kite": 1.0,
+   "Reelbug Scuttler": 0.3
+  },
+  "Bay Open Sea": {
+   "Reelbug Flit": 1.0
+  },
+  "Lava Fields_Mid": {
+   "Reelbug Bone Urchin": 1.0,
+   "Reelbug Rock": 0.2,
+   "Reelbug Shardswimmer": 1.0
+  },
+  "Bay Blue Island": {
+   "Reelbug Blue Prawn": 0.5,
+   "Reelbug Blue Tock": 1.0,
+   "Reelbug Deep Jelly": 0.3
+  },
+  "Shakra Master Cave": {
+   "Reelbug Long Kite": 0.5,
+   "Reelbug Redwing": 0.2
+  },
+  "Swamp": {
+   "Reelbug Mosquito Larva": 1.0,
+   "Reelbug Mosquito Spit Larva": 1.0,
+   "Reelbug Muckbaby": 1.0,
+   "Reelbug Mucklip": 1.0,
+   "Reelbug Swamp Worm": 1.0,
+   "Reelbug Scuttler": 1.0,
+   "Reelbug Gourd": 1.0,
+   "Reelbug Goldsack": 1.0
+  },
+  "Peak": {
+   "Reelbug Grand Iceflake": 1.0,
+   "Reelbug Iceflake": 1.0,
+   "Reelbug Iceshard": 1.0
+  },
+  "Swamp Bilewater High": {
+   "Reelbug Mosquito Larva": 1.0,
+   "Reelbug Swamp Worm": 0.5,
+   "Reelbug Goldsack": 0.4
+  },
+  "Memorium Verdania": {
+   "Reelbug Cloverleaf": 1.0,
+   "Reelbug Dragonfly": 0.5
+  },
+  "Bay Kelp West": {
+   "Reelbug Seahorse": 1.0,
+   "Reelbug Worm": 0.5,
+   "Reelbug Jelly": 0.5,
+   "Reelbug Kelp Jelly": 1.0,
+   "Reelbug Blue Jelly": 1.0,
+   "Reelbug Deep Worm": 0.5
+  },
+  "Bay Fort": {
+   "Reelbug Prawn Baby": 1.0,
+   "Reelbug Flit": 0.6,
+   "Reelbug Sea Slug": 0.3
+  },
+  "Moss Weave Low": {
+   "Reelbug Dragonfly": 0.8,
+   "Reelbug Servitor": 1.0
+  },
+  "Greymoor Craw": {
+   "Reelbug Redleaf": 0.5,
+   "Reelbug Greyrag": 0.5,
+   "Reelbug Chunky": 1.0
+  },
+  "Slab": {
+   "Reelbug Coralnut": 1.0,
+   "Reelbug Scuttler": 0.5
+  },
+  "Bay Left": {
+   "Reelbug Sea Slug": 1.0,
+   "Reelbug Prawn Baby": 1.0
+  }
+ }
+}

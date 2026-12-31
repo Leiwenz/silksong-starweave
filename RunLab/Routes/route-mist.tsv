@@ -1,0 +1,167 @@
+section	seq	scene	exit	target	entry	x	y	initial	door	advice	ordinal
+01.start	1	Tut_01	left3	Tut_02	right2	-0.5	14.0	1	0	初始在底层，往左下，不蹭顶层通往镇子的单向近路	1
+01.start	2	Tut_02	right1	Tut_01	left2	150.5	33.0	1	0	往上绕水池，再从右上回原房	2
+01.start	3	Tut_01	right2	Tut_01b	left2	80.5	38.0	1	0	横过中下层进右侧，下口约 y38	3
+01.start	4	Tut_01b	left1	Tut_01	right1	58.0	91.0	1	0	靠基础跳和抓边回左上，先不去织巢	4
+01.start	5	Tut_01	left1	Tut_03	right1	5.5	100.0	1	0	横过上层，往左进教堂	5
+01.start	6	Tut_03	door1 firstExit	Bonetown	bot1 firstEntry	28.02	16.89	1	1	过椅子打苔藓之母，第一次从教堂门出去。若已经出过门按常规 door1	6
+01.start	7	Bonetown	right2	Bone_01	left2	315.5	9.0	1	0	向右到底走下层。首通不购物也能走，100% 线顺手查看心愿墙	7
+01.start	8	Bone_01	right2	Bone_01c	left2	130.5	9.0	1	0	绕过锁门完成试炼并开捷径。若在上层已通，可从 right1 落到同一目标	8
+01.start	9	Bone_01c	right1	Bone_02	left1	198.5	8.0	1	0	路过椅子	9
+01.start	10	Bone_02	top1	Bone_03	bot1	47.0	46.5	1	0	跳上右方链台，砍断链条绕回左上。首访跳过需要对侧压力板的右侧矿车道	10
+01.start	11	Bone_03	left2	Bone_04	right1	-0.5	77.0	1	0	向上爬到 y77，进左边制图师层。更高的钟门还在背面	11
+01.start	12	Bone_04	top1	Bone_05	bot1	30.0	31.5	1	0	走左，放下悬台，过制图师后从上方进钟兽房	12
+01.start	13	Bone_05	left1	Mosstown_01	right1	-0.5	6.0	1	0	先向左找丝之矛	13
+01.start	14	Mosstown_01	top1	Mosstown_02	bot1	30.0	30.5	1	0	竖向攀到左上	14
+01.start	15	Mosstown_02	bot1	Mosstown_01	top1	15.0	29.5	1	0	在织者像绑定丝之矛，确认已学会后原路下行。东面遗物只在需要钱时拿	15
+01.start	16	Mosstown_01	right1	Bone_05	left1	140.5	6.0	1	0	从通往钟兽房的右口返程	16
+01.start	17	Bone_05	right1	Bellshrine	left1	199.5	9.0	1	0	用丝之矛解除封锁，打钟兽并收丝心，记忆结束再向右	17
+01.start	18	Bellshrine	right1	Bone_03	left1	33.0	5.0	1	0	开髓骨洞窟钟并从右门穿出	18
+02.docks	1	Bone_03	right1	Bone_14	left1	60.5	93.0	1	0	回到纵井上层，开闸后从同高度的右口去上层桥	19
+02.docks	2	Bone_14	right1	Bone_07	left1	135.5	22.0	1	0	可回收散落念珠	20
+02.docks	3	Bone_07	right2	Bone_08	left3	92.5	5.0	1	0	下劈翻过骨刺，下路近工艺金属。上路 right1 也连同一房上层	21
+02.docks	4	Bone_08	bot1	Bone_09	top1	32.0	-0.5	1	0	一路落下，略过猎人小径和小游戏	22
+02.docks	5	Bone_09	right1	Dock_08	left1	161.0	8.0	1	0	右下 y8，不取右上 y24 的试炼	23
+02.docks	6	Dock_08	right1	Dock_01	left1	110.5	8.0	1	0	横穿主路	24
+02.docks	7	Dock_01	right2	Bone_East_01	left1	34.55	8.0	1	0	下层 y8 先到地图商竖井，上门被另一侧杆锁住	25
+02.docks	8	Bone_East_01	right1	Bone_East_03	left1	47.5	74.0	1	0	打开悬台机关上到 y74，不要直接下底打蕾丝	26
+02.docks	9	Bone_East_03	top1	Bone_East_04	bot1	210.0	42.5	1	0	向上，从右边破坏爆石	27
+02.docks	10	Bone_East_04	left1	Bone_East_04b	right1	40.5	46.0	1	0	从下部向左，留意爆石	28
+02.docks	11	Bone_East_04b	left1	Bone_East_05	right1	-0.5	46.0	1	0	回绕至冲刺像	29
+02.docks	12	Bone_East_05	left1	Dock_01	right1	1.0	10.0	1	0	绑定冲刺，开左侧捷径杆。100% 线可解救房内跳蚤	30
+02.docks	13	Dock_01	right2	Bone_East_01	left1	34.55	8.0	1	0	落到底层重新往右	31
+02.docks	14	Bone_East_01	right3	Bone_East_12	left1	45.5	8.0	1	0	从最下方 y8 进蕾丝	32
+02.docks	15	Bone_East_12	right1	Bellshrine_05	left1	167.5	10.0	1	0	开闸，打蕾丝一战	33
+02.docks	16	Bellshrine_05	right1	Bone_East_02	left1	33.0	5.0	1	0	敲深坞钟	34
+03.cloak	1	Bone_East_02	right1	Bone_East_02b	left1	162.5	10.0	1	0	助跑跳横越	35
+03.cloak	2	Bone_East_02b	right2	Bone_East_07	left2	330.5	7.0	1	0	走下口，不钻向上支路	36
+03.cloak	3	Bone_East_07	right3	Bone_East_08	left1	40.5	39.0	1	0	从 y62 下到右侧 y39，别一路掉到底	37
+03.cloak	4	Bone_East_08	right1	Bone_East_09	left2	150.5	20.0	1	0	第一次横过桥区，往右找裁缝	38
+03.cloak	5	Bone_East_09	door1	Bone_East_Umbrella	left1	44.31	42.93	1	1	先进入裁缝屋接 Flexile Spines	39
+03.cloak	6	Bone_East_Umbrella	left1	Bone_East_09	door1	10.5	8.0	1	0	接单后出门	40
+03.cloak	7	Bone_East_09	right1	Bone_East_14	left1	100.5	28.0	1	0	往右上口找 Hoker。若落在下层可走 right2 到同一房	41
+03.cloak	8	Bone_East_14	left1	Bone_East_09	right1	-0.5	28.0	1	0	击落 Hoker 射出的刺，收 25 枚刺芯。数量不足可切房刷新再返回	42
+03.cloak	9	Bone_East_09	door1	Bone_East_Umbrella	left1	44.31	42.93	1	1	返屋交单	43
+03.cloak	10	Bone_East_Umbrella	left1	Bone_East_09	door1	10.5	8.0	1	0	确认解锁漂浮斗篷 Drifter's Cloak，再离开	44
+03.cloak	11	Bone_East_09	left2	Bone_East_08	right1	-0.5	32.0	1	0	返回合唱者战场	45
+03.cloak	12	Bone_East_08	left1	Bone_East_07	right3	-0.5	43.0	1	0	击败第四圣咏团。后段借上升气流破坏上方爆石	46
+03.cloak	13	Bone_East_07	right1	Bone_East_10	left2	40.5	184.0	1	0	上升至 y133 附近击碎堵风爆石，继续升到右上进入朝圣者歇脚处。初次顶部直通可能未解锁	47
+03.cloak	14	Bone_East_10	left1	Bone_East_11	right2	-0.5	16.0	1	0	从略高一层左口返回竖井。教堂跳蚤需从 Bone_East_09 顶部经 Bone_East_09b 反开门	48
+03.cloak	15	Bone_East_11	top1	Greymoor_01	bot1	19.0	278.5	1	0	拉开底杆、中杆，借气流升顶	49
+04.west	1	Greymoor_01	left2	Greymoor_13	right1	-0.5	6.0	1	0	打开落点封板，走左下。若选五钟，先插入 A.crows 回到本房	50
+04.west	2	Greymoor_13	left1	Greymoor_03	right3	-0.5	6.0	1	0	漂过低路	51
+04.west	3	Greymoor_03	left2	Greymoor_04	right2	-0.5	12.0	1	0	从屋顶越过中途之家，往左下进塔	52
+04.west	4	Greymoor_04	left3	Greymoor_05	right1	-0.5	12.0	1	0	清掉东塔封门战。沿底层向左	53
+04.west	5	Greymoor_05	left2	Greymoor_06	right4	-0.5	7.0	1	0	左下进西塔。若跳蚤商队已搬到灰沼，这里也是荒沼翼主的备选场地	54
+04.west	6	Greymoor_06	left2	Greymoor_07	right1	-0.5	107.0	1	0	先沿平台往上至 y107，走左侧中口。底层左门从对侧开	55
+04.west	7	Greymoor_07	bot1	Greymoor_08	top1	26.0	-0.5	1	0	下落前开回程近路，再经底部去西坡	56
+04.west	8	Greymoor_08	left2	Belltown_06	right1	5.5	7.0	1	0	放开风道。商队未迁来时在这里打荒沼翼主，之后往左下进钟心镇	57
+04.west	9	Belltown_06	left1	Belltown	right2	-0.5	10.0	1	0	从下层穿进城	58
+05.cling	1	Belltown	left3	Belltown_07	right1	20.5	10.0	1	0	横穿镇子去西边	59
+05.cling	2	Belltown_07	left1	Shellwood_01	right2	1.0	10.0	1	0	往左	60
+05.cling	3	Shellwood_01	left1	Shellwood_01b	right2	46.5	81.0	1	0	靠漂浮、抓边上到左侧高口	61
+05.cling	4	Shellwood_01b	left2	Shellwood_02	right1	-0.5	29.0	1	0	通过东侧连战，多留血。首访上行电梯从另一端启动，走左下	62
+05.cling	5	Shellwood_02	left2	Shellwood_16	right1	3.0	14.0	1	0	启动房顶电梯后下降，下层开门和捷径，再向左去制图师	63
+05.cling	6	Shellwood_16	left1	Shellwood_03	right3	-0.5	11.0	1	0	经过制图师	64
+05.cling	7	Shellwood_03	right1	Shellwood_10	left3	40.5	124.0	1	0	纵井上爬至右上 y124。先不急着走左上钟门	65
+05.cling	8	Shellwood_10	right2	Shellwood_20	left1	79.5	27.0	1	0	先从低处 y27 向右绕去首领。熟练敌人下劈能缩短，本表保留首领	66
+05.cling	9	Shellwood_20	right1	Shellwood_01b	left1	95.5	9.0	1	0	花台通道往右	67
+05.cling	10	Shellwood_01b	right1	Shellwood_13	left2	48.5	92.0	1	0	现在从上层打开电梯，右上 y92 去水池	68
+05.cling	11	Shellwood_13	left1	Shellwood_18	right1	-0.5	31.0	1	0	从左下进后绕水池爬高，再从左上出口去首领	69
+05.cling	12	Shellwood_18	left1	Shellwood_10	right3	-0.5	9.0	1	0	打败碎裂者修女 Sister Splinter 后向左	70
+05.cling	13	Shellwood_10	left2	Shellwood_11	right2	-0.5	65.0	1	0	中层走左手侧 y65，进入左边折返房	71
+05.cling	14	Shellwood_11	right1	Shellwood_10	left1	102.5	33.0	1	0	利用花台上弹、处理藤墙，从 y33 的较高口回右侧。若房内已能直接抵达雕像，略过这趟折返	72
+05.cling	15	Shellwood_10	right3	Shellwood_18	left1	79.5	65.0	1	0	上层绑定爬墙 Cling Grip，回中层 y65 原路向右。注意 right1 是额外上路	73
+06.widow	1	Shellwood_18	right1	Shellwood_13	left1	140.5	9.0	1	0	从已清场的首领房向右	74
+06.widow	2	Shellwood_13	right1	Belltown_04	left1	141.5	33.0	1	0	靠爬墙从水池上方走右侧高口	75
+06.widow	3	Belltown_04	bot1	Belltown_Shrine	top1	19.0	-0.5	1	0	下到镇子上方的钟庙，顺路救跳蚤	76
+06.widow	4	Belltown_Shrine	right1	Belltown_06	left3	95.0	9.0	1	0	打黑寡妇，取得 Needolin。完成钟庙机关，开右门和返程捷径	77
+06.widow	5	Belltown_06	left1	Belltown	right2	-0.5	10.0	1	0	打开电梯下去，从下口左行返镇	78
+06.widow	6	Belltown	door3	Belltown_Room_pinsmith	left1	82.3	34.74	0	1	镇内二层进磨针师屋	79
+06.widow	7	Belltown_Room_pinsmith	left1	Belltown	door3	18.69	8.0	1	0	第一次免费磨针，确认成功，再回镇	80
+M.road	1	Belltown	right2	Belltown_06	left1	109.5	10.0	1	0	返东门	81
+M.road	2	Belltown_06	right1	Greymoor_08	left2	79.0	10.0	1	0	走下层	82
+M.road	3	Greymoor_08	top1	Greymoor_07	bot1	102.0	38.5	1	0	从已打开的风道上去	83
+M.road	4	Greymoor_07	right1	Greymoor_06	left2	75.5	93.0	1	0	从上方木廊回西塔	84
+M.road	5	Greymoor_06	right2	Greymoor_10	left1	40.5	116.0	1	0	y116 走中上层横廊	85
+M.road	6	Greymoor_10	right1	Greymoor_04	left2	110.5	10.0	1	0	横过中层	86
+M.road	7	Greymoor_04	right1	Greymoor_03	left1	40.5	53.0	1	0	到东塔往同层右边出。若封门仍锁可原路经 Greymoor_05 和东塔底层返回	87
+M.road	8	Greymoor_03	right1	Dust_01	left1	98.5	114.0	1	0	上到中途之家东北部 y114 过狂风，前往罪途	88
+M.road	9	Dust_01	right1	Dust_02	left2	155.5	15.0	1	0	沿地面通道向右	89
+M.road	10	Dust_02	right2	Dust_04	left2	40.5	58.0	1	0	未开上方回程机关时，先走右侧 y58 进入绕行房	90
+M.road	11	Dust_04	left1	Dust_02	right1	-0.5	58.0	1	0	从较高平台 y58 左上返回，同房避开右侧大厨与支线	91
+M.road	12	Dust_02	top1	Dust_05	bot1	21.0	130.0	1	0	开快捷杆，向上到 y130，左侧椅子 Dust_10 可选	92
+M.road	13	Dust_05	left1	[dynamic]	right1	-0.5	23.0	1	0	左上方敲破假墙进迷瘴，进入后遵循 M.exit 说明	93
+M.exit	1	Dust_09	door2	Organ_01	left2	105.1	7.16	1	1	进地面入口 y7。高处 door1 是上层返回门	94
+M.exit	2	Organ_01	left3	Library_12	door1	28.0	215.0	1	0	废鸣管风琴先用右柱爬升，开电梯，顶层打幽影得十字绣，再从最上方 y215 往左	95
+M.exit	3	Library_12	left1	Library_11	right1	-0.5	99.0	1	0	开电梯杆，走上层 y99 的左口。下口通另一条电梯竖井	96
+M.exit	4	Library_11	left2	Bellway_City	right1	-0.5	236.0	1	0	走侧井往上到 y236，敲开墙往左进圣堡钟道	97
+M.exit	5	Bellway_City	left1	Song_20	right6	0.5	16.0	1	0	从暗道侧开拉杆，沿钟道大厅向左	98
+07.city	1	Song_20	top1	Song_20b	bot1	15.0	165.5	1	0	钟道大井往上攀到顶	99
+07.city	2	Song_20b	right2	Library_02	left2	50.0	229.0	1	0	上绕转轮至 y229 右侧。顶部闸门初访需从对面开	100
+07.city	3	Library_02	right2	Song_Enclave	left2	120.5	52.0	1	0	横穿上层，不下底部连战	101
+07.city	4	Song_Enclave	door1	Bellshrine_Enclave	left1	65.79	6.63	0	1	进钟殿	102
+07.city	5	Bellshrine_Enclave	left1	Song_Enclave	door1	4.0	7.0	1	0	敲钟，回盟地。此钟不计入进城五钟	103
+07.city	6	Song_Enclave	left1	Song_25	right1	10.5	24.0	1	0	顺取白钥匙以便后续白愈厅。走高处 y24 的左门	104
+07.city	7	Song_25	left1	Cog_Dancers	right1	0.5	9.0	1	0	在中部开向下捷径，继续向左	105
+08.stage	1	Cog_Dancers	bot1	Cog_04	top1	32.0	0.5	1	0	打机枢舞者，从底部缺口下去。旁边 bot2 也连同一房	106
+08.stage	2	Cog_04	right2	Cog_06	left2	72.5	99.0	1	0	先左降再右升，开中间捷径和右上连通杆，最终由 y99 出口向右	107
+08.stage	3	Cog_06	right1	Song_20b	left4	89.5	30.0	1	0	解除右侧门锁，去转轮下层	108
+08.stage	4	Song_20b	right3	Library_02	left1	50.5	190.0	1	0	横穿转轮下层 y190	109
+08.stage	5	Library_02	right1	Library_01	left1	120.5	7.5	1	0	下部穿过书库入口连战，底层向右	110
+08.stage	6	Library_01	right1	Library_04	left1	60.5	100.0	1	0	走高层右口	111
+08.stage	7	Library_04	right3	Library_05	left1	67.5	97.0	1	0	可先敲开顶部斜梯回盟地的捷径，再下降至管理员下方 y97 右口	112
+08.stage	8	Library_05	right1	Library_06	left1	49.5	51.0	1	0	上层横穿	113
+08.stage	9	Library_06	left2	Library_05	right2	-0.5	7.0	1	0	下落后利用左下出口从底层返回	114
+08.stage	10	Library_05	left2	Library_04	right4	-0.5	5.0	1	0	下路开机关，墙顶箱谜可取面具碎片，再往左回大井	115
+08.stage	11	Library_04	left3	Library_13b	right1	-0.5	79.0	1	0	开上下层捷径，从 y79 进舞台通道。需要苍白油可先执行 O.oil	116
+08.stage	12	Library_13b	left1	Library_13	right1	-0.5	7.0	1	0	往左	117
+08.stage	13	Library_13	right2	Library_11	left1	124.5	15.0	1	0	从高处绕至舞台打开拉杆，击败特罗比奥拿战利品，向右下乘升降机	118
+09.claw	1	Library_11	left3	Library_11b	right1	-0.5	91.0	1	0	抵达升降机底部开左闸，走 y91 左口	119
+09.claw	2	Library_11b	left3	Under_17	right1	-0.5	102.0	1	0	左行，可顺手拿丝轴碎片	120
+09.claw	3	Under_17	left1	Under_13	right1	-0.5	20.0	1	0	到第十二建筑师房间，开其西侧风道，借气流上左口	121
+09.claw	4	Under_13	right3	Under_19	left1	52.5	17.0	1	0	下到东侧大井的右下方 y17	122
+09.claw	5	Under_19	top1	Under_19c	bot1	150.0	23.5	1	0	穿过落熔岩走廊	123
+09.claw	6	Under_19c	left1	Under_18	right1	8.0	39.0	1	0	从高处左转。若缺工艺金属可先绕左下 Under_19b	124
+09.claw	7	Under_18	top2	Under_17	bot2	128.0	48.5	1	0	先到雕像拿 Clawline，向上用钩爪过熔炉连战，从右上 x128 返回	125
+09.claw	8	Under_17	right1	Library_11b	left3	164.5	15.0	1	0	可补齿轮类工具，再原路向右	126
+09.claw	9	Library_11b	right1	Library_11	left3	115.5	137.0	1	0	回电梯	127
+10.vault	1	Library_11	right2	Library_12	left2	45.5	70.0	1	0	走电梯下面的右侧 y70 通道	128
+10.vault	2	Library_12	right1	Library_12b	left1	136.5	84.0	1	0	贴下路向右，穿行后爬往上层右口，避免误回管风琴	129
+10.vault	3	Library_12b	top1	Library_10	bot1	158.0	100.5	1	0	沿数列尖刺通道往右上	130
+10.vault	4	Library_10	left1	Library_04	right5	-0.5	4.0	1	0	扳杆拿 Sacred Cylinder，再往左回书库	131
+10.vault	5	Library_04	right2	Library_08	left1	67.5	134.0	1	0	向上开箱子和拉杆近路，走 y134 右口进管理员房	132
+10.vault	6	Library_08	left1	Library_04	right2	-0.5	7.0	1	0	将 Sacred Cylinder 交 Cardinius 并确认已学旋律，普通咏唱音筒不能替代	133
+10.vault	7	Library_04	top1	Song_Enclave	bot1	27.0	218.5	1	0	斜梯、墙顶开隐藏近路，回圣歌盟地	134
+10.vault	8	Song_Enclave	left1	Song_25	right1	10.5	24.0	1	0	左上走高路	135
+10.vault	9	Song_25	left1	Cog_Dancers	right1	0.5	9.0	1	0	回舞者中枢	136
+11.architect	1	Cog_Dancers	bot2	Cog_04	top2	48.0	0.5	1	0	若之前已在舞者上层开启机关可直接 top1。初访用下方通道绕行	137
+11.architect	2	Cog_04	door2	Cog_Pass	left2	66.4	137.73	1	1	走已开的右上小门。未开则循左下右上绕一圈开通	138
+11.architect	3	Cog_Pass	left1	Cog_Dancers	door1	0.5	60.0	1	0	爬墙由上门出	139
+11.architect	4	Cog_Dancers	top1	Cog_08	bot1	12.0	45.5	1	0	钩动上层机关，开通天花板并从左上爬出	140
+11.architect	5	Cog_08	top1	Cog_09	bot1	10.0	160.5	1	0	钩爪、漂浮和爬墙过机枢上层，途中开捷径	141
+11.architect	6	Cog_09	bot1	Cog_08	top1	9.0	27.5	1	0	初始未碰机关时，自上而下每排从左往右敲 1333、2003、0111、1102。四柱落定后演奏确认学到旋律	142
+11.architect	7	Cog_08	bot1	Cog_Dancers	top1	7.0	2.5	1	0	下行返中枢	143
+12.halls	1	Cog_Dancers	left1	Hang_07	right1	2.5	11.0	1	0	从舞台底层向西	144
+12.halls	2	Hang_07	bot1	Song_09	top1	27.0	1.0	1	0	若左门或天花板仍锁，先从餐厅下绕到高庭西入口	145
+12.halls	3	Song_09	bot1	Song_09b	top1	26.0	-0.5	1	0	落到餐厅	146
+12.halls	4	Song_09b	left1	Song_11	right1	1.26	121.0	1	0	开餐厅杆，可顺接纺络珍馐，再往左	147
+12.halls	5	Song_11	left1	Song_17	right1	-0.5	171.0	1	0	上到大井顶部，开右侧横廊捷径后用飞针索过左口	148
+12.halls	6	Song_17	left1	Hang_01	right2	-0.5	56.0	1	0	去高庭西入口	149
+12.halls	7	Hang_01	right1	Hang_02	left1	50.5	81.0	1	0	先坐椅子，往右	150
+12.halls	8	Hang_02	right1	Hang_03	left1	114.5	37.0	1	0	钩爪横移	151
+12.halls	9	Hang_03	right1	Hang_13	left1	30.0	82.0	1	0	爬到 y82 后往右，先跳过顶部丝轴支路	152
+12.halls	10	Hang_13	right1	Hang_08	left1	92.5	50.0	1	0	钩爪横移	153
+12.halls	11	Hang_08	bot1	Hang_06	top1	15.0	-0.5	1	0	依次开三道钩爪闸，下行至底。中段 left2 进 Hang_09 可用工艺金属制 Cogfly	154
+12.halls	12	Hang_06	left1	Hang_04	right1	-0.5	7.0	1	0	先开地板杆，右侧 Hang_06b 有椅子，补满再左行	155
+12.halls	13	Hang_04	left1	Hang_12	right1	-0.5	9.0	1	0	高庭连战，末轮避免被夹，等战场闸门实际打开	156
+12.halls	14	Hang_12	right1	Hang_04	left1	64.5	7.0	1	0	与指挥家互动，确认第三首旋律后右返	157
+12.halls	15	Hang_04	right1	Hang_06	left1	71.5	7.0	1	0	过已清场地	158
+12.halls	16	Hang_06	bot1	Hang_07	top1	29.0	-0.5	1	0	走已打开的地板口	159
+12.halls	17	Hang_07	right1	Cog_Dancers	left1	147.0	9.0	1	0	回机枢舞者房	160
+13.end	1	Cog_Dancers	variable	Song_Tower_01						三曲齐，向雕像演奏并搭剧情升降机	161
+13.end	2	Song_Tower_01	right1	Tube_Hub	left1	81.5	101.0	1	0	打蕾丝二战，收丝心后往右	162
+13.end	3	Tube_Hub	left4	Cradle_01	right1	12.29	86.0	1	0	首次取中层 y86 左口。更高 y129 的捷径需先从摇篮一侧打开	163
+13.end	4	Cradle_01	left1	Cradle_02	right2	-0.5	54.0	1	0	向左	164
+13.end	5	Cradle_02	right1	Cradle_03	left2	81.0	87.0	1	0	升到右上方回折	165
+13.end	6	Cradle_03	variable	Cinematic_Ending_A						先开右侧回程捷径。打苍白之母，未受诅咒时选 Bind 缚丝，继续到 End_Game_Completion 结算	166

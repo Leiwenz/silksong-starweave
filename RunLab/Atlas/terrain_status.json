@@ -1,0 +1,15 @@
+{
+  "scanned": 662,
+  "total": 662,
+  "counts": {
+    "chunks": 11915,
+    "floors": 10273,
+    "ceilings": 33333,
+    "obstacles": 21140,
+    "markers": 25371,
+    "otherShapes": 361,
+    "negativeWinding": 20
+  },
+  "failures": {},
+  "elapsed": 86.0
+}
