@@ -6,7 +6,7 @@
 |---|---|
 | 游戏 | Hollow Knight: Silksong 1.1.33502，Steam build 27590378 |
 | 模组 | HornetCrest 0.2.3 → 0.3.1，MiyabiHornetCrestCompat 1.0.5 → 1.1.1 |
-| 成就 | 47/56，见[挑战记录](records/README.md) |
+| 成就 | 48/56，已取得[航海家](records/voyager.txt)，见[挑战记录](records/README.md) |
 | 主档 | 海湾酒馆，织狱阶段，完成度 101%，猎人日志 160/258 |
 
 ## 安装与构建

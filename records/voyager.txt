@@ -1,0 +1,13 @@
+2027-01-01 00:34:45 +08:00
+
+Steam before live challenge
+-- 3 24 BAY_GET_SUB 航海家 Voyager 得到泅海号
+47 / 56 pending 0
+
+Observed in gameplay
+[Info   : Unity Log] Pushing achievement BAY_GET_SUB
+[Info   : Unity Log] Steam achievement BAY_GET_SUB (0/0) upload complete
+
+Steam after upload
+OK 3 24 BAY_GET_SUB 航海家 Voyager 得到泅海号
+48 / 56 pending 0
