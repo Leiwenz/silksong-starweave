@@ -373,7 +373,7 @@ public partial class HornetCrestPlugin : BaseUnityPlugin
         {
             CrestGatePatches.Install();
             _patchesInstalled = true;
-            StarStep.Install(Config);
+            StarWeaveSystem.Install(Config);
         }
         catch (Exception e)
         {
@@ -400,7 +400,7 @@ public partial class HornetCrestPlugin : BaseUnityPlugin
                    $"autoPlay={evolveAutoPlay} fakeHealth={evolveFakeHealth}");
     }
 
-    private void OnDestroy() => StarStep.Uninstall();
+    private void OnDestroy() => StarWeaveSystem.Uninstall();
 
     private void Update()
     {
@@ -423,7 +423,7 @@ public partial class HornetCrestPlugin : BaseUnityPlugin
         EnsureSetup();
 
         var hc = HeroController.instance;
-        StarStep.Tick(hc);
+        StarWeaveSystem.Tick(hc);
 
         if (hc != null && hc.isGameplayScene)
         {

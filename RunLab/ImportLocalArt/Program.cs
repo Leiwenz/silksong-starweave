@@ -23,7 +23,7 @@ try
     var plan = new List<Import>();
     var hornet = ReadPlugin(root, args[1], "HornetCrest", "HornetCrest/HornetCrest.csproj", "HornetCrest.", allowed, plan);
     var miyabi = ReadPlugin(root, args[2], "MiyabiHornetCrestCompat", "Source/MiyabiCompat.csproj", "MiyabiCompat.", allowed, plan);
-    if ((hornet, miyabi) is not (("0.2.3.0", "1.0.5.0") or ("0.3.0.0", "1.1.0.0")))
+    if ((hornet, miyabi) is not (("0.2.3.0", "1.0.5.0") or ("0.3.0.0", "1.1.0.0") or ("0.3.1.0", "1.1.1.0")))
         throw new InvalidDataException($"Unsupported plugin pair {hornet} / {miyabi}.");
     if (plan.Count != 19 || plan.Count != allowed.Count)
         throw new InvalidDataException("Whitelist and project resource counts differ.");

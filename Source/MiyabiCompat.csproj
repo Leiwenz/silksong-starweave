@@ -4,7 +4,7 @@
     <LangVersion>latest</LangVersion>
     <Nullable>enable</Nullable>
     <AssemblyName>MiyabiHornetCrestCompat</AssemblyName>
-    <Version>1.1.0</Version>
+    <Version>1.1.1</Version>
     <GameRoot Condition="'$(GameRoot)' == ''">$(SILKSONG_GAME_ROOT)</GameRoot>
     <Managed>$(GameRoot)\Hollow Knight Silksong_Data\Managed</Managed>
     <RestoreSources></RestoreSources>

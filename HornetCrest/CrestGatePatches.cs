@@ -709,7 +709,7 @@ internal static class CrestGatePatches
             }
 
             ComboStages.RegisterHit();
-            StarStep.OnHit(__instance);
+
             ComboStages.PushMeter(__instance);
         }
         catch (Exception e)

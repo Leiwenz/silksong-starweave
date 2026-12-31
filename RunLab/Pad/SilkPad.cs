@@ -15,7 +15,7 @@ using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
 using UO=UnityEngine.Object;
 
-[BepInPlugin("local.silkpad","Session controller","1.0.0")]
+[BepInPlugin("local.silkpad","Session controller","1.1.0")]
 public sealed partial class SilkPad : BaseUnityPlugin
 {
     // Local, finite, controller input only. No programmatic actions on any UI or gameplay objects.
@@ -23,7 +23,7 @@ public sealed partial class SilkPad : BaseUnityPlugin
     static readonly string Request=Path.Combine(Root,"control.txt"), Arm=Path.Combine(Root,"session.on");
     static readonly Dictionary<string,char> Map = new Dictionary<string,char>{
         {"Left",'l'},{"Right",'r'},{"Up",'u'},{"Down",'d'},{"Jump",'j'},{"Attack",'a'},{"Dash",'c'},
-        {"Super Dash",'s'},{"Dream Nail",'n'},{"Cast",'b'},{"Quick Cast",'f'},{"Evade",'e'},{"Taunt",'v'},{"Quick Map",'m'},
+        {"Super Dash",'s'},{"Dream Nail",'n'},{"Cast",'b'},{"Quick Cast",'f'},{"Taunt",'v'},{"Quick Map",'m'},
         {"Submit",'z'},{"Cancel",'x'},{"Pause",'p'},{"Menu Extra",'y'},{"Menu Super",'w'},
         {"openInventory",'i'},{"openInventoryMap",'M'},{"openInventoryTools",'T'},{"openInventoryJournal",'J'},
         {"openInventoryQuests",'Q'},{"Pane Left",'['},{"Pane Right",']'},{"RS_Up",'U'},{"RS_Down",'D'},{"RS_Left",'L'},{"RS_Right",'R'}};
@@ -61,8 +61,7 @@ public sealed partial class SilkPad : BaseUnityPlugin
     }
     static void Press(PlayerAction __instance,ulong __0,float __1){
         if(keys.Length!=0 && __instance.Owner is HeroActions && Map.TryGetValue(__instance.Name,out var c) && keys.IndexOf(c)>=0){
-            float value=c=='R'||c=='L'?dx:c=='U'||c=='D'?dy:1f;
-            __instance.UpdateWithValue(value,__0,__1);
+            __instance.UpdateWithValue(1f,__0,__1);
         }
     }
     void Disconnect(){
@@ -95,7 +94,7 @@ public sealed partial class SilkPad : BaseUnityPlugin
         Put("room.json",new{scene=Scene(),state=State(),gates=Doors(),foes=Foes(),timer=GameManager.instance?.PlayTime,
            player=p==null?null:new{p.playTime,p.maxHealth,p.silkMax,p.completionPercentage,p.respawnScene,p.hasDash,p.hasWalljump,p.hasBrolly,p.hasDoubleJump,p.hasHarpoonDash,p.hasNeedolin,p.nailDamage,mode=p.permadeathMode.ToString()},
            enabledStates=h?.cState==null?null:typeof(HeroControllerStates).GetFields().Where(x=>x.FieldType==typeof(bool)&&(bool)x.GetValue(h.cState)).Select(x=>x.Name).ToArray(),
-           weave=Describe("HornetCrest.StarCombat"),flight=Describe("HornetCrest.StarStep")});
+           weave=Describe("HornetCrest.StarCombat"),movement="native"});
     }
     static void Fishing(){
         var p=PlayerData.instance;
@@ -143,6 +142,7 @@ public sealed partial class SilkPad : BaseUnityPlugin
         var parts=line.Split(new[]{' ','\n','\t','\r'},StringSplitOptions.RemoveEmptyEntries);
         id=parts.Length==0?"0":parts[0];
         cmd=string.Join(" ",parts.Skip(1));origin=Scene();goalScene=origin;
+        IdleReset(parts);
         foreach(string step in parts.Skip(1).Take(1500))steps.Enqueue(step);
         watch=Time.realtimeSinceStartup+180;
         File.AppendAllText(Path.Combine(Root,"log.txt"),DateTime.Now.ToString("HH:mm:ss.fff")+" "+id+" "+State()+" | "+cmd+"\n");
@@ -154,7 +154,16 @@ public sealed partial class SilkPad : BaseUnityPlugin
         if(until=="ready")return h!=null&&h.CanInput();
         if(until=="pause")return g!=null&&g.isPaused;
         if(until=="resume")return g!=null&&!g.isPaused;
+        if(until.StartsWith("in="))return Scene()==until.Substring(3);
+        if(until.StartsWith("ui="))return Selected().EndsWith(until.Substring(3),StringComparison.OrdinalIgnoreCase);
         if(h==null||h.cState==null)return false;
+        if(until=="prompt")return InteractManager.IsPromptVisible;
+        if(until=="fall")return h.cState.falling;
+        if(until=="control")return h.acceptingInput&&h.CanInput()&&h.cState.onGround;
+        if(until=="water")return h.cState.swimming;
+        if(until=="hit")return h.cState.recoiling;
+        if(until=="takeoff")return !h.cState.onGround&&h.GetComponent<Rigidbody2D>().linearVelocity.y>8f;
+        if(until=="danger")return Danger(h,4);
         if(until=="land")return h.cState.onGround;
         if(until=="air")return !h.cState.onGround;
         if(until=="wall")return h.cState.touchingWall;
@@ -166,7 +175,7 @@ public sealed partial class SilkPad : BaseUnityPlugin
         return false;
     }
     void Next(float t){
-        keys=current=until="";held=false;mode=' ';dx=dy=1f;
+        keys=current=until="";held=false;mode=' ';
         while(steps.Count>0){
             string word=steps.Dequeue();
             if(word=="snap"){StartCoroutine(Capture(id));continue;}
@@ -175,17 +184,27 @@ public sealed partial class SilkPad : BaseUnityPlugin
             if(word=="journal"){Journal();continue;}
             if(word=="fish"){Fishing();continue;}
             if(word=="map"){Geometry();continue;}
+            if(word=="near"){Nearby();continue;}
+            if(word=="bag"){Inventory();continue;}
+            if(word=="status"){WriteFrame(true);continue;}
+            if(word=="trace"){StartTrace();continue;}
+            if(word=="endtrace"){EndTrace();continue;}
+            if(word=="menu")continue; if(word=="safe"){pauseIdle=true;continue;}
+            if(word=="normal"){pauseIdle=false;continue;}
             if(word.StartsWith("read=")){Progress(word.Substring(5));continue;}
             if(word=="halt"){Disconnect();return;}
-            if(word.StartsWith("here=")&&word.Substring(5)!=Scene()){steps.Clear();message="wrong room";break;}
+            if(word.StartsWith("here=")){if(word.Substring(5)!=Scene()){steps.Clear();message="wrong room";break;}continue;}
             string[] v=word.Split(':');
             if(v.Length<2||!int.TryParse(v[0],out var ms)||ms<1||ms>45000)throw new FormatException("Bad input step "+word);
             current=word;keys=v[1]=="-"?"":v[1];until=v.Length>2?v[2]:"";goalScene=Scene();
             began=t;end=t+ms*.001f;lastFrame=Time.frameCount;held=true;
-            if(keys.Length>0 && "^~!*".IndexOf(keys[0])>=0) AimStart(t);
+            if(keys.Length>0 && "~!*%@?".IndexOf(keys[0])>=0) AimStart(t);
+            else if(keys.Any(c=>!Map.ContainsValue(c)))throw new FormatException("Invalid controller action: "+word);
             return;
         }
         string s=State();
+        idleAt=t;
+        if(tracing)EndTrace();
         Save("done.txt",id+" "+message+" "+s);
         File.AppendAllText(Path.Combine(Root,"log.txt")," -> "+s+"\n");
     }
@@ -204,14 +223,8 @@ public sealed partial class SilkPad : BaseUnityPlugin
                 if(t>watch){steps.Clear();keys="";held=false;Save("done.txt",id+" input timeout");}
                 else if(t>=end||Goal()||(mode!=' '&&Aim(t)))Next(t);
             }
-            if(t>=tickAt){
-                tickAt=t+.08f;
-                string s=Scene();
-                if(s!=activeScene){activeScene=s;switchedAt=t;File.AppendAllText(Path.Combine(Root,"rooms.txt"),DateTime.Now.ToString("HH:mm:ss.fff")+" "+s+"\n");}
-                var h=HeroController.instance;
-                Rigidbody2D rb=h!=null?h.GetComponent<Rigidbody2D>():null;
-                Put("state.json",new{time=DateTime.Now.ToString("HH:mm:ss.fff"),id,current,key=keys,remaining=steps.Count,frame=Time.frameCount,scene=s,age=Math.Round(t-switchedAt,2),state=State(),xy=h!=null?Pos(h.transform.position):"",velocity=rb!=null?Pos(rb.linearVelocity):"",focused=Application.isFocused,connected,ticks=InControl.InputManager.CurrentTick});
-            }
+            Observe(t);
+            if(t>=tickAt){tickAt=t+.12f; WriteFrame(false);}
         }catch(Exception e){
             keys="";held=false;steps.Clear();readAt=t+.3f;tickAt=t+.3f;
             if(samples++<30)File.AppendAllText(Path.Combine(Root,"issues.txt"),id+" "+e+"\n");
