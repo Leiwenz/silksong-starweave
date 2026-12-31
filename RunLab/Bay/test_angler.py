@@ -315,6 +315,14 @@ class AnglerTests(unittest.TestCase):
         s["shapes"]="Hero Detector* -1,5 1,8 Reelbug Enemy/Reelbug Pickup/Detector\nHero Detector* -2,5 2,9 RestBench/Interact"
         self.assertIn("其他交互",step(s,m))
 
+    def test_passive_respawn_area_at_upper_kelp_bank(self):
+        for suffix in ("", "/Interact", " Extra", "/Bench"):
+            s=snapshot();m={};step(s,m)
+            advance(s,"pickup-near Reelbug Spindle 0.1,-0.3")
+            visible_pickup(s,.1)
+            s["shapes"]+="\nHero Detector* -2,5 2,9 Hazard Respawn Trigger v2 (3)"+suffix
+            self.assertIn("其他交互" if suffix else "65:u",step(s,m))
+
     def test_no_credit_for_vanished_pickup(self):
         s=snapshot();m={"target":1};step(s,m)
         for i in range(4):

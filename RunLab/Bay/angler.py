@@ -562,6 +562,10 @@ def _pickup(s, a, run, world, opt):
                 continue
             if "Reelbug Pickup" in line:
                 located = True
+            elif re.fullmatch(r"Hero Detector\* [-\d.,]+ [-\d.,]+ Hazard Respawn Trigger v2(?: \(\d+\))?", line):
+                # A passive respawn marker covers the upper kelp bank. It
+                # neither presents a prompt nor receives an interaction key.
+                continue
             elif "Reelbug" not in line and (line.startswith("Hero Detector* ") or
                     re.search(r"(?i)bench|boatbug shop|npc|interact|inspect region", line)):
                 raise _Stop("钓物附近有其他交互，无法确认拾取提示")

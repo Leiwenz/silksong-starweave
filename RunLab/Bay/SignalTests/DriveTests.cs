@@ -121,6 +121,18 @@ public static class DriveTests
         Empty(noCharge.Tick(F(3.2f,"Caster Charge Ground")),"charge-timeout");
     }
     static void Reeling() {
+        var second=new FishingDrive("watch");
+        var old=F(0,"Caster Fishing");old.Signal.Lure="Wait For Reelbug";
+        old.Signal.CatchState="Junk G";old.Signal.InputGate=true;
+        Expect(second.Tick(old).Keys=="","Previous junk is not a bite");
+        old.Now=old.GameTime=4.2f;
+        Expect(!second.Tick(old).Done,"Old junk cannot finish the next cast");
+        var bite=Bite(4.5f);bite.Signal.CatchState="Junk G";
+        Expect(second.Tick(bite).Keys=="f","Live bite wins over previous junk");
+        var wonJunk=F(4.8f,"Reel In");wonJunk.Signal.CatchState="Junk G";wonJunk.Signal.Won=true;
+        Expect(second.Tick(wonJunk).Keys=="","No extra input after landing a new junk catch");
+        var lost=F(8.5f);lost.Signal.CatchState="Junk G";
+        Empty(second.Tick(lost),"landed-check");
         var d=new FishingDrive("df,mid,a");
         foreach(string noise in new[]{"Wait For Reelbug","False Nibble","False Nibble Pause","Nibble","Nibble Pull","Nibble Pause","Hooked Fail","Nibble Fail"}) {
             var x=F(.1f,"Caster Fishing");x.Signal.Lure=noise;x.Signal.InputGate=true;

@@ -156,7 +156,11 @@ public sealed class FishingDrive
             phase = Phase.Fish; stageAt = x.GameTime;
         }
 
-        if (!string.IsNullOrEmpty(s.Item)) item = s.Item;
+        // Trash from an earlier cast can stay on shore for minutes. The
+        // next active line must still follow its own bobber and pull count.
+        bool priorJunk = s.Active && !s.Won && !s.PickupActive && !s.PickingUp &&
+                         s.CatchState == "Junk G";
+        if (!priorJunk && !string.IsNullOrEmpty(s.Item)) item = s.Item;
         if (s.Boss) boss = true;
         if (s.PickupActive)
         {
@@ -170,7 +174,7 @@ public sealed class FishingDrive
         }
         if (phase == Phase.Fish)
         {
-            if (s.Won || s.PickupActive || !string.IsNullOrEmpty(s.CatchState))
+            if (s.Won || s.PickupActive || (!priorJunk && !string.IsNullOrEmpty(s.CatchState)))
             {
                 if (boss) return Stop("boss-hooked");
                 phase = Phase.Landing; stageAt = x.GameTime;

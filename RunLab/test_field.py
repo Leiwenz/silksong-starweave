@@ -3,6 +3,7 @@ import unittest
 from unittest.mock import patch
 import bubble_flight as flight
 import deck_fish as deck
+import shore_fish as bank
 import steam_escape as jets
 import vent_pulse as vents
 from Auto.guard import StopInput
@@ -109,6 +110,40 @@ class DeckTests(unittest.TestCase):
             for limit in (0,False,13):
                 with self.assertRaises(ValueError):
                     deck.fish(self.room,limit,90)
+
+
+class BankTests(unittest.TestCase):
+    def setUp(self):
+        self.s=dict(
+            state=dict(scene="Bay_04",flags="G",xy="30.8,8.60",autoPaused=False,
+                       state="Bay_04 PLAYING 30.8,8.60 hp10/10 silk9 geo1 Hunter_v3 ok g<"),
+            room=dict(movement="native"),progress=dict(HeroCorpseMoneyPool=0,LinecasterToolState=0),
+            fish={"fish":[dict(name=n,bag=0,given=False) for n in bank.DEX]},
+            near=dict(prompt=True,samples=[]),waters=dict(slot="uf",pools=[
+                dict(Group="Swamp Bilewater Low",Left=88,Right=107,Abundance=1),
+                dict(Group="Swamp Bilewater Low",Left=14,Right=33,Abundance=5)]),
+            shapes="Hero Detector* 30,7 32,9 Reelbug Enemy(Clone)/Reelbug Pickup/Hero Detector",
+            fsms="113.58,11.51 Reelbug Enemy(Clone)|Control|Junk G")
+
+    def test_kelp_and_western_pool_filters(self):
+        self.assertEqual(bank.inspect(self.s,"west")[-1]["Abundance"],5)
+        for bad in ("kelp","swamp"):
+            with self.assertRaises(StopInput):
+                bank.inspect(self.s,bad)
+
+    def test_discarded_trash_not_a_second_fish(self):
+        self.assertIsNone(bank.recover(self.s,"west"))
+        self.s["fsms"]+="\n31.01,7.21 Reelbug Enemy(Clone)|Control|Struggle Land"
+        self.s["shapes"]+="\nHero Detector* 29,6 32,11 Bellway Toll Machine/Music Control Bellway/Start Region"
+        self.assertEqual(bank.recover(self.s,"west"),"78:u 1719:-")
+        self.s["shapes"]+="\nHero Detector* 29,6 32,11 RestBench"
+        with self.assertRaises(StopInput):
+            bank.recover(self.s,"west")
+
+    def test_catch_off_edge(self):
+        self.s["fsms"]+="\n26.95,7.21 Reelbug Enemy(Clone)|Control|Flop Land"
+        with self.assertRaises(StopInput):
+            bank.recover(self.s,"west")
 
 
 if __name__=="__main__":
