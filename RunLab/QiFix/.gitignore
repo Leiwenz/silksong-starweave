@@ -1,0 +1,15 @@
+*
+!.gitignore
+!README.md
+!QiFix.patch
+!Check.ps1
+!NuGet.Config
+!Candidate/
+!Candidate/*.cs
+!Compile/
+!Compile/Compile.csproj
+!Tests/
+!Tests/Tests.csproj
+!Tests/*.cs
+!Inspect/
+!Inspect/survey.py

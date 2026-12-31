@@ -2,3 +2,4 @@
 *.jpg binary
 *.png binary
 *.tsv whitespace=-blank-at-eol
+RunLab/QiFix/QiFix.patch whitespace=-blank-at-eol

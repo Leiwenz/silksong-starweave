@@ -15,7 +15,7 @@ using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
 using UO=UnityEngine.Object;
 
-[BepInPlugin("local.silkpad","Session controller","1.2.0")]
+[BepInPlugin("local.silkpad","Session controller","1.2.1")]
 public sealed partial class SilkPad : BaseUnityPlugin
 {
     // Local, finite, controller input only. No programmatic actions on any UI or gameplay objects.
@@ -66,7 +66,7 @@ public sealed partial class SilkPad : BaseUnityPlugin
     }
     void Disconnect(){
         if(!armed)return;
-        armed=false;keys="";steps.Clear();held=false;
+        armed=false;keys="";steps.Clear();held=false;ForgetSwitches();
         Application.runInBackground=background;
         Application.targetFrameRate=oldRate;
         if(connected)InControl.InputManager.SuspendInBackground=savedSuspend;
@@ -190,6 +190,11 @@ public sealed partial class SilkPad : BaseUnityPlugin
             string word=steps.Dequeue();
             if(word=="snap"){StartCoroutine(Capture(id));continue;}
             if(word=="room"){Details();continue;}
+            if(word=="switches"){Switches();continue;}
+            if(word.StartsWith("check=")){
+                if(!Within(word.Substring(6))){steps.Clear();message="route stopped";Details();break;}
+                continue;
+            }
             if(word=="scan"){Survey();continue;}
             if(word=="journal"){Journal();continue;}
             if(word=="fish"){Fishing();continue;}

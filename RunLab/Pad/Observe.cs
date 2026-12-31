@@ -120,6 +120,7 @@ public sealed partial class SilkPad
         if(force)Put("status.json",data);
     }
     void Observe(float t){
+        if(switchScene.Length!=0&&switchScene!=Scene())ForgetSwitches();
         var h=HeroController.UnsafeInstance;var p=PlayerData.instance;var g=GameManager.UnsafeInstance;
         if(pauseUp>0&&t>=pauseUp){if(keys=="p")keys="";pauseUp=0;}
         if(h==null||h.cState==null||g==null||p==null)return;
@@ -133,7 +134,7 @@ public sealed partial class SilkPad
         }
         if(p.health<seenHP)lastHurt=t;
         seenHP=p.health;
-        if(t<lastSafety+.048f||t<guardGrace||t<lastTry+.42f||g.isPaused||s.dead||s.hazardDeath||s.transitioning||p.health<=0||g.GameState!=GlobalEnums.GameState.PLAYING)return;
+        if(t<lastSafety+.048f||t<guardGrace||t<lastTry+.92f||g.isPaused||s.dead||s.hazardDeath||s.transitioning||p.health<=0||g.GameState!=GlobalEnums.GameState.PLAYING)return;
         lastSafety=t;
         bool critical=p.health<=2&&t-lastHurt<1.2f;
         bool risk=!held&&t-idleAt>.28f&&(s.swimming||s.inAcid||(!s.onGround&&h.acceptingInput)||t-lastHurt<1f||

@@ -69,6 +69,7 @@ internal static class SwordQiProjectile
         }
 
         Links.Clear();
+        SwordQiSequenceGuard.Invalidate();
     }
 
     private static IEnumerable<(string Field, GameObject? Template)> WaveSources(HeroController.ConfigGroup shaman)
@@ -109,6 +110,7 @@ internal static class SwordQiProjectile
 
             // The wave outlives its animation; the travel handles the flight itself.
             UnityEngine.Object.Destroy(clone, 2f);
+            SwordQiSequenceGuard.Attach(clone);
         }
         catch (Exception e)
         {

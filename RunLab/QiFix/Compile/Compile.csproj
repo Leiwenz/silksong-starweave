@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>HornetCrest</AssemblyName>
+    <Version>0.3.1</Version>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Managed>$(GameRoot)\Hollow Knight Silksong_Data\Managed</Managed>
+    <SourceRoot>$(MSBuildProjectDirectory)\..\..\..</SourceRoot>
+    <NoWarn>$(NoWarn);MSB3270</NoWarn>
+    <SkipModDeploy>true</SkipModDeploy>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(SourceRoot)\HornetCrest\*.cs" Exclude="$(SourceRoot)\HornetCrest\SwordQiProjectile.cs;$(SourceRoot)\HornetCrest\SwordQiSequenceGuard.cs" />
+    <Compile Include="..\Candidate\*.cs" />
+    <PackageReference Include="Hamunii.BepInEx.AutoPlugin" Version="2.0.1" PrivateAssets="all" />
+    <Reference Include="$(SourceRoot)\BuildRefs\refs\*.dll;$(Managed)\Assembly-CSharp-firstpass.dll;$(Managed)\TeamCherry.NestedFadeGroup.dll;$(Managed)\UnityEngine*.dll;$(Managed)\Unity.TextMeshPro.dll;$(Managed)\Unity.InputSystem.dll;$(Managed)\Newtonsoft.Json.dll;$(GameRoot)\BepInEx\core\BepInEx.dll;$(GameRoot)\BepInEx\core\0Harmony.dll">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

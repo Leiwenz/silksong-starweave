@@ -1,0 +1,43 @@
+{"i":0,"state":"Bay_Island_Test PLAYING 408.35,33.67 hp6/10 silk4 geo40981 Hunter_v3 ok g<","action":"trace 1590:~412.17 187 418:rj 62:r 449:rj 66:r 412:rc 92:r 481:rs 4630:rj:x>471.5 1720:-:land 1710:!hold 237"}
+{"i":0,"observed":"p20e6149f4d20  Bay_Island_Test PLAYING 472.72,9.55 hp6/10 silk4 geo40981 Hunter_v3 ok g>"}
+{"i":1,"state":"Bay_Island_Test PLAYING 472.72,9.55 hp6/10 silk4 geo40981 Hunter_v3 ok g>","action":"trace 665:~472.34 128 244:rj 491:rc 379:r 363:rj 671:rc:x>497.16 507:*r 1650:* 285"}
+{"i":1,"observed":"p20e831e8099c  Bay_Island_Test PLAYING 500.96,11.54 hp6/10 silk4 geo40981 Hunter_v3 ok g>"}
+{"i":2,"state":"Bay_Island_Test PLAYING 500.96,11.54 hp6/10 silk4 geo40981 Hunter_v3 ok g>","action":"trace 2120:rc:x>515.53 896:~519.71 371"}
+{"i":2,"observed":"p20e96de5e620  Bay_Island_Test PLAYING 519.80,11.54 hp6/10 silk4 geo40981 Hunter_v3 ok g>"}
+{"i":3,"state":"Bay_Island_Test PLAYING 519.80,11.54 hp6/10 silk4 geo40981 Hunter_v3 ok g>","action":"trace 276:~519.95 180 340:rj 432:rc 88:r 423:rs 680:r:x>546 810:-:water 145:rj 404:rc 111:r 409:rs 890:r 315:r"}
+{"i":3,"observed":"p20e9ebf4775c  Bay_Island_Test PLAYING 568.98,4.91 hp6/10 silk2 geo40981 Hunter_v3 lock air> swim"}
+{"i":4,"state":"Bay_Island_Test PLAYING 568.72,4.88 hp6/10 silk2 geo40981 Hunter_v3 lock air> swim","action":"trace 190:r 118:rj 451:rc 89:r 431:rs 1580:r:x>588.9 322:rj 95:r"}
+{"i":4,"observed":"p20eb2b6a5cfc  Bay_Island_Test PLAYING 589.74,6.92 hp6/10 silk2 geo40981 Hunter_v3 ok air>"}
+{"i":5,"state":"Bay_Island_Test PLAYING 589.74,6.84 hp6/10 silk2 geo40981 Hunter_v3 ok air>","action":"trace 73:r 413:rj 125:r"}
+{"i":5,"observed":"p20ebb25c3ac8  Bay_Island_Test PLAYING 589.74,11.00 hp6/10 silk2 geo40981 Hunter_v3 ok air>"}
+{"i":6,"state":"Bay_Island_Test PLAYING 589.74,10.95 hp6/10 silk2 geo40981 Hunter_v3 ok air>","action":"trace 108:r 386:lj 78:l 376:lj 94:l 376:lj 91:l 142:lj 207:rj 79:r 368:rj 65:r 411:rc 671:r 464:-:land 277"}
+{"i":6,"observed":"p20ebf293eed8  Bay_Island_Test PLAYING 609.34,26.60 hp6/10 silk4 geo40981 Hunter_v3 ok g>"}
+{"i":7,"state":"Bay_Island_Test PLAYING 609.34,26.60 hp6/10 silk4 geo40981 Hunter_v3 ok g>","action":"trace 2804:rc:x>655 976:~664.45 196 288:j 159:ja 65:r 344:rja 712:*"}
+{"i":7,"observed":"p20ecf40798f4  Bay_Island_Test PLAYING 668.01,9.57 hp6/10 silk4 geo40981 Hunter_v3 ok g> atk"}
+{"i":8,"state":"Bay_Island_Test PLAYING 668.01,9.57 hp6/10 silk4 geo40981 Hunter_v3 ok g>","action":"trace 3590:rc:x>678 694:-:land 168"}
+{"i":8,"observed":"p20ee318f2f38  Bay_Island_Test PLAYING 679.13,9.57 hp6/10 silk4 geo40981 Hunter_v3 ok g>"}
+{"i":9,"state":"Bay_Island_Test PLAYING 679.13,9.57 hp6/10 silk4 geo40981 Hunter_v3 ok g>","action":"trace 3590:rc:x>678 694:-:land 168"}
+{"i":9,"observed":"p20ee7f18a298  Bay_Island_Test PLAYING 679.13,10.10 hp6/10 silk4 geo40981 Hunter_v3 lock g>"}
+{"i":10,"state":"Bay_Island_Test PLAYING 686.43,10.15 hp6/10 silk4 geo40981 Hunter_v3 lock air>","action":"trace 1070:*r:x>686.1 280:rj 133:rja 63:r 414:*j 75:- 416:*j 750:* 1210:!hold 241 730:~692.18 410"}
+{"replan":"position changed"}
+{"i":11,"state":"Bay_Island_Test PLAYING 690.48,10.12 hp6/10 silk4 geo40981 Hunter_v3 ok air>","action":"trace 2970:*r:x>712.44 1330:* 1530:~722.66 125 192:ja 58 317:*j 644:*"}
+{"i":11,"observed":"p20eeb3d91cb0  Bay_Island_Test PLAYING 722.12,9.57 hp6/10 silk4 geo40981 Hunter_v3 ok g> atk"}
+{"i":12,"state":"Bay_Island_Test PLAYING 722.12,9.57 hp6/10 silk4 geo40981 Hunter_v3 ok g>","action":"trace 342:rj 68:r 403:rj 1700:~737.84 461"}
+{"i":12,"observed":"p20f0570c3a38  Bay_Island_Test PLAYING 737.93,13.57 hp6/10 silk4 geo40981 Hunter_v3 ok g>"}
+{"i":13,"state":"Bay_Island_Test PLAYING 737.93,13.57 hp6/10 silk4 geo40981 Hunter_v3 ok g>","action":"trace 91:uj 98:uja 2990"}
+{"i":13,"observed":"p20f1043fd5ac  Bay_Island_Test PLAYING 737.93,13.57 hp6/10 silk4 geo40981 Hunter_v3 ok g>"}
+{"i":14,"state":"Bay_Island_Test PLAYING 737.93,13.57 hp6/10 silk4 geo40981 Hunter_v3 ok g>","action":"770:~738.56 2290"}
+{"i":14,"observed":"p20f1deda03a4  Bay_Island_Test PLAYING 738.76,13.57 hp6/10 silk4 geo40981 Hunter_v3 ok g>"}
+{"i":15,"state":"Bay_Island_Test PLAYING 738.76,13.57 hp6/10 silk4 geo40981 Hunter_v3 ok g>","action":"770:~738.56 2290"}
+{"i":15,"observed":"p20f28975f188  Bay_Island_Test PLAYING 738.43,13.57 hp6/10 silk4 geo40981 Hunter_v3 ok g<"}
+{"i":16,"state":"Bay_Island_Test PLAYING 738.43,13.57 hp6/10 silk4 geo40981 Hunter_v3 ok g<","action":"u 1860 z*4 970"}
+{"i":16,"observed":"p20f331e27c4c  Bay_Island_Test PLAYING 737.73,13.57 hp6/10 silk4 geo40981 Hunter_v3 lock g>"}
+{"i":17,"state":"Bay_Island_Test PLAYING 737.73,13.57 hp6/10 silk4 geo40981 Hunter_v3 lock g>","action":"2100"}
+{"i":17,"observed":"p20f43774d604  Bay_Island_Test PLAYING 737.73,13.57 hp6/10 silk4 geo40981 Hunter_v3 lock g>"}
+{"i":18,"state":"Bay_Island_Test PLAYING 737.73,13.57 hp6/10 silk4 geo40981 Hunter_v3 lock g>","action":"2100"}
+{"i":18,"observed":"p20f4d0131664  Bay_Island_Test PLAYING 737.73,13.57 hp6/10 silk4 geo40981 Hunter_v3 lock g>"}
+{"i":19,"state":"Bay_Island_Test PLAYING 737.73,13.57 hp6/10 silk4 geo40981 Hunter_v3 lock g>","action":"2100"}
+{"i":19,"observed":"p20f56a4ac40c  Bay_Island_Test PLAYING 737.73,13.57 hp6/10 silk4 geo40981 Hunter_v3 lock g>"}
+{"i":20,"state":"Bay_Island_Test PLAYING 737.73,13.57 hp6/10 silk4 geo40981 Hunter_v3 lock g>","action":"2100"}
+{"i":20,"observed":"p20f60166a5e0  Bay_Island_Test PLAYING 737.73,13.57 hp6/10 silk4 geo40981 Hunter_v3 lock g>"}
+{"i":21,"state":"Bay_Island_Test PLAYING 737.73,13.57 hp6/10 silk4 geo40981 Hunter_v3 lock g>","action":"STOP 连续未推进"}

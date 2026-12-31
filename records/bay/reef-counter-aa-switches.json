@@ -1,0 +1,1 @@
+{"scene":"Bay_Island_Test","rows":[{"name":"Chime Sequence","next":1,"count":0,"done":false,"order":["chime A x2","chime B x3","chime C x1","chime D x1"]}],"hits":[{"frame":34319,"target":"chime A","src":"Slash","first":true,"next":0,"count":1,"done":false},{"frame":34329,"target":"chime A","src":"HornetCrestSwordQi","first":true,"next":1,"count":0,"done":false}]}

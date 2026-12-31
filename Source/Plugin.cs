@@ -10,9 +10,9 @@ using Object = UnityEngine.Object;
 
 namespace MiyabiHornetCrestCompat;
 
-[BepInPlugin(Id, "Miyabi + HornetCrest Visual Compatibility", "1.1.1")]
+[BepInPlugin(Id, "Miyabi + HornetCrest Visual Compatibility", "1.1.2")]
 [BepInDependency("customizer")]
-[BepInDependency("io.github.chenkehan.hornetcrest", "0.3.1")]
+[BepInDependency("io.github.chenkehan.hornetcrest", "0.3.2")]
 public sealed class Plugin : BaseUnityPlugin
 {
     public const string Id = "io.github.chenkehan.miyabi.hornetcrest.compat";
@@ -30,8 +30,8 @@ public sealed class Plugin : BaseUnityPlugin
         if (!File.Exists(Path.Combine(pack, "active.txt")))
         { Logger.LogWarning("Miyabi pack is inactive; compatibility patch disabled."); return; }
         var hc = Chainloader.PluginInfos["io.github.chenkehan.hornetcrest"];
-        if (hc.Metadata.Version != new Version(0, 3, 1))
-        { Logger.LogWarning("This compatibility patch targets HornetCrest 0.3.1 only; disabled."); return; }
+        if (hc.Metadata.Version != new Version(0, 3, 2))
+        { Logger.LogWarning("This compatibility patch targets HornetCrest 0.3.2 only; disabled."); return; }
         var customizer = Chainloader.PluginInfos["customizer"].Instance.GetType();
         var load = AccessTools.Method(customizer, "GetTexturePacks");
         var rail = hc.Instance.GetType().Assembly.GetType("HornetCrest.NativeHudRail");

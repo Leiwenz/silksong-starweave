@@ -44,3 +44,14 @@
 - 上次保存退出后的[实际出生点](bay/escape-restart.json)在逃生通道内，角色满血，念珠仍是 41,133。[向上过弯](bay/escape-rise.csv)时先按下与钩爪开始原生蓄力，再从右壁蹬跳，向左穿过狭缝。另一侧[下行](bay/escape-zigzag.csv)时先往左发钩爪，下落后往右冲刺。
 - 挥针打下[绞盘](bay/sub-switch.jpg)，游戏首先记录[潜艇解锁](bay/sub-switch.json)。跳进[舱口](bay/sub-hatch.jpg)，在[舱内](bay/sub-inside.jpg)休息，再用[航行装置](bay/sub-map.jpg)从加莫加去尖滩礁。首航前读取的 Steam 统计仍是 47/56。
 - 在[首航画面](bay/sub-travel.jpg)读取到[首次航行标记](bay/sub-travel.json)变为真。[到达尖滩礁](bay/sub-arrived.jpg)后，游戏报告上传完成，Steam 缓存由 47 变为 48，待提交数为 0。详见[前后核对与原始回执](voyager.txt)。游戏原生过场隐藏场景内角色，过场里的位置数据不代表可操作角色的位移。
+
+## 尖滩礁 · 先确认游戏是否接受敲击
+
+- 第一次在岛中部[落水](bay/reef-water.jpg)，复活后读到[丝茧里的 20,501 枚念珠](bay/reef-left.json)。重新登岛，经第一处高台到 (408,14) 附近，挥针[取回](bay/reef-recovered.jpg)。[遗失金额归零](bay/reef-recovered.json)，当时余额为 41,020。
+- 高处 B 从右侧靠近。下水游到竖井，沿墙交替跳上[右平台](bay/reef-wall.csv)，朝左分[第一段](bay/reef-b1.csv)、[第二段](bay/reef-b2.csv)过刺。折返时，从右边平台[用钩爪勾中网兜](bay/reef-claw-c.csv)，再于约 x402 上挑。
+- 虽有 [A](bay/chime-aa1.jpg)、[B](bay/chime-b2.jpg)、[C](bay/chime-c.jpg)、[D](bay/chime-d.jpg) 各自被击动的画面，最后等候未出现望远镜。这次不算解谜完成。之后加入只读观察，逐次记录原生 HitSequence 的计数。
+
+## 尖滩礁通过与堡垒交接
+
+- [机关读数](bay/reef-counter-aa-switches.json)显示近战和附赠剑气可在一次挥针内各触发一次。随后按 A 两次、B 三次、C 一次、D 一次复核计数，[机关完成](bay/fort-reached-switches.json)，从[望远镜](bay/fort-telescope.jpg)发现堡垒并[乘艇抵达](bay/fort-arrival.jpg)。
+- [堡垒第二间](bay/handoff-fort02.jpg)已手动暂停，猎人日志 163/258，Steam 48/56。见[交接、四段自动运行和接手记录](../docs/handoff.md)。本轮游戏使用 0.3.1，近战单击触发两次的问题已有离线修复，尚待新版本实机复核。

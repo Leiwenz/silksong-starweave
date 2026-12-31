@@ -49,7 +49,7 @@ def play(line, *,expect=None,show=True):
         try:
             resp=(ROOT/'done.txt').read_text(encoding='utf-8-sig').strip()
             if not resp.startswith(ident+" "):continue
-            if any(ident+" "+word in resp for word in ["safety","error","wrong room","input timeout","manual menu"]):
+            if any(ident+" "+word in resp for word in ["safety","error","wrong room","input timeout","manual menu","route stopped"]):
                 raise RuntimeError(resp)
             if 'snap' in cmd.split() and (ROOT/'screen.txt').read_text(encoding='utf-8-sig').strip()!=ident:continue
             if show:print(resp.split(" _UIManager")[0],flush=True)
