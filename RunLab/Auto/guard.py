@@ -22,7 +22,10 @@ _REVIEW_KEYS = {
     _UI + "ExitToMenuPrompt/Controls/YesButton": "z",
     _UI + "NewPauseMenuScreen/Container/Controls/OptionsButton": "d",
 }
-_TITLE_KEYS = {_GAME_START: "zu", _PROFILE_ONE: "z"}
+_TITLE_KEYS = {_GAME_START: "zu", _PROFILE_ONE: "z",
+               _UI + "MainMenuScreen/MainMenuButtons/QuitGameButton": "z",
+               _UI + "QuitGamePrompt/Controls/NoButton": "u",
+               _UI + "QuitGamePrompt/Controls/YesButton": "z"}
 
 
 def _checkpoint(expanded, before, now, scene, selected, at):
@@ -239,6 +242,8 @@ def _explicit_menu(expanded, before, now, scene, scope, selected, at):
         if (playing and not _selection(view) and selected[2] == "Closed" and key in "iT"):
             return
         if playing and not _selection(view) and selected[2] == "Tools" and key in "lrudzxjiTayw":
+            return
+        if playing and not _selection(view) and selected[2] == "Items" and key in "lrudxi":
             return
         raise StopInput("unexpected equipment screen")
     if not selected:

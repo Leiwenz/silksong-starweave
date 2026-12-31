@@ -39,6 +39,20 @@ def submit(cmd=GO, before=None, now=None, **options):
 
 
 class GuardTests(unittest.TestCase):
+    def test_title_quit_exact_paths(self):
+        room = "Menu_Title"
+        token = "p" + "3"*32
+        for page,key in (("MainMenuScreen/MainMenuButtons/QuitGameButton","z"),
+                         ("QuitGamePrompt/Controls/NoButton","u"),
+                         ("QuitGamePrompt/Controls/YesButton","z")):
+            view = "Menu_Title MAIN_MENU _UIManager/UICanvas/"+page
+            a,b = [frame(n,scene=room,state=view,id=token,xy="") for n in (1,2)]
+            opt = dict(scene=room,scope="checkpoint",at="",selected=(token,view,False))
+            cmd = f"here={room} menu 73:{key} 925:- snap status"
+            submit(cmd,a,b,**opt)
+            with self.assertRaises(StopInput):
+                submit(cmd.replace("73:"+key,"73:d"),a,b,**opt)
+
     def test_checkpoint_requires_one_reviewed_key_and_unchanged_frame(self):
         token = "p" + "1" * 32
         a, b = [paused(n, selected=EXIT, id=token) for n in (1, 2)]

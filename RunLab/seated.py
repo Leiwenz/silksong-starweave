@@ -24,6 +24,9 @@ def checked(q, ident, scene, done, screen, progress, fsms, bag):
     panel = inventory[0].strip()
     if panel == "Opened" and "Inventory/Tools|UI Tools|" in fsms:
         panel = "Tools"
+    elif (panel == "Opened" and "Inventory/Inv|UI Inventory|Activate" in fsms
+          and "Inventory/Inv|Inventory Proxy|Accept Input" in fsms):
+        panel = "Items"
     elif panel != "Closed":
         raise StopInput("unexpected inventory panel")
     return ident, q["state"], panel
