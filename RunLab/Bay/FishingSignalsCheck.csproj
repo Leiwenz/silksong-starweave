@@ -10,7 +10,7 @@
     <NoWarn>$(NoWarn);0618</NoWarn>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Include="FishingSignals.cs"/>
+    <Compile Include="FishingSignals.cs;FishingDrive.cs"/>
     <Compile Include="..\Pad\*.cs" Condition="'$(CheckPad)' == 'true'"/>
     <Reference Include="$(Managed)\Assembly-CSharp.dll;$(Managed)\Assembly-CSharp-firstpass.dll;$(Managed)\PlayMaker.dll;$(Managed)\TeamCherry*.dll;$(Managed)\UnityEngine*.dll;$(Managed)\Unity.TextMeshPro.dll;$(Managed)\Newtonsoft.Json.dll;$(GAMEDATA)\..\BepInEx\core\BepInEx.dll;$(GAMEDATA)\..\BepInEx\core\0Harmony.dll">
       <Private>false</Private>

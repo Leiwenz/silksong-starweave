@@ -8,21 +8,29 @@ using UnityEngine;
 namespace UnityEngine {
     public class Object {
         public string name;
+        public static Object[] TestScene = Array.Empty<Object>();
+        public static T[] FindObjectsByType<T>(FindObjectsInactive inactive, FindObjectsSortMode sort) => TestScene.OfType<T>().ToArray();
         public static implicit operator bool(Object x) => x != null;
     }
-    public class Component : Object { public bool isActiveAndEnabled = true; }
+    public class Component : Object {
+        public bool isActiveAndEnabled = true, enabled = true;
+        public GameObject gameObject = new GameObject();
+        public Transform transform => gameObject.transform;
+        public T[] GetComponents<T>() where T:Component => gameObject.components.OfType<T>().ToArray();
+    }
     public class GameObject : Object {
         public bool activeInHierarchy = true;
+        public UnityEngine.SceneManagement.Scene scene = new UnityEngine.SceneManagement.Scene {isLoaded=true,name="test"};
         public Transform transform = new Transform();
         public List<Component> components = new List<Component>();
         public void GetComponents<T>(List<T> list) where T:Component => list.AddRange(components.OfType<T>());
         public T GetComponent<T>() where T:Component => components.OfType<T>().FirstOrDefault();
     }
     public class Transform { public (float x, float y) position; }
-    public static class Time { public static float timeScale = 1; }
+    public static class Time { public static float timeScale = 1, time; }
 }
 namespace UnityEngine.SceneManagement {
-    public struct Scene { public int handle; }
+    public struct Scene { public int handle; public bool isLoaded; public string name; public bool IsValid()=>true; }
     public static class SceneManager { public static Scene current; public static Scene GetActiveScene() => current; }
 }
 namespace HutongGames.PlayMaker {
@@ -54,13 +62,15 @@ namespace HutongGames.PlayMaker {
 public sealed class PlayMakerFSM : Component {
     private Fsm fsm;
     public string FsmName;
+    public FsmVariables FsmVariables => fsm.Variables;
     public PlayMakerFSM(Fsm model, string name="Control") { fsm=model; FsmName=name; }
 }
 public sealed class HeroController : Component {
     public static HeroController UnsafeInstance;
+    public bool acceptingInput = true;
     public PlayMakerFSM toolsFSM;
     public State cState = new State();
-    public sealed class State { public bool lineCasterActive; }
+    public sealed class State { public bool lineCasterActive, dead, hazardDeath, recoiling, swimming, transitioning; public bool onGround=true; }
 }
 public sealed class GameManager : Component {
     public static GameManager UnsafeInstance;
@@ -157,5 +167,6 @@ public static class Simulated {
         Check(!FishingSignals.Read().PickupActive,"Scene cleanup");
         Check(!FishingSignals.Read(null).Valid,"Unload");
         Console.WriteLine($"Simulated fishing signal checks passed: {checks}");
+        DriveTests.Run();
     }
 }

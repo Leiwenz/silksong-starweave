@@ -3,7 +3,6 @@ import time,shutil
 from pathlib import Path
 from controller import ROOT,data,play,read
 def step(cmd):
-    if "PAUSED" in data()["state"]:cmd="menu 80:p 560:- "+cmd
     play(cmd+" scan near status",expect="Bay_Island_Clam")
     pos=tuple(map(float,data("status")["xy"].split(",")))
     time.sleep(1.1)
@@ -25,7 +24,7 @@ def climb():
     x,y=map(float,data()["xy"].split(","))
     if y<12 and x<358:
         if x<351:
-            x,y=step("safe 220:rj 390:r 4200:rc:x>352.45 590")
+            x,y=step("normal 220:rj 390:r 4200:rc:x>352.45 590")
         if not (348<x<358):return
         x,y=step("1150:~354.56 210 90:a 1390")
         if not wind(358.8):
@@ -44,4 +43,11 @@ def climb():
     if 69<y<72 and 309<x<320:
         x,y=step("880:~315.75 260 75:a 1190")
         print("Fourth current ready:",wind(319.25),flush=True)
+        if not wind(319.25):return
+        x,y=step("trace 880:rj:x>319.13 70 2260:j:y>89.1 130:lj 315:lc 700:l:x<307.2 160:lj 750:l:x<303.6 140:lda 390:l:x<301.92 110 390:j 60 2110:j:y>109.1")
+    if 106<y<112 and 300<x<304:
+        x,y=step("trace 1540:j:y>110.95 58:rj 700:rc:x>311.85 540:rs:x>319.7 165:ra 490:rj:x>324.8 240:rda 78 350:j 55 2070:j:y>133.5")
+    if 131<y<139 and 319<x<329:
+        x,y=step("trace 630:lj 1250:l:x<319.8 340 820:* 500 room journal")
+        print("Upper ledge",x,y,"check for enemies before continuing",flush=True)
 if __name__=='__main__':climb()

@@ -10,6 +10,8 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="..\FishingSignals.cs" Link="FishingSignals.cs"/>
+    <Compile Include="..\FishingDrive.cs" Link="FishingDrive.cs"/>
+    <Compile Include="DriveTests.cs"/>
     <Compile Include="Simulated.cs" />
   </ItemGroup>
 </Project>

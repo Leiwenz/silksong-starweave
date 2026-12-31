@@ -22,13 +22,23 @@ def expand(s):
         else:
             chunks.append(w)
     return " ".join(chunks)
+def protect_menu(cmd,now):
+    if "menu" in cmd.split() or not re.search(r"(?:^| )\d+:",cmd):
+        return cmd
+    view=now["state"]
+    if "PAUSED" in view or "/pause" in view:
+        if not now.get("autoPaused") or not re.search(r"/NewPauseMenuScreen/Container/Controls/(?:Options|Continue)Button$",view):
+            raise RuntimeError("Manual menu, no input sent")
+        if view.endswith("/OptionsButton"):
+            return "menu 77:p 660:-:ready 57:- "+cmd
+    return cmd
 def play(line, *,expect=None,show=True):
     if not (ROOT/"session.on").exists():raise RuntimeError('SilkPad is not armed')
     if expect:
         now=data()
         if now["scene"]!=expect:raise RuntimeError('unexpected room '+now['state'])
         line=f"here={expect} "+line
-    cmd=expand(line)
+    cmd=protect_menu(expand(line),data())
     ident=f"p{time.time_ns()%100000000000000:x}"
     tmp=ROOT/(ident+".part")
     tmp.write_text(ident+" "+cmd,"utf-8")
@@ -41,7 +51,7 @@ def play(line, *,expect=None,show=True):
         try:
             resp=(ROOT/'done.txt').read_text(encoding='utf-8-sig').strip()
             if not resp.startswith(ident+" "):continue
-            if any(ident+" "+word in resp for word in ["safety","error","wrong room","input timeout"]):
+            if any(ident+" "+word in resp for word in ["safety","error","wrong room","input timeout","manual menu"]):
                 raise RuntimeError(resp)
             if 'snap' in cmd.split() and (ROOT/'screen.txt').read_text(encoding='utf-8-sig').strip()!=ident:continue
             if show:print(resp.split(" _UIManager")[0],flush=True)
