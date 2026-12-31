@@ -1,0 +1,76 @@
+Unresolved: 0
+PASS Reviewed reference manifest
+PASS Extracted game, engine and assembly match build target
+PASS 28 verified reference Inputs
+PASS 4 verified reference Outputs
+PASS HUD matches the pixel-verified extraction
+PASS Customizer hook signature
+PASS HornetCrest assembly 0.3.0
+PASS HornetCrest loader ID and version
+PASS Replacement dash postfix parameter and return signature
+PASS 1.1 pickup popup signature
+PASS 1.1 tool toggle signature
+PASS 1.1 active vignette selection
+PASS All three visual modes
+PASS Glow pass has no particle, damage or save calls
+PASS Optical shader and time envelope present
+PASS Visual mode hotkey polled
+PASS HornetCrest ring hook exists uniquely with expected signature
+PASS Harmony private field binding _ring
+PASS Harmony private field binding _renderer
+PASS Harmony private field binding _emptySprite
+PASS Resolved 87 distinct literal Harmony member names in compiled plugins
+PASS Miyabi plugin version matches assembly
+PASS Miyabi plugin requires HornetCrest 0.3.0
+PASS Runtime guard accepts the same HornetCrest version
+PASS All visual fields exist in installed TK2D
+PASS Original collider metadata, attachments and sprite names preserved
+PASS No save data or animation-clip modification references
+PASS Current skin focus donor poses are visible
+PASS Nontransparent donor pose 6
+PASS Nontransparent donor pose 8
+PASS Nontransparent donor pose 9
+PASS Nontransparent donor pose 10
+PASS Nontransparent donor pose 11
+PASS Nontransparent donor pose 12
+PASS Nontransparent donor pose 13
+PASS Nontransparent donor pose 14
+PASS Nontransparent rage donor
+PASS All eight target frames: Reserve_Bind_Ground
+PASS All eight target frames: Reserve_Bind_Air
+PASS All seven twirl target frames
+PASS Both rage startup frames
+PASS Exact six orb fill and four flash definitions targeted
+PASS Miyabi release 1.1.0
+PASS Verified native HUD PNG embedded byte-for-byte
+PASS Windows Steam 1.1.33502 game assembly
+PASS Actual SilkChargeEnd hook signature
+PASS Private input field exists
+PASS Hero visual and dash reflection targets
+PASS Inherited charge attack configuration fields
+PASS Save-load and hero cleanup overloads
+PASS Combo and inheritance damage method overloads
+PASS HUD and innate tool method overloads
+PASS Handoff uses actual native dash-end event
+PASS Allowed sprint states handle requested event
+PASS Sprint hook follows actual control and animation cleanup
+PASS Silk charge returns to a valid dash handoff state
+PASS Separate native challenge and grounded Taunt routes
+PASS Native Beast and standard Taunt voice routes
+PASS Ring voice and unique Taunt tail sound
+PASS Enabled Taunt payment uses the native one-silk cost variable
+PASS Native silk payment and voice occur before combined gate
+PASS Silkless path distinguished by native method marker
+PASS Native Taunt payment and distinct Taunt Thread binding preserved
+PASS Exact extra payment and competing parry voice targets
+PASS Native parry thread selector, flash and prepare sound present
+PASS Both normal and zap Cross Stitch thread objects available
+PASS Real enemy-triggered counter retains clash sound and native Cross Slash animation
+PASS Entire native counter/recovery graph has no hidden second silk deduction
+PASS Native success/interruption cleanup covers both thread effects
+PASS Taunt enemy notification, noise and both audio actions preserved
+PASS Ring branch retains original ring mechanics and voice
+PASS Inheritance gate requires worn HornetCrest AND acquired crest
+PASS Compiled synergy checks Shaman identity
+PASS Compiled combined entry commits native Taunt buff
+Static binary/asset checks: 74 passed. Static checks only for 1.1.33502.

@@ -1,0 +1,64 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+  Imports silksong path properties only if present in order to allow CI builds. The file should be gitignored.
+  If you are checking out from git and need to create a new one, you can use `dotnet new silksongpath` to generate one.
+  -->
+  <Import Condition="Exists('SilksongPath.props')" Project="SilksongPath.props" />
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion><AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>enable</Nullable>
+    <EnableNETAnalyzers>True</EnableNETAnalyzers>
+    <AnalysisMode>recommended</AnalysisMode>
+    <!-- Ignore warning about processor architecture mismatch with PlayMaker ConditionalExpression -->
+    <NoWarn>$(NoWarn);MSB3270</NoWarn>
+
+    <RestorePackagesWithLockFile>True</RestorePackagesWithLockFile>
+    <RestoreLockedMode Condition="'$(CI)' == 'true'">True</RestoreLockedMode>
+
+    <!-- Shortens and anonymizes paths in debug symbols relative to the project directory. Breakpoints will not work, however. -->
+    <PathMap Condition="'$(Configuration)' == 'Release'">$(MSBuildProjectDirectory)=/</PathMap>
+
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
+    <RepositoryUrl>https://github.com/Leiwenz/silksong-starweave</RepositoryUrl>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GameRoot Condition="'$(GameRoot)' == ''">$(SilksongFolder)</GameRoot>
+    <Managed>$(GameRoot)\Hollow Knight Silksong_Data\Managed</Managed>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Hamunii.BepInEx.AutoPlugin" Version="2.0.1" PrivateAssets="all" />
+    <Reference Include="..\BuildRefs\refs\*.dll;$(Managed)\Assembly-CSharp-firstpass.dll;$(Managed)\TeamCherry.NestedFadeGroup.dll;$(Managed)\UnityEngine*.dll;$(Managed)\Unity.TextMeshPro.dll;$(Managed)\Unity.InputSystem.dll;$(Managed)\Newtonsoft.Json.dll;$(GameRoot)\BepInEx\core\BepInEx.dll;$(GameRoot)\BepInEx\core\0Harmony.dll">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+  <!-- All artwork ships inside the DLL so a copied plugin folder is all that is needed. -->
+  <ItemGroup>
+    <!-- Legacy self-drawn crest art, kept for the IconSource=Custom switch. -->
+    <EmbeddedResource Include="Resources\crest_hornet.png" LogicalName="HornetCrest.crest_hornet.png" />
+
+    <!-- The three crest drawings selected for the three Hunter tiers (100ppu, centred pivot). -->
+    <EmbeddedResource Include="Resources\crest_stage_1.png" LogicalName="HornetCrest.crest_stage_1.png" />
+    <EmbeddedResource Include="Resources\crest_stage_2.png" LogicalName="HornetCrest.crest_stage_2.png" />
+    <EmbeddedResource Include="Resources\crest_stage_3.png" LogicalName="HornetCrest.crest_stage_3.png" />
+
+    <!-- HUD assets: the three permanent bases, the real 96-frame silk-mother growth atlas,
+         its per-tier loss atlas, the fixed functional layer and the real shatter particle. -->
+    <EmbeddedResource Include="Resources\hud_base_1.png" LogicalName="HornetCrest.hud_base_1.png" />
+    <EmbeddedResource Include="Resources\hud_base_2.png" LogicalName="HornetCrest.hud_base_2.png" />
+    <EmbeddedResource Include="Resources\hud_base_3.png" LogicalName="HornetCrest.hud_base_3.png" />
+    <EmbeddedResource Include="Resources\hud_growth_atlas.png" LogicalName="HornetCrest.hud_growth_atlas.png" />
+    <EmbeddedResource Include="Resources\hud_loss_atlas.png" LogicalName="HornetCrest.hud_loss_atlas.png" />
+    <EmbeddedResource Include="Resources\hud_functional.png" LogicalName="HornetCrest.hud_functional.png" />
+    <EmbeddedResource Include="Resources\hud_tool_fragment.png" LogicalName="HornetCrest.hud_tool_fragment.png" />
+    <EmbeddedResource Include="Resources\hud_animation.json" LogicalName="HornetCrest.hud_animation.json" />
+    <EmbeddedResource Include="Resources\hud_evolution_1.png" LogicalName="HornetCrest.hud_evolution_1.png" />
+    <EmbeddedResource Include="Resources\hud_evolution_2.png" LogicalName="HornetCrest.hud_evolution_2.png" />
+    <EmbeddedResource Include="Resources\hud_protected_mask.png" LogicalName="HornetCrest.hud_protected_mask.png" />
+    <EmbeddedResource Include="Resources\hud_lost_blades.png" LogicalName="HornetCrest.hud_lost_blades.png" />
+    <EmbeddedResource Include="Resources\hud_crack.png" LogicalName="HornetCrest.hud_crack.png" />
+    <EmbeddedResource Include="Resources\hud_blade_growth.png" LogicalName="HornetCrest.hud_blade_growth.png" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,43 @@
+PASS 01 empty meter denies both options
+PASS 02 one swing with multiple targets or needles pays once
+PASS 03 only one additional credit for kills
+PASS 04 two knots cannot burst
+PASS 05 capacity holds at three
+PASS 06 guard spends all three
+PASS 07 one payment cannot also power a burst
+PASS 08 guard blocks charging for 4.5 gameplay seconds
+PASS 09 guard recovery ends exactly on time
+PASS 10 active burst can spend full knots
+PASS 11 burst cannot be instantly refunded
+PASS 12 burst recovery ends before a second
+PASS 13 effective hits refresh the 12 second window
+PASS 14 expired knots cannot guard between frames
+PASS 15 session reset drops knots and timers
+PASS 16 tier 1 normal count
+PASS 17 tier 1 ordinary needle follows nail damage
+PASS 18 tier 1 burst count and multiplier
+PASS 19 tier 1 burst separated inside the fan
+PASS 20 tier 1 burst is symmetrical
+PASS 21 tier 2 normal count
+PASS 22 tier 2 ordinary needle follows nail damage
+PASS 23 tier 2 burst count and multiplier
+PASS 24 tier 2 burst separated inside the fan
+PASS 25 tier 2 burst is symmetrical
+PASS 26 tier 3 normal count
+PASS 27 tier 3 ordinary needle follows nail damage
+PASS 28 tier 3 burst count and multiplier
+PASS 29 tier 3 burst separated inside the fan
+PASS 30 tier 3 burst is symmetrical
+PASS 31 final tier has two lighter symmetric flankers
+PASS 32 real controller attack handles direction, counter and slash
+PASS 33 guard arguments match the installed six-parameter damage call
+PASS 34 exactly one native pearl anchor in TakeDamage
+PASS 35 guard follows immunity, Bell Bind and dice, before damage and recoil
+PASS 36 native call has a managed reference to the actual damage argument
+PASS 37 only standard Hit is used, no death, invulnerability or recursive strike calls
+PASS 38 no direct writes to player progression, hero state or enemy health
+PASS 39 bounded swept contacts and local target search
+PASS 40 executed production transpiler preserves native pearl call and its incoming label
+PASS 41 guard injection loads amount by reference and keeps flags
+PASS 42 injected call signature is stack neutral
+Combat verification passed (42 assertions).
