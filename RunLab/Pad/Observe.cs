@@ -13,7 +13,8 @@ public sealed partial class SilkPad
     readonly RaycastHit2D[] surfaces=new RaycastHit2D[24];
     static readonly ContactFilter2D groundFilter=new ContactFilter2D { useTriggers=false,useLayerMask=true,layerMask=(1<<8)|(1<<25)|(1<<28) };
     static readonly ContactFilter2D bodyFilter=new ContactFilter2D { useTriggers=true,useLayerMask=true,layerMask=~0 };
-    bool pauseIdle,autoPaused,tracing;
+    bool pauseIdle,autoPaused,tracing,allowMenu,awaitResume;
+    float resumeDeadline;
     int seenHP,misses;
     float idleAt,pauseUp,lastTry,traceAt,started,lastHurt=-20f,lastSafety,guardGrace;
     readonly StringBuilder trace=new StringBuilder();
@@ -26,15 +27,41 @@ public sealed partial class SilkPad
         (s.onGround?"G":"")+(s.jumping?"J":"")+(s.doubleJumping?"2":"")+(s.dashing?"D":"")+(s.isSprinting?"R":"")+
         (s.attacking?"A":"")+(s.wallSliding?"W":"")+(s.touchingWall?"C":"")+(s.swimming?"S":"")+(s.hazardDeath?"H":"")+
         (s.isBinding?"B":"")+(s.recoiling?"!":"")+(s.falling?"F":"")+(s.superDashing?"V":"")+(s.floating?"P":"");
-    void IdleReset(string[] tokens){
-        var g=GameManager.instance;
+    bool IdleReset(string[] tokens){
+        var g=GameManager.UnsafeInstance;
         var first=tokens.Skip(1).FirstOrDefault(k=>k.Contains(":"));
-        if(first==null)return;
-        if(autoPaused&&g!=null&&g.isPaused&&Selected().EndsWith("/ContinueButton")&&first.Split(':')[1]!="p"&&
-            !tokens.Contains("menu")){
+        allowMenu=tokens.Contains("menu"); awaitResume=false;
+        if(first==null)return true;
+        if(g!=null&&g.isPaused&&!allowMenu){
+            string view=Selected();
+            if(!autoPaused||!view.Contains("/NewPauseMenuScreen/Container/Controls/")||
+               !(view.EndsWith("/ContinueButton")||view.EndsWith("/OptionsButton")))return false;
+            awaitResume=true;resumeDeadline=Time.realtimeSinceStartup+.75f;
             steps.Enqueue("85:p");steps.Enqueue("650:-:ready");steps.Enqueue("44:-");
         }
         autoPaused=false; pauseUp=0;guardGrace=Time.realtimeSinceStartup+.4f;misses=0;
+        return true;
+    }
+    bool ManualPause(float t){
+        var g=GameManager.UnsafeInstance;
+        if(allowMenu||g==null)return false;
+        if(!g.isPaused){awaitResume=false;return false;}
+        return !awaitResume||t>=resumeDeadline||!Selected().Contains("/NewPauseMenuScreen/");
+    }
+    bool ImmediateDanger(HeroController h){
+        Vector2 here=h.transform.position;
+        int n=Find(here,4.25f);
+        for(int i=0;i<n;i++){
+            var c=hits[i];
+            if(Harm(c)==null||c.transform.IsChildOf(h.transform))continue;
+            Vector2 delta=c.ClosestPoint(here)-here;
+            if(delta.sqrMagnitude<=1.45f*1.45f)return true;
+            var rb=c.attachedRigidbody;
+            if(rb!=null&&Vector2.Dot(rb.linearVelocity,delta)<-1.4f)return true;
+            var foe=c.GetComponentInParent<HealthManager>();
+            if(foe!=null&&!foe.isDead&&foe.hp>0&&delta.sqrMagnitude<8.4f)return true;
+        }
+        return false;
     }
     int Find(Vector2 from,float radius)=>Physics2D.OverlapCircle(from,radius,bodyFilter,hits);
     static DamageHero Harm(Collider2D col){
@@ -62,7 +89,7 @@ public sealed partial class SilkPad
         Put("bag.json",new{p.CurrentCrestID,p.nailUpgrades,items,tools});
     }
     void Nearby(){
-        var h=HeroController.instance;if(h==null)return;
+        var h=HeroController.UnsafeInstance;if(h==null)return;
         Vector2 o=h.transform.position;
         var samples=new List<object>(); var floor=new List<float>();
         for(int i=-16;i<=16;i++)floor.Add(Surface(o+new Vector2(i,.32f),Vector2.down,22));
@@ -86,14 +113,14 @@ public sealed partial class SilkPad
         float t=Time.realtimeSinceStartup;
         string s=Scene();
         if(s!=activeScene){activeScene=s;switchedAt=t;File.AppendAllText(Path.Combine(Root,"rooms.txt"),DateTime.Now.ToString("HH:mm:ss.fff")+" "+s+"\n");}
-        var h=HeroController.instance;
+        var h=HeroController.UnsafeInstance;
         Rigidbody2D rb=h!=null?h.GetComponent<Rigidbody2D>():null;
         var data=new{time=DateTime.Now.ToString("HH:mm:ss.fff"),id,current,key=keys,remaining=steps.Count,frame=Time.frameCount,scene=s,age=Math.Round(t-switchedAt,2),state=State(),xy=h!=null?Pos(h.transform.position):"",velocity=rb!=null?Pos(rb.linearVelocity):"",flags=h!=null&&h.cState!=null?Flags(h.cState):"",focused=Application.isFocused,connected,ticks=InControl.InputManager.CurrentTick,autoPaused};
         try{Put("state.json",data);}catch(IOException){if(force)throw;}
         if(force)Put("status.json",data);
     }
     void Observe(float t){
-        var h=HeroController.instance;var p=PlayerData.instance;var g=GameManager.instance;
+        var h=HeroController.UnsafeInstance;var p=PlayerData.instance;var g=GameManager.UnsafeInstance;
         if(pauseUp>0&&t>=pauseUp){if(keys=="p")keys="";pauseUp=0;}
         if(h==null||h.cState==null||g==null||p==null)return;
         var s=h.cState;
@@ -110,7 +137,7 @@ public sealed partial class SilkPad
         lastSafety=t;
         bool critical=p.health<=2&&t-lastHurt<1.2f;
         bool risk=!held&&t-idleAt>.28f&&(s.swimming||s.inAcid||(!s.onGround&&h.acceptingInput)||t-lastHurt<1f||
-            (h.acceptingInput&&(pauseIdle||Danger(h,8f))));
+            (h.acceptingInput&&(pauseIdle||ImmediateDanger(h))));
         if(!(risk||critical)||(!s.swimming&&!h.acceptingInput&&!critical))return;
         if(held){steps.Clear();held=false;current="";if(tracing)EndTrace();Save("done.txt",id+" safety "+State());}
         keys="p";autoPaused=true;pauseUp=t+.075f;lastTry=t;

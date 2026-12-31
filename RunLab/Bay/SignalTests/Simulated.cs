@@ -118,7 +118,7 @@ public static class Simulated {
         v.BoolVariables=new [] {new FsmBool{Name="Is Inventory Open",Value=true},new FsmBool{Name="Can Short Throw",Value=true}};
         b.GameObjectVariables=new [] { new FsmGameObject{Name="Reelbug",Value=bug} };
         b.BoolVariables=new [] {new FsmBool{Name="Reelbug Hooked"},new FsmBool{Name="Landed",Value=true}};
-        b.StringVariables=new [] {new FsmString{Name="Catch Difficulty",Value="Hard"}};
+        b.StringVariables=new [] {new FsmString{Name="Catch Difficulty",Value="Hard"},new FsmString{Name="Reelbug Behaviour",Value="Boss"}};
         b.IntVariables=new [] {new FsmInt{Name="Nibbles",Value=3},new FsmInt{Name="Attack HP",Value=10}};
         b.FloatVariables=new [] {new FsmFloat{Name="Hooked Time",Value=.65f},new FsmFloat{Name="Attack Timeout",Value=.8f},new FsmFloat{Name="Wait Time",Value=8}};
         c.GameObjectVariables=new [] {new FsmGameObject{Name="Reelbug Pickup",Value=pick}};
@@ -129,6 +129,7 @@ public static class Simulated {
         Check(FishingSignals.Read().CanShortThrow,"Charge");
         tool.Set("Caster Fishing");bait.Set("Wait For Reelbug");
         s=FishingSignals.Read();
+        Check(!s.Boss,"No disclosure before a bite");
         Check(s.Landed&&!s.CanReel&&s.LureX==30&&s.LureY==14&&s.WaitSeconds==8,"Wait and lure");
         foreach (var state in new [] {"False Nibble","Nibble","Nibble Pull","Nibble Pause","Nibble Fail","Depleted","Hooked Fail"}) {
             bait.Set(state);
@@ -136,6 +137,7 @@ public static class Simulated {
         }
         tool.Set("Caster Hook");bait.Set("Hooked",.15f);
         s=FishingSignals.Read();
+        Check(s.Boss&&s.Difficulty=="Hard","Boss behavior distinct from Catch Difficulty");
         Check(s.CanReel&&s.Hooked&&!s.Won&&s.AttackHP==10&&s.Item==null&&Math.Abs(s.WindowLeft-.50f)<.001f,"First strike");
         v.BoolVariables[0].Value=false;Check(!FishingSignals.Read().CanReel,"Inventory open");
         v.BoolVariables[0].Value=true;gm.isPaused=true;Check(!FishingSignals.Read().CanReel,"Pause");

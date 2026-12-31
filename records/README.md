@@ -28,3 +28,13 @@
 - 在酒馆和[皮普交谈](bay/peep.jpg)接到[漂流之虫](bay/raft-quest.jpg)，乘船到捕捞者木筏。通过[遭遇战](bay/raft-fight-screen.jpg)后再次调查，出现[祈愿完成](bay/raft-solved.jpg)，再获得[避雷球](bay/raft-bulb.jpg)。此时[猎人日志](bay/raft-solved-journal.json)为 161/258，鼓风蚌已完成。祈愿结算时物品标记尚未变动，后续对话结束才记录[拾取](bay/raft-bulb.json)。
 - 选择加莫加航线，支付 70 念珠并在[抵达](bay/gamorga-boat.jpg)后确认[船虫已收到避雷球](bay/gamorga-boat.json)。左侧受雷击，改走中间的[竖井](bay/gamorga-first-shaft.csv)，接着点亮[第一条线路](bay/gamorga-power-1.jpg)。原生钩爪接二段跳时机过晚会落到下方地刺。[调整后的输入](bay/gamorga-cross.csv)成功落在上层，从这里向左找到[第二个转轮](bay/gamorga-power-2.jpg)。两个转轮均进入 Open Mechanism。
 - 早期逐步测试每段自动暂停。更改后使用 normal，并在发键前确认当前菜单。00:06:44 有一段操作与选项页重叠，该次未发生位移，无法仅靠日志确认菜单项有无改变。跨日记录沿用[同一次会话](inputs/2026-12-31-233245-live.txt)的原文件名。
+
+- 从水面附近的平台冲刺、二段跳和钩爪仍然够不到外海转轮所在的小岛。回头走[高台路线](bay/gamorga-east.csv)，在高约 85 的平台右端起跳，使用原生二段跳、冲刺、钩爪和长按跳开伞。实录中一段稳定的水平速度约 8.5，下降速度约 6，在 [x483 落地](bay/gamorga-glide.csv)后挥针转动[第三处机关](bay/gamorga-power-3.jpg)。[三处转轮的现场状态](bay/gamorga-power.txt)均为 Open Mechanism。
+- 返回中央竖井，从约 (310,88) 起跳，横冲过尖刺并[沿右壁蹬墙](bay/gamorga-wall.csv)，再蹬左跳切入[上半段窄道](bay/gamorga-squeeze.csv)。在[塔顶](bay/gamorga-lab-door.jpg)互动，确认[门开](bay/gamorga-open.jpg)。进入实验室分别拿到[研究者钥匙](bay/researcher-key.jpg)和[加莫加地图](bay/gamorga-map.jpg)。随后从高台[向西滑翔](bay/gamorga-return.csv)回船休息。
+- 正常返回标题并关闭游戏，更新本地控制器。重启重新选择一号存档后核对到 Bay Island Lab Key × 1、Simple Key × 1，塔顶已开启。首次复测能读到加莫加西侧鱼池的三个候选种，投线器未装备。
+
+## 生质拉克斯与坍塌通道
+
+- [新会话](inputs/2027-01-01-002047-live.txt)前往中央地板锁，确认[使用研究者钥匙](bay/researcher-use.jpg)。进[地下实验室](bay/gamorga-basement.jpg)后简易钥匙仍为 1。沿途击破啄虫后，坐[地下长椅](bay/basement-bench.jpg)。
+- 下层检查后[坠入水中](bay/laks-fall.csv)。本场对手为[生质拉克斯](bay/laks-name.jpg)。初始头部 950 血，角色一度只剩 1 血，在[空中缚丝](bay/laks-bind.csv)后回到 8 血。再次交换伤害并治疗，接下来一次观测的[头部血量为 370](bay/laks-roar-room.json)。按键持续以出水跳、二段跳、挥针为主，随后[打入死亡演出](bay/laks-finish.jpg)。
+- [战后日志](bay/laks-dead-journal.json)完成 162/258，生质拉克斯已从缺口中移除。[潜艇仍未解锁](bay/laks-dead.json)。逃生途中在上升弯道被落石和地刺打至 1 血，5 丝无法缚丝，主动从游戏菜单保存退出。

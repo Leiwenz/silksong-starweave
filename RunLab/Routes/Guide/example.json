@@ -1,0 +1,26 @@
+{
+  "step": 2,
+  "room": {
+    "scene": "Tut_01",
+    "state": "Tut_01 PLAYING/pause 1.00,32.55 hp5/5 silk3 geo0 Hunter lock g>",
+    "gates": [
+      {"name": "left2", "xy": "-0.50,33.00", "to": "Tut_02", "gate": "right1", "door": false, "closed": false},
+      {"name": "left3", "xy": "-0.50,14.00", "to": "Tut_02", "gate": "right2", "door": false, "closed": false},
+      {"name": "right2", "xy": "80.50,38.00", "to": "Tut_01b", "gate": "left2", "door": false, "closed": false}
+    ],
+    "foes": [],
+    "timer": 65.25,
+    "player": {
+      "playTime": 20.5, "maxHealth": 5, "silkMax": 9, "completionPercentage": 0, "respawnScene": "Tut_01",
+      "hasDash": false, "hasWalljump": false, "hasBrolly": false, "hasDoubleJump": false,
+      "hasHarpoonDash": false, "hasNeedolin": false, "nailDamage": 5, "mode": "On"
+    },
+    "enabledStates": ["onGround", "facingRight"],
+    "weave": "",
+    "movement": "native"
+  },
+  "progress": {"hasDash": false, "blackThreadWorld": false, "nailUpgrades": 0, "defeatedMossMother": false},
+  "bag": {"CurrentCrestID": "Hunter", "nailUpgrades": 0, "items": [], "tools": [
+    {"name": "Silk Spear", "type": "Skill", "owned": false, "equipped": false, "uses": 0}
+  ]}
+}

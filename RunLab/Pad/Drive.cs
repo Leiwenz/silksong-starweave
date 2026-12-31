@@ -11,7 +11,8 @@ public sealed partial class SilkPad
     bool extraJump;
     Vector2 join;
     string aiCtrl="";
-    float nextCmd,firstAir,holdThrough,since,targetY;
+    float nextCmd,firstAir,holdThrough,targetY;
+    FishingDrive rod;
     int phase;
     void AimStart(float t){
         mode=keys[0];steerKeys=keys.Substring(1);
@@ -21,15 +22,16 @@ public sealed partial class SilkPad
             steerKeys=coord.Length>2?coord[2]:"";
         }
         if(mode=='%')targetY=string.IsNullOrEmpty(steerKeys)?9999f:float.Parse(steerKeys,Inv);
-        nextSense=nextCmd=0;lastSeen=t;firstAir=0;phase=0;holdThrough=0;since=Time.time;aiCtrl="";
+        nextSense=nextCmd=0;lastSeen=t;firstAir=0;phase=0;holdThrough=0;aiCtrl="";
+        if(mode=='?')rod=new FishingDrive(steerKeys,Math.Min(42f,end-t-.1f));
         extraJump=false;
-        var hero=HeroController.instance;
+        var hero=HeroController.UnsafeInstance;
         if(hero!=null)join=hero.transform.position;
         Aim(t);
     }
     bool Aim(float t){
-        var h=HeroController.instance;
-        if(h==null||h.cState==null||Scene()!=goalScene||h.cState.dead||h.cState.hazardDeath||GameManager.instance==null||GameManager.instance.isPaused){keys="";return true;}
+        var h=HeroController.UnsafeInstance;
+        if(h==null||h.cState==null||Scene()!=goalScene||h.cState.dead||h.cState.hazardDeath||GameManager.UnsafeInstance==null||GameManager.UnsafeInstance.isPaused){keys="";return true;}
         var s=h.cState;Vector2 pos=h.transform.position;
         if(mode=='*'){keys=steerKeys+Swing(t);return false;}
         if(mode=='?')return Reel(t);
@@ -130,16 +132,9 @@ public sealed partial class SilkPad
         return t-lastAttack<.07f?"a":"";
     }
     bool Reel(float t){
-        var h=HeroController.instance;
-        if(h==null)return true;
-        var fsm=h.GetComponents<PlayMakerFSM>().FirstOrDefault(f=>f.FsmName=="Tools");
-        string state=fsm!=null?fsm.ActiveStateName:"";
-        keys="";
-        if(state=="Caster Hook"||state=="Caster Attack"){
-            if(phase==0||Time.time-since>.219f){phase=1;since=Time.time;}
-            if(Time.time-since<.067f)keys=steerKeys=="a"?"a":"f";
-        }
-        if(state.StartsWith("Caster "))lastSeen=t;
-        return t-lastSeen>.65f;
+        var d=rod.Tick(HeroController.UnsafeInstance,t);
+        keys=d.Keys;
+        if(d.Done)message=d.Reason+" "+d.Item+" "+d.Dx.ToString("0.00",Inv)+","+d.Dy.ToString("0.00",Inv);
+        return d.Done;
     }
 }

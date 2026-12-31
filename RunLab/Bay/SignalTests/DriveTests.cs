@@ -143,6 +143,10 @@ public static class DriveTests
         var depleted=F(0,"Caster Fishing");depleted.Signal.InputGate=true;depleted.Signal.Lure="Depleted";
         Expect(open.Tick(depleted).Keys=="f","Intentional retrieval when empty");
         Empty(open.Tick(F(.6f)),"depleted");
+        var boss=new FishingDrive("watch");var special=Bite(0,12);special.Signal.Boss=true;
+        Expect(boss.Tick(special).Keys=="f","Boss still requires a pull");
+        var won=F(.25f,"Reel In");won.Signal.Won=true;
+        Empty(boss.Tick(won),"boss-hooked");
         var max=new FishingDrive("watch");Output r=default;
         for(int n=0;n<25;n++)r=max.Tick(Bite(n*.25f));
         Empty(r,"pull-limit");
@@ -230,8 +234,39 @@ public static class DriveTests
         Expect(FishingWaters.Read(hero,missing,2).Single().Needed.Single()=="Blue","Blue filter");
         water.CanCatchReelbug=false;Expect(FishingWaters.Read(hero,null,0).Length==0,"Blocked water");
     }
+    static void Adapter() {
+        var hero = new HeroController();
+        var tool=new HutongGames.PlayMaker.Fsm().Set("Idle");
+        hero.toolsFSM=new PlayMakerFSM(tool,"Tool Attacks");
+        var gm=GameManager.UnsafeInstance=new GameManager();
+        var im=ManagerSingleton<InteractManager>.UnsafeInstance=new InteractManager();
+        ManagerSingleton<ToolItemManager>.UnsafeInstance=new ToolItemManager(2);
+        var d=new FishingDrive("auto,short");
+        Time.time=0;
+        Expect(d.Tick(hero,0).Keys=="","Adapter starts neutral");
+        Time.time=.06f;
+        Expect(d.Tick(hero,.06f).Keys=="df","Adapter reads down binding");
+        tool.Set("Caster Charge Ground");
+        Time.time=.12f;
+        Expect(d.Tick(hero,.12f).Keys=="f","Adapter holds only cast");
+        tool.Variables.BoolVariables=new[]{new HutongGames.PlayMaker.FsmBool{Name="Can Short Throw",Value=true}};
+        Time.time=.33f;
+        Expect(d.Tick(hero,.33f).Keys=="","Adapter releases on real state");
+        gm.isPaused=true; Empty(d.Tick(hero,.35f),"unavailable");
+        gm.isPaused=false; hero.cState.recoiling=true;
+        Empty(new FishingDrive("f").Tick(hero,.38f),"interrupted");
+        hero.cState.recoiling=false;
+        im.Target(new InteractEvents());
+        d=new FishingDrive("df");Time.time=0;d.Tick(hero,0);
+        tool.Set("Idle");Time.time=.11f;
+        d=new FishingDrive("df");d.Tick(hero,.11f);
+        Time.time=.22f;Empty(d.Tick(hero,.22f),"interaction-in-range");
+        var repeated=new FishingDrive("watch");Output r=default;
+        for(int i=0;i<32769;i++) r=repeated.Tick(F(0));
+        Empty(r,"tick-limit");
+    }
     public static void Run(){
-        Casting();Reeling();Collect();Limits();Survey();
+        Casting();Reeling();Collect();Limits();Survey();Adapter();
         Console.WriteLine($"Simulated fishing drive and water checks passed: {total}");
     }
 }

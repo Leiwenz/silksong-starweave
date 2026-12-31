@@ -15,7 +15,7 @@ using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
 using UO=UnityEngine.Object;
 
-[BepInPlugin("local.silkpad","Session controller","1.1.0")]
+[BepInPlugin("local.silkpad","Session controller","1.2.0")]
 public sealed partial class SilkPad : BaseUnityPlugin
 {
     // Local, finite, controller input only. No programmatic actions on any UI or gameplay objects.
@@ -76,8 +76,8 @@ public sealed partial class SilkPad : BaseUnityPlugin
     void OnDestroy(){if(self==this)Disconnect();}
     static string Selected(){var e=EventSystem.current;return e!=null&&e.currentSelectedGameObject!=null ? PathOf(e.currentSelectedGameObject.transform):"";}
     static string State(){
-        var g=GameManager.instance;
-        var h=HeroController.instance;var p=PlayerData.instance;
+        var g=GameManager.UnsafeInstance;
+        var h=HeroController.UnsafeInstance;var p=PlayerData.instance;
         return Scene()+" "+(g!=null?g.GameState.ToString()+(g.isPaused?"/pause":""):"")+ (h!=null && p!=null && h.cState!=null ?
             " "+Pos(h.transform.position)+" hp"+p.health+"/"+p.maxHealth+" silk"+p.silk+" geo"+p.geo+" "+p.CurrentCrestID+" "+(h.acceptingInput?"ok":"lock")+
             (h.cState.onGround?" g":" air")+(h.cState.facingRight?">":"<")+(h.cState.dead?" dead":"")+(h.cState.hazardDeath?" hazard":"")+(h.cState.attacking?" atk":"")+
@@ -90,8 +90,8 @@ public sealed partial class SilkPad : BaseUnityPlugin
         catch(Exception e){return e.Message;}
     }
     static void Details(){
-        var p=PlayerData.instance;var h=HeroController.instance;
-        Put("room.json",new{scene=Scene(),state=State(),gates=Doors(),foes=Foes(),timer=GameManager.instance?.PlayTime,
+        var p=PlayerData.instance;var h=HeroController.UnsafeInstance;
+        Put("room.json",new{scene=Scene(),state=State(),gates=Doors(),foes=Foes(),timer=GameManager.UnsafeInstance?.PlayTime,
            player=p==null?null:new{p.playTime,p.maxHealth,p.silkMax,p.completionPercentage,p.respawnScene,p.hasDash,p.hasWalljump,p.hasBrolly,p.hasDoubleJump,p.hasHarpoonDash,p.hasNeedolin,p.nailDamage,mode=p.permadeathMode.ToString()},
            enabledStates=h?.cState==null?null:typeof(HeroControllerStates).GetFields().Where(x=>x.FieldType==typeof(bool)&&(bool)x.GetValue(h.cState)).Select(x=>x.Name).ToArray(),
            weave=Describe("HornetCrest.StarCombat"),movement="native"});
@@ -101,6 +101,15 @@ public sealed partial class SilkPad : BaseUnityPlugin
         var fish=ManagerSingleton<CollectableItemManager>.Instance.GetAllCollectables().OfType<CollectableItemReelbug>()
             .Where(r=>r!=null).Select(r=>new{r.name,bag=r.CollectedAmount,given=p.ReelbugsDeposited.GetData(r.name).IsDeposited}).ToArray();
         Put("fish.json",new{count=fish.Count(x=>x.given||x.bag>0),fish});
+    }
+    static void Waters(int lure){
+        var p=PlayerData.instance;
+        var missing=new HashSet<string>(ManagerSingleton<CollectableItemManager>.Instance.GetAllCollectables()
+            .OfType<CollectableItemReelbug>().Where(x=>x!=null&&x.CollectedAmount==0&&!p.ReelbugsDeposited.GetData(x.name).IsDeposited)
+            .Select(x=>x.name));
+        var h=HeroController.UnsafeInstance;
+        Put("waters.json",new{scene=Scene(),slot=FishingWaters.EquippedSlot(),lure,
+            pools=FishingWaters.Read(h,missing,lure)});
     }
     static void Journal(){
         var m=UO.FindObjectOfType<EnemyJournalManager>();if(m==null){Save("journal.json","{}");return;}
@@ -142,14 +151,15 @@ public sealed partial class SilkPad : BaseUnityPlugin
         var parts=line.Split(new[]{' ','\n','\t','\r'},StringSplitOptions.RemoveEmptyEntries);
         id=parts.Length==0?"0":parts[0];
         cmd=string.Join(" ",parts.Skip(1));origin=Scene();goalScene=origin;
-        IdleReset(parts);
-        foreach(string step in parts.Skip(1).Take(1500))steps.Enqueue(step);
+        if(IdleReset(parts)){
+            foreach(string step in parts.Skip(1).Take(1500))steps.Enqueue(step);
+        }else message="manual menu";
         watch=Time.realtimeSinceStartup+180;
         File.AppendAllText(Path.Combine(Root,"log.txt"),DateTime.Now.ToString("HH:mm:ss.fff")+" "+id+" "+State()+" | "+cmd+"\n");
     }
     bool Goal(){
         if(until=="")return false;
-        var h=HeroController.instance;var g=GameManager.instance;
+        var h=HeroController.UnsafeInstance;var g=GameManager.UnsafeInstance;
         if(until=="scene")return Scene()!=goalScene;
         if(until=="ready")return h!=null&&h.CanInput();
         if(until=="pause")return g!=null&&g.isPaused;
@@ -183,6 +193,8 @@ public sealed partial class SilkPad : BaseUnityPlugin
             if(word=="scan"){Survey();continue;}
             if(word=="journal"){Journal();continue;}
             if(word=="fish"){Fishing();continue;}
+            if(word=="waters"){Waters(-1);continue;}
+            if(word.StartsWith("waters=")){Waters(int.Parse(word.Substring(7),Inv));continue;}
             if(word=="map"){Geometry();continue;}
             if(word=="near"){Nearby();continue;}
             if(word=="bag"){Inventory();continue;}
@@ -220,7 +232,8 @@ public sealed partial class SilkPad : BaseUnityPlugin
                 if(File.Exists(Request)){string line=File.ReadAllText(Request);File.Delete(Request);MakePlan(line);Next(t);}
             }
             if(held&&Time.frameCount!=lastFrame){
-                if(t>watch){steps.Clear();keys="";held=false;Save("done.txt",id+" input timeout");}
+                if(ManualPause(t)){steps.Clear();message="manual menu";Next(t);}
+                else if(t>watch){steps.Clear();keys="";held=false;Save("done.txt",id+" input timeout");}
                 else if(t>=end||Goal()||(mode!=' '&&Aim(t)))Next(t);
             }
             Observe(t);

@@ -14,7 +14,7 @@ public static class FishingSignals
         public bool Valid, Active, InputGate, CanShortThrow, QuickSling;
         public string Tool, Lure, CatchState, Difficulty, Item;
         public bool LureActive, Landed, InWater, InLava, Nibbling, Hooked, Fighting;
-        public bool CanReel, Won, Reeling, Failed, PickupActive, PickupPrompt, PickingUp;
+        public bool CanReel, Won, Reeling, Failed, PickupActive, PickupPrompt, PickingUp, Boss;
         public int LureType, Nibbles, AttackHP;
         public float ToolAge, LureAge, WaitSeconds, HookSeconds, AttackSeconds, WindowLeft;
         public float LureX, LureY, PickupX, PickupY;
@@ -194,6 +194,10 @@ public static class FishingSignals
                         (s.Hooked || (s.Fighting && s.ToolAge >= 0.15f));
         }
         s.Won = Flag(v, "Reelbug Hooked");
+        // Boss is a behavior, not a member of CatchDifficulty. Only expose it once
+        // the player has a live hook or has completed the pull.
+        s.Boss = (s.Hooked || s.Fighting || s.Won) &&
+                 Find(v.StringVariables, "Reelbug Behaviour")?.Value == "Boss";
         s.Reeling = s.Lure == "Reeling" || s.Tool == "Reel In" || s.Tool == "Linecaster Catch Small";
         s.Failed = s.Lure == "Hooked Fail" || s.Lure == "Hook Fail" || s.Lure == "Nibble Fail" ||
                    s.Lure == "Lava Fail" || s.Lure == "Timeout Fail" || s.Lure == "Spike Fail" ||

@@ -41,3 +41,9 @@ python .\controller.py --room Bellshrine_05 safe trace 300:rj 630:r 90:a 200 roo
 ## 证据范围
 
 输入日志中的 request 与 response 是发出的动作序列和该段结束时的观测值。暂停阶段选中按钮名可能在回到游戏后短时残留，优先看 GameState。房间连通、战斗、背包和 Steam 成就分别核对。原型记录里的牵星指令已从 0.3.1 移除。
+
+## 更新记录
+
+- SilkPad 1.2 加入[钓鱼策略](Bay/单竿策略.md)、活动鱼群观测、手动暂停时中止输入和更窄的危险判断。默认 normal，地面时优先看近身伤害体和逼近的敌人。每次动作间隙仍会检查落水和滞空。手动进入选项后不会自动发键。menu 只用于明确的菜单导航。
+- 图表命令 chart.py 左 右 下 上 使用 Python 与 Pillow 绘制会话当前的 map、room、scan 和位置读数。绿色是玩家，红色是危险区域，紫色是敌人，黄色是部分交互物。
+- [Pilot](Atlas/Pilot/README.md)给出离散跳台和攀墙候选。[五钟指引](Routes/Guide/README.md)使用只读快照跟踪钢魂旅程。无地形副本时仍有房间、任务和目标门信息。

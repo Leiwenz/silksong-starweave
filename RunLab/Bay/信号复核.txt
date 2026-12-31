@@ -1,6 +1,5 @@
-丝之歌 1.1.33502 投线器观察组件验证
-FishingSignalsCheck.csproj 仅观察类 netstandard2.1 编译通过，0 警告，0 错误。
-FishingSignalsCheck.csproj 设置 CheckPad=true，在本目录连同相邻 Pad 源码编译通过，0 警告，0 错误。
-SignalTests/SignalTests.csproj 仅针对模拟类型运行，不载入游戏、Unity、Steam，28 项通过。
-逐项核对工具 4 个、浮标 12 个、收获对象 3 个变量，29 个直接比较的状态名均存在于当前模板。
-主要输入与时限均取自安装包的静态状态机。未测试实际帧序、界面状态、实收物品和 Steam 解锁。
+丝之歌 1.1.33502 投线器静态验证
+FishingSignalsCheck.csproj 同时编译 FishingSignals.cs、FishingDrive.cs 和相邻 Pad 源码，目标 netstandard2.1，0 警告，0 错误。
+SignalTests/SignalTests.csproj 只使用模拟类型，不载入游戏或 Unity 程序集。30 项观察类、147 项按键策略与水域筛选检查通过。
+覆盖三种槽位、三档投距、两种收线键、首领分支、误触防护、换场景、超时、拾取提示，以及 24/30/60/75/144 FPS 在正常与一半速度下的 12 次连续拉扯。
+按安装包检查状态名称、引用和计时。未验证实机输入、拾取、玩家进度或 Steam 解锁。

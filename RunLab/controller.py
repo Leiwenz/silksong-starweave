@@ -29,8 +29,6 @@ def protect_menu(cmd,now):
     if "PAUSED" in view or "/pause" in view:
         if not now.get("autoPaused") or not re.search(r"/NewPauseMenuScreen/Container/Controls/(?:Options|Continue)Button$",view):
             raise RuntimeError("Manual menu, no input sent")
-        if view.endswith("/OptionsButton"):
-            return "menu 77:p 660:-:ready 57:- "+cmd
     return cmd
 def play(line, *,expect=None,show=True):
     if not (ROOT/"session.on").exists():raise RuntimeError('SilkPad is not armed')

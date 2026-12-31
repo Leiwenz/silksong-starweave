@@ -40,8 +40,8 @@ public sealed class FishingDrive
     Output final;
     float start, lastNow, lastGame, stageAt, lastPress = -100f;
     float dx, dy, lastStep = -100f;
-    int scene, pulls, attempts;
-    bool sentCast, won, sawPickup;
+    int scene, pulls, attempts, ticks;
+    bool sentCast, boss, sawPickup;
     string castKeys, item = "", retractReason;
     public FishingSignals.Sample Last { get; private set; }
 
@@ -98,6 +98,7 @@ public sealed class FishingDrive
     public Output Tick(Frame x, Func<int, bool> safeStep = null)
     {
         if (phase == Phase.Stopped) return final;
+        if (++ticks > 32768) return Stop("tick-limit");
         var s = Last = x.Signal;
         if (!x.Safe || !s.Valid || !Finite(x.Now) || !Finite(x.GameTime)) return Stop("invalid-frame");
         if (phase == Phase.Begin)
@@ -138,6 +139,7 @@ public sealed class FishingDrive
         if (phase == Phase.Charge)
         {
             if (!x.Grounded) return Stop("left-ground");
+            if (age >= 3f) return Stop("charge-timeout");
             if (s.Tool == "Caster Start") return Wait("charging", "f");
             if (s.Tool == "Caster Charge Ground" || s.Tool == "Caster Charged" ||
                 s.Tool == "Caster Charge Ground Long" || s.Tool == "Caster Charged Long")
@@ -145,7 +147,7 @@ public sealed class FishingDrive
                 bool release = s.Tool == "Caster Charged Long" ||
                     (range != "long" && (s.Tool == "Caster Charged" || s.Tool == "Caster Charge Ground Long")) ||
                     (range == "short" && s.CanShortThrow);
-                if (!release) return age < 3f ? Wait("charging", "f") : Stop("charge-timeout");
+                if (!release) return Wait("charging", "f");
                 phase = Phase.Fish; stageAt = x.GameTime;
                 return Wait("release-cast");
             }
@@ -155,6 +157,7 @@ public sealed class FishingDrive
         }
 
         if (!string.IsNullOrEmpty(s.Item)) item = s.Item;
+        if (s.Boss) boss = true;
         if (s.PickupActive)
         {
             sawPickup = true;
@@ -169,7 +172,7 @@ public sealed class FishingDrive
         {
             if (s.Won || s.PickupActive || !string.IsNullOrEmpty(s.CatchState))
             {
-                won = true;
+                if (boss) return Stop("boss-hooked");
                 phase = Phase.Landing; stageAt = x.GameTime;
                 return Wait("landing");
             }
@@ -180,6 +183,7 @@ public sealed class FishingDrive
                 return Stop("bad-landing");
             if (!s.Active)
                 return Stop(sentCast ? "cast-ended" : "line-ended");
+            if (s.Lure == "Hooked Fail" || s.Lure == "Nibble Fail" || s.Tool == "Unhook") boss = false;
 
             // A light nibble or a false nibble is never a bite. During Caster Fishing
             // a press retrieves an empty line. Deliberate retrieval is only for a
@@ -210,7 +214,7 @@ public sealed class FishingDrive
                 phase = Phase.Collect; stageAt = x.GameTime; age = 0;
             }
             else if (age > 3.5f)
-                return Stop(sawPickup ? "pickup-unavailable" : won ? "landed-check" : "no-pickup");
+                return Stop(sawPickup ? "pickup-unavailable" : "landed-check");
             else return Wait("landing");
         }
         if (s.CatchState == "Picked Up") return Stop("pickup-event");

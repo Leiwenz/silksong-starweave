@@ -10,6 +10,8 @@
     <NoWarn>$(NoWarn);0618</NoWarn>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="..\Bay\FishingSignals.cs" Link="FishingSignals.cs" />
+    <Compile Include="..\Bay\FishingDrive.cs" Link="FishingDrive.cs" />
     <Reference Include="$(Managed)\Assembly-CSharp.dll;$(Managed)\Assembly-CSharp-firstpass.dll;$(Managed)\PlayMaker.dll;$(Managed)\TeamCherry*.dll;$(Managed)\UnityEngine*.dll;$(Managed)\Unity.TextMeshPro.dll;$(Managed)\Newtonsoft.Json.dll;$(GameRoot)\BepInEx\core\BepInEx.dll;$(GameRoot)\BepInEx\core\0Harmony.dll">
       <Private>false</Private>
     </Reference>

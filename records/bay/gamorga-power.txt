@@ -1,0 +1,4 @@
+323.01,133.35 door_control|Control|Idle
+352.68,68.23 door_control/door_machine_1/cog_lever_1|Control|Open Mechanism
+495.24,18.57 door_control/door_machine_3/cog_lever_2|Control|Open Mechanism
+260.31,88.57 door_control/door_machine_2/cog_lever_3|Control|Open Mechanism

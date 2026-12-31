@@ -1,0 +1,112 @@
+2027-01-01 00:20:47 START 1.1.33502 live
+00:21:00.180 mybrteyt103 Pre_Menu_Intro   | menu 65:z 144:- 21800:-:ui=StartGameButton 830:- 65:z 144:- 1810:- snap
+ -> Menu_Title MAIN_MENU _UIManager/UICanvas/SaveProfileScreen/Content/SaveSlots/SlotOne
+00:21:22.864 mybrtwgn951 Menu_Title MAIN_MENU  | menu 65:z 144:- 19700:-:in=Bay_Island 4210:- normal scan map near room bag journal fish waters snap
+ -> Menu_Title MAIN_MENU _UIManager/UICanvas/MainMenuScreen/MainMenuButtons/StartGameButton
+00:21:54.705 mybrul32727 Menu_Title MAIN_MENU _UIManager/UICanvas/MainMenuScreen/MainMenuButtons/StartGameButton | menu 65:z 144:- 1520:-
+ -> Menu_Title MAIN_MENU _UIManager/UICanvas/SaveProfileScreen/Content/SaveSlots/SlotOne
+00:22:00.628 mybrupq8794 Menu_Title MAIN_MENU _UIManager/UICanvas/SaveProfileScreen/Content/SaveSlots/SlotOne | menu 65:z 144:- 13800:-:in=Bay_Island 3900:- normal scan map room near bag journal fish waters snap
+ -> Bay_Island PLAYING 203.59,7.73 hp10/10 silk4 geo41322 Hunter_v3 lock air<
+00:22:17.575 mybrv2r0637 Bay_Island PLAYING 203.59,7.00 hp10/10 silk21 geo41322 Hunter_v3 lock air<  | trace 412:r 397:rj 571:rc 294:rj 674:rc 414:rj 66:r 393:rj 3720:rc:x>282.0 368:rj 68:r 383:rj 1170:rc:x>323.1 1280:~327.89 340:- near scan room journal snap
+ -> Bay_Island PLAYING 284.74,10.57 hp10/10 silk21 geo41322 Hunter_v3 ok g>
+00:22:32.934 mybrvelu232 Bay_Island PLAYING 284.74,10.57 hp10/10 silk21 geo41322 Hunter_v3 ok g>  | trace 321:lj 103:ua 234:j 172:ua 280:lua 705:-:land 279:r:x>283.84 370:rj 68:r 364:rj 1650:rc:x>324.1 1430:~327.85 350:- 65:u 144:- 1200:- scan near room bag journal snap
+ -> Bay_Island PLAYING 325.78,10.57 hp10/10 silk21 geo41322 Hunter_v3 lock g>
+00:22:43.451 mybrvmqb885 Bay_Island PLAYING 325.78,10.57 hp10/10 silk21 geo41322 Hunter_v3 lock g>  | 65:z 144:- 940:- snap
+ -> Bay_Island PLAYING 325.78,10.57 hp10/10 silk21 geo41322 Hunter_v3 lock g>
+00:22:49.566 mybrvrfe883 Bay_Island PLAYING 325.78,10.57 hp10/10 silk21 geo41322 Hunter_v3 lock g>  | trace 65:z 144:- 4200:- 528:l:x<322.61 6300:-:in=Bay_Island_Basement 1700:-:control 247:- scan map room near bag snap
+ -> Bay_Island_Basement PLAYING 305.00,257.58 hp10/10 silk21 geo41322 Hunter_v3 ok g<
+00:23:11.518 mybrw8dc807 Bay_Island_Basement PLAYING 305.00,257.58 hp10/10 silk21 geo41322 Hunter_v3 ok g<  | trace 533:r:x>308.59 1050:-:y<246 510:l:x<303 605:*:y<231 1550:r:x>311.65 560:-:y<221 1200:*l:x<305.8 1050:-:land 750:* 290:- room near scan journal snap
+ -> Bay_Island_Basement PLAYING 306.00,242.57 hp9/10 silk21 geo41308 Hunter_v3 ok g<
+ [pause] Bay_Island_Basement PLAYING 306.00,242.57 hp9/10 silk21 geo41308 Hunter_v3 ok g<
+00:23:22.554 mybrwgvk72 Bay_Island_Basement PAUSED/pause 306.00,242.57 hp9/10 silk21 geo41308 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 533:l:x<302.85 190:ra 1010:-:y<228 1270:r:x>311.65 504:-:y<221 970:*l:x<305.63 1230:-:land 765:* 183:- room near journal snap
+ -> Bay_Island_Basement PLAYING 305.53,200.60 hp9/10 silk21 geo41308 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:23:32.536 mybrwol4250 Bay_Island_Basement PLAYING 305.53,200.60 hp9/10 silk21 geo41308 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 960:l:x<299.7 490:-:y<196.85 800:l:x<294 548:-:land 1190:lc:x<276.5 1350:*l:x<266.05 1790:-:land 380:- room near scan journal snap
+ -> Bay_Island_Basement PLAYING 265.94,148.57 hp9/10 silk21 geo41308 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:23:42.401 mybrww70137 Bay_Island_Basement PLAYING 265.94,148.57 hp9/10 silk21 geo41308 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 3650:rc:x>312.8 810:~316.25 520:-:land 1430:lc:x<295 1350:~287.81 910:-:land 214:- near scan room snap
+ -> Bay_Island_Basement PLAYING 287.91,120.57 hp9/10 silk21 geo41308 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:23:52.912 mybrx4b3211 Bay_Island_Basement PLAYING 287.91,120.57 hp9/10 silk21 geo41308 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 905:r:x>294 409:rj 76:r 430:rj 610:r 600:~306.4 453:-:land 351:rj 72:r 322:rj 906:rc:x>332.1 1360:~337.05 315:- 65:u 144:- 2180:- near room read=respawn snap
+ -> Bay_Island_Basement PLAYING 336.86,127.88 hp10/10 silk21 geo41308 Hunter_v3 lock air> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:24:12.967 mybrxjqv610 Bay_Island_Basement PLAYING 336.86,127.88 hp10/10 silk21 geo41308 Hunter_v3 lock air> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 451:l 1610:lc:x<316.2 1010:~311.36 1010:-:land 1470:lc:x<289.2 874:~285.9 1010:-:land 1315:rc:x>304.2 740:~310.23 290:- room scan near snap
+ -> Bay_Island_Basement PLAYING 310.14,99.56 hp10/10 silk21 geo41308 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:24:24.663 mybrxss294 Bay_Island_Basement PLAYING 310.14,99.56 hp10/10 silk21 geo41308 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 65:u 144:- 1330:- 65:z 144:- 65:z 144:- 65:z 144:- 65:z 144:- 65:z 144:- 65:z 144:- 65:z 144:- 65:z 144:- 65:z 144:- 65:z 144:- 65:z 144:- 65:z 144:- 65:z 144:- 65:z 144:- 65:z 144:- 65:z 144:- 4710:- scan room near map journal read=BlueWhale,BaySub snap
+ -> Bay_Island_Basement PLAYING 309.30,5.58 hp10/10 silk21 geo41308 Hunter_v3 lock air> swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Basement PLAYING 309.30,5.58 hp10/10 silk21 geo41308 Hunter_v3 lock air> swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:24:48.164 mybryaxo522 Bay_Island_Basement PAUSED/pause 309.30,5.58 hp10/10 silk21 geo41308 Hunter_v3 lock air> swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 411:rj 75:r 355:rja 413:ra 1090:*l 395:lja 74:l 428:lja 416:la room scan near map journal snap
+ -> Bay_Island_Basement PLAYING 303.18,8.33 hp10/10 silk21 geo41308 Hunter_v3 ok air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Basement PLAYING 302.32,5.58 hp10/10 silk21 geo41308 Hunter_v3 lock air< swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:24:57.489 mybryi4f406 Bay_Island_Basement PAUSED/pause 302.32,5.58 hp10/10 silk21 geo41308 Hunter_v3 lock air< swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 505:rj 109:r 476:rs 391:rj 738:r:x>330.9 480:rj 64:r 282:rja 700:- scan room map near read=BlueWhale snap
+ -> Bay_Island_Basement PLAYING 332.89,5.58 hp10/10 silk20 geo41308 Hunter_v3 lock air> swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Basement PLAYING 332.89,5.58 hp10/10 silk20 geo41308 Hunter_v3 lock air> swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:25:08.207 mybryqdp539 Bay_Island_Basement PAUSED/pause 332.89,5.58 hp10/10 silk20 geo41308 Hunter_v3 lock air> swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 392:lj 103:lja 75:l 331:lja 142:lj 320:la 315:l 360:lj 123:lja 64:l 362:lja 92:l 105:la 330:- 335:j 153:ja 63:- 296:j 124:ja 136:- 82:a 409:- 335:j 153:ja 63:- 296:j 124:ja 136:- 82:a 409:- 760:* scan room map near read=BlueWhale snap
+ -> Bay_Island_Basement PLAYING 315.56,5.58 hp7/10 silk20 geo41287 Hunter_v3 lock air< swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Basement PLAYING 315.81,5.58 hp7/10 silk20 geo41287 Hunter_v3 lock air< swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:25:25.371 mybrz3m4685 Bay_Island_Basement PAUSED/pause 315.81,5.58 hp7/10 silk20 geo41287 Hunter_v3 lock air< swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 369:rj 65:r 412:rj 1370:b 630:- 232:lj 207:lja 60:- 350:lja 181:la 400:- scan room near map snap
+ -> Bay_Island_Basement PLAYING 317.05,12.34 hp3/10 silk12 geo41244 Hunter_v3 ok air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Basement PLAYING 318.49,12.53 hp3/10 silk12 geo41245 Hunter_v3 ok air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:25:40.370 mybrzf6a971 Bay_Island_Basement PAUSED/pause 318.49,12.49 hp3/10 silk12 geo41245 Hunter_v3 lock air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 244:rc 263:r 267:rj 1500:b 610:- scan near map room snap
+ [pause] Bay_Island_Basement PLAYING 330.46,5.58 hp1/10 silk13 geo41227 Hunter_v3 ok air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Basement PLAYING 336.41,6.56 hp1/10 silk13 geo41227 Hunter_v3 ok air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:25:46.512 mybrzjya437 Bay_Island_Basement PAUSED/pause 336.56,6.56 hp1/10 silk13 geo41227 Hunter_v3 lock air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | status scan near room map read=BlueWhale
+ -> Bay_Island_Basement PAUSED/pause 336.56,6.56 hp1/10 silk13 geo41227 Hunter_v3 lock air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:25:51.814 mybrzo1z381 Bay_Island_Basement PAUSED/pause 336.56,6.56 hp1/10 silk13 geo41227 Hunter_v3 lock air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 279:rj 72:r 317:rj 1410:b 275:- 381:lj 65:l 332:lja 130:la 704:lj room near scan map snap
+ -> Bay_Island_Basement PLAYING 334.03,7.07 hp8/10 silk4 geo41228 Hunter_v3 ok air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Basement PLAYING 333.44,5.58 hp8/10 silk4 geo41228 Hunter_v3 lock air< swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:26:02.839 mybrzwjx112 Bay_Island_Basement PAUSED/pause 333.44,5.58 hp8/10 silk4 geo41228 Hunter_v3 lock air< swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 295:lj 133:lja 71:l 361:ja 70:- 92:a 312:j 88:- 214:ja 308:- 261:j 112:ja 72:- 300:j 95:ja 85:- 340:ja 96:- 181:a 370:j 98:- 359:ja 100:- 450:ja scan room near map journal snap
+ -> Bay_Island_Basement PLAYING 329.31,5.58 hp8/10 silk4 geo41228 Hunter_v3 lock air< swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Basement PLAYING 329.31,5.58 hp8/10 silk4 geo41228 Hunter_v3 lock air< swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:26:15.060 mybs05yx197 Bay_Island_Basement PAUSED/pause 329.31,5.58 hp8/10 silk4 geo41228 Hunter_v3 lock air< swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 340:lj 420:lc 121:l 360:lja 70:l 223:la 375:*lj 80:l 395:*lj 145:* 368:*j 90:- 375:*j 80:- 395:*j 145:* 368:*j 90:- 375:*j 80:- 395:*j 145:* 368:*j 90:- scan room near map journal snap
+ [pause] Bay_Island_Basement PLAYING 312.80,5.58 hp2/10 silk5 geo41197 Hunter_v3 ok air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Basement PLAYING 318.82,6.57 hp2/10 silk5 geo41197 Hunter_v3 ok air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:26:22.107 mybs0bf8967 Bay_Island_Basement PAUSED/pause 318.92,6.57 hp2/10 silk5 geo41197 Hunter_v3 lock air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | room scan near map snap
+ -> Bay_Island_Basement PAUSED/pause 318.92,6.57 hp2/10 silk5 geo41197 Hunter_v3 lock air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:26:26.843 mybs0f2a701 Bay_Island_Basement PAUSED/pause 318.92,6.57 hp2/10 silk5 geo41197 Hunter_v3 lock air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 420:*lj 72:l 367:*lj 84:l 427:*dj 74:- 300:*j 84:- 1400:b 365:- scan room near journal snap
+ -> Bay_Island_Basement PLAYING 326.39,11.94 hp4/10 silk7 geo41197 Hunter_v3 ok air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Basement PLAYING 326.39,6.20 hp4/10 silk7 geo41197 Hunter_v3 ok air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:26:36.523 mybs0mjz585 Bay_Island_Basement PAUSED/pause 326.39,6.07 hp4/10 silk7 geo41197 Hunter_v3 lock air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 286:*lj 75:- 388:*j 92:- 442:*j 72:- 417:*j 70:- 405:*j 83:- 404:*j room scan near snap
+ -> Bay_Island_Basement PLAYING 325.28,13.12 hp5/10 silk9 geo41197 Hunter_v3 ok air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Basement PLAYING 325.28,12.18 hp5/10 silk9 geo41197 Hunter_v3 ok air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:26:45.792 mybs0tpm798 Bay_Island_Basement PAUSED/pause 325.28,12.12 hp5/10 silk9 geo41197 Hunter_v3 lock air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 340:*j 71:- 357:*j 1620:b 267:- 397:*j 87:- 405:*j 88:- 432:*j 72:- 410:*j near scan room journal snap
+ -> Bay_Island_Basement PLAYING 327.72,6.94 hp5/10 silk1 geo41197 Hunter_v3 ok air< atk _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Basement PLAYING 327.72,5.58 hp5/10 silk2 geo41197 Hunter_v3 lock air< swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:26:57.110 mybs12eh584 Bay_Island_Basement PAUSED/pause 327.72,5.58 hp5/10 silk2 geo41197 Hunter_v3 lock air< swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 348:lj 414:lc 84:l 351:*lj 106:l 426:*lj 86:- 333:*j 81:- 369:*j 81:- 376:*j 74:- 338:*j 69:- 343:*j 83:- 393:*j 79:- 395:*j 83:- 346:*j scan room near journal snap
+ -> Bay_Island_Basement PLAYING 310.82,6.61 hp5/10 silk9 geo41197 Hunter_v3 ok air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Basement PLAYING 310.82,5.58 hp5/10 silk9 geo41197 Hunter_v3 lock air< swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:27:09.649 mybs1c3q964 Bay_Island_Basement PAUSED/pause 310.82,5.58 hp5/10 silk9 geo41197 Hunter_v3 lock air< swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 330:j 67:- 303:j 1460:b 1636:- 413:lj 420:lc 88:l 444:lj 496:ls 320:lj 72:l 350:lj 1460:l:x<268.4 434:- room map scan near journal read=BlueWhale,BaySub snap
+ -> Bay_Island_Basement PLAYING 274.34,5.58 hp9/10 silk1 geo41197 Hunter_v3 lock air< swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Basement PLAYING 274.34,5.58 hp9/10 silk1 geo41197 Hunter_v3 lock air< swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:27:27.108 mybs1pkv120 Bay_Island_Basement PAUSED/pause 274.34,5.58 hp9/10 silk1 geo41197 Hunter_v3 lock air< swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 560:r 376:lj 67:l 392:lj 1630:lc:scene 2460:-:control 260:- map scan near room journal snap
+ -> Bay_Island_Basement_03 PLAYING 296.04,11.58 hp9/10 silk3 geo41197 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:27:46.340 mybs24f7299 Bay_Island_Basement_03 PLAYING 296.04,11.58 hp9/10 silk4 geo41197 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 2220:lc:x<248.5 260:lj 78:l 332:lj 407:lc 742:l 367:lj 69:l 321:lj 495:lc 660:~200.74 230:- near room scan snap
+ -> Bay_Island_Basement_03 PLAYING 218.82,5.58 hp9/10 silk4 geo41197 Hunter_v3 lock air< swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Basement_03 PLAYING 218.82,5.58 hp6/10 silk4 geo41178 Hunter_v3 ok air> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Basement_03 PLAYING 217.32,5.58 hp6/10 silk4 geo41178 Hunter_v3 lock air> swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:27:57.477 mybs2d08881 Bay_Island_Basement_03 PAUSED/pause 217.32,5.58 hp6/10 silk4 geo41178 Hunter_v3 lock air> swim _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 855:l 110:lj 429:lc 192:l 341:lj 77:l 389:lj 525:~196.95 540:- 271:lj 68:l 411:lj 558:l room near scan map snap
+ -> Bay_Island_Basement_03 PLAYING 191.36,12.69 hp6/10 silk4 geo41178 Hunter_v3 ok air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Basement_03 PLAYING 191.36,12.47 hp6/10 silk4 geo41178 Hunter_v3 ok air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:28:08.156 mybs2l8o293 Bay_Island_Basement_03 PAUSED/pause 191.36,12.46 hp6/10 silk4 geo41178 Hunter_v3 lock air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 286:rj 119:rj 66:r 389:rj 755:~200.27 441:-:land 368:lj 75:l 397:lj 558:lc 759:l room near scan snap
+ -> Bay_Island_Basement_03 PLAYING 175.71,22.57 hp6/10 silk4 geo41178 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:28:16.782 mybs2rwv352 Bay_Island_Basement_03 PLAYING 174.45,22.57 hp6/10 silk4 geo41178 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 270:*l 1480:*l:x<158 250:- map scan room near snap
+ -> Bay_Island_Basement_03 PLAYING 170.11,22.57 hp6/10 silk4 geo41178 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Basement_03 PLAYING 170.11,22.57 hp6/10 silk4 geo41178 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:28:25.802 mybs2yv0491 Bay_Island_Basement_03 PAUSED/pause 170.11,22.57 hp6/10 silk4 geo41178 Hunter_v3 lock g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 1330:~177.31 411:- near
+ -> Bay_Island_Basement_03 PLAYING 177.37,22.57 hp6/10 silk4 geo41178 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:28:31.888 mybs33jy181 Bay_Island_Basement_03 PLAYING 177.37,22.57 hp6/10 silk4 geo41178 Hunter_v3 ok g> _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 4510:%39.82 699:r 440:rc 307:rj 92:r 368:rj 93:r 343:rj 102:r 380:rj 179:r room near scan map snap
+ [pause] Bay_Island_Basement_03 PLAYING 189.74,49.65 hp2/10 silk5 geo41163 Hunter_v3 ok air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+ [pause] Bay_Island_Basement_03 PLAYING 189.74,50.29 hp2/10 silk5 geo41163 Hunter_v3 ok air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:28:41.924 mybs3bau190 Bay_Island_Basement_03 PAUSED/pause 189.74,50.28 hp2/10 silk5 geo41163 Hunter_v3 lock air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | status near scan map
+ -> Bay_Island_Basement_03 PAUSED/pause 189.74,50.28 hp2/10 silk5 geo41163 Hunter_v3 lock air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:28:46.737 mybs3f07628 Bay_Island_Basement_03 PAUSED/pause 189.74,50.28 hp2/10 silk5 geo41163 Hunter_v3 lock air< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 48:r 371:lj 67:l 392:lj 369:l:wall 331:lj 140:l 358:lj 110:l 357:lj 110:l 342:lj 522:l near room scan map snap
+ [pause] Bay_Island_Basement_03 PLAYING 177.45,22.56 hp1/10 silk5 geo41133 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:28:54.893 mybs3lav267 Bay_Island_Basement_03 PLAYING 177.45,22.57 hp1/10 silk5 geo41133 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | status near scan map room
+ -> Bay_Island_Basement_03 PLAYING 177.45,22.57 hp1/10 silk5 geo41133 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:29:08.973 mybs3w5c228 Bay_Island_Basement_03 PLAYING 177.45,22.57 hp1/10 silk5 geo41133 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | read=bind,silkRegen,silkReserve bag near snap
+ -> Bay_Island_Basement_03 PLAYING 177.45,22.57 hp1/10 silk5 geo41133 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:29:15.195 mybs40xf839 Bay_Island_Basement_03 PLAYING 177.45,22.57 hp1/10 silk5 geo41133 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | trace 1405:b 180:- near
+ -> Bay_Island_Basement_03 PLAYING 177.45,22.57 hp1/10 silk5 geo41133 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton
+00:29:22.559 mybs46nl27 Bay_Island_Basement_03 PLAYING 177.45,22.57 hp1/10 silk5 geo41133 Hunter_v3 ok g< _UIManager/UICanvas/NewPauseMenuScreen/Container/Controls/ContinueButton | menu 80:p 550:- 65:d 144:- 65:d 144:- 65:z 144:- 560:- 65:u 144:- 65:z 144:- 8300:-:in=Menu_Title 1260:-
+ -> Menu_Title MAIN_MENU _UIManager/UICanvas/MainMenuScreen/MainMenuButtons/StartGameButton
+00:29:34.714 mybs4g3g19 Menu_Title MAIN_MENU _UIManager/UICanvas/MainMenuScreen/MainMenuButtons/StartGameButton | menu 65:z 144:- 1540:-
+ -> Menu_Title MAIN_MENU _UIManager/UICanvas/SaveProfileScreen/Content/SaveSlots/SlotOne
+00:29:41.111 mybs4l14183 Menu_Title MAIN_MENU _UIManager/UICanvas/SaveProfileScreen/Content/SaveSlots/SlotOne | menu 65:z 144:- 15400:-:in=Bay_Island_Basement 3900:- scan map near room read=BlueWhale,BaySub,respawn journal snap
+ -> Bay_Island_Basement_03 PLAYING 284.18,11.58 hp10/10 silk4 geo41133 Hunter_v3 ok g<
+00:30:10.635 mybs57qc660 Bay_Island_Basement_03 PLAYING 284.18,11.58 hp10/10 silk4 geo41133 Hunter_v3 ok g<  | trace 2440:lc:x<248.7 405:l 294:lc 712:l 93:lj 516:lc 466:l 109:lj 470:lc 760:l:x<195.3 349:lj 72:l 396:lj 420:l 209:- near scan room map snap
