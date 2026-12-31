@@ -25,6 +25,11 @@ def number(value):
     return '0' if text=='-0' else text
 
 
+def horizontal(x,sprint=False):
+    """SilkPad parses the Y field whenever a modifier follows X. ~ ignores Y."""
+    return '~'+number(x)+(',0,c' if sprint else '')
+
+
 def check_line(line,room):
     """Conservative subset of the reviewed SilkPad token grammar."""
     tokens=line.split()
@@ -38,7 +43,7 @@ def check_line(line,room):
         total+=int(parts[0])
         a=parts[1]
         if a.startswith('~'):
-            if not POINT.fullmatch(a[1:].removesuffix(',,c')):raise ValueError('横向坐标格式错误')
+            if not POINT.fullmatch(a[1:].removesuffix(',0,c')):raise ValueError('横向坐标格式错误')
         elif a.startswith('%'):
             if not POINT.fullmatch(a[1:]):raise ValueError('升腾终点高度错误')
         elif not KEYS.fullmatch(a) or ('l' in a and 'r' in a):raise ValueError('非法动作 '+token)
@@ -108,7 +113,7 @@ def approach(world,p,x,u,sprint=True,guard=True):
             limit-=sign*3.4
         d=abs(limit-x)
         ms=duration_ms(d/SPEED*1.2+.65)
-        word=f'{ms}:~{number(limit)}'+(',,c' if fast else '')
+        word=f'{ms}:{horizontal(limit,fast)}'
         use_guard=guard and d>=12
         if use_guard:word+=':danger'
         notes=[]
@@ -194,14 +199,16 @@ def plan(world,start,goal,skills=(),silk=0,guard=True,limit=150):
     abilities=frozenset(skills)
     if not abilities.issubset(SKILLS) or not 0<=silk<=99:raise ValueError('能力或预算不合法')
     if limit<1:raise ValueError('搜索上限须为正数')
-    source=world.snap(*start)
-    target=world.snap(*goal)
+    source=world.stance(*start)
+    target=world.stance(*goal)
     result=dict(room=world.name,status='unresolved',start=start,goal=goal,
                 skills=sorted(abilities),silkBudget=silk,notes=list(world.notes),segments=[])
     if not source:
         result['notes'].append('未在起点附近找到安全支撑。请给出角色落地后的中心坐标。')
         return result
-    if not target:result['notes'].append('目标附近未找到安全站台，最多只给接近段。')
+    if not target:
+        result['notes'].append('目标中心没有可靠支撑。请核对角色站立高度与台沿，不使用门或物件中心。')
+        return result
     x=source.limit(start[0])
     if abs(x-start[0])>.18:
         result['notes'].append('起点接近台沿，先核对脚下支撑和站位。')
@@ -248,7 +255,10 @@ def plan(world,start,goal,skills=(),silk=0,guard=True,limit=150):
         segments.append(compile_move(world,move,platform,landing))
         x=move.end[0]
         platform=landing
-    u=last.limit(goal[0])
+    u=last.inset(goal[0])
+    if u is None:
+        u=x
+        result['notes'].append('末台过窄，不再横向微调。')
     if reached_target or path:
         segments.extend(approach(world,platform,x,u,'dash' in abilities,guard))
     result['end']=segments[-1]['end'] if segments else source.pose(x)

@@ -1,0 +1,3443 @@
+{
+  "examples": {
+    "16": {
+      "start": "Bay_01",
+      "goal": 36,
+      "initial": 16,
+      "projected": 36,
+      "gain": [
+        23,
+        24,
+        25,
+        33,
+        34,
+        35,
+        38,
+        39,
+        46,
+        47,
+        49,
+        50,
+        51,
+        52,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "missing": 0,
+      "transitions": 30,
+      "fishing_stops": 7,
+      "stations": [
+        "Bellway_01",
+        "Bellway_04",
+        "Bellway_Aqueduct",
+        "Bellway_Shadow",
+        "Shellwood_19",
+        "Slab_06"
+      ],
+      "west": false,
+      "high": false,
+      "conditional": true,
+      "steps": [
+        {
+          "kind": "gate",
+          "scene": "Bay_01",
+          "dest": "Bay_02"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bay_02",
+          "dest": "Bay_05"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bay_05",
+          "dest": "Aqueduct_05"
+        },
+        {
+          "kind": "fish",
+          "scene": "Aqueduct_05",
+          "site": "lake",
+          "targets": [
+            57,
+            58,
+            59
+          ],
+          "until": 36
+        },
+        {
+          "kind": "fish",
+          "scene": "Aqueduct_05",
+          "site": "canal",
+          "targets": [
+            52,
+            54,
+            55,
+            56
+          ],
+          "until": 36
+        },
+        {
+          "kind": "gate",
+          "scene": "Aqueduct_05",
+          "dest": "Aqueduct_03"
+        },
+        {
+          "kind": "gate",
+          "scene": "Aqueduct_03",
+          "dest": "Aqueduct_02"
+        },
+        {
+          "kind": "gate",
+          "scene": "Aqueduct_02",
+          "dest": "Bellway_Aqueduct"
+        },
+        {
+          "kind": "travel",
+          "scene": "Bellway_Aqueduct",
+          "dest": "Shellwood_19"
+        },
+        {
+          "kind": "fish",
+          "scene": "Shellwood_19",
+          "site": "grove",
+          "targets": [
+            38,
+            39,
+            49
+          ],
+          "until": 36
+        },
+        {
+          "kind": "travel",
+          "scene": "Shellwood_19",
+          "dest": "Bellway_04"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bellway_04",
+          "dest": "Greymoor_16"
+        },
+        {
+          "kind": "fish",
+          "scene": "Greymoor_16",
+          "site": "moor",
+          "targets": [
+            33,
+            34,
+            35
+          ],
+          "until": 36
+        },
+        {
+          "kind": "gate",
+          "scene": "Greymoor_16",
+          "dest": "Bellway_04"
+        },
+        {
+          "kind": "travel",
+          "scene": "Bellway_04",
+          "dest": "Bellway_Shadow"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bellway_Shadow",
+          "dest": "Shadow_04"
+        },
+        {
+          "kind": "fish",
+          "scene": "Shadow_04",
+          "site": "swamp",
+          "targets": [
+            50,
+            51
+          ],
+          "until": 36
+        },
+        {
+          "kind": "gate",
+          "scene": "Shadow_04",
+          "dest": "Bellway_Shadow"
+        },
+        {
+          "kind": "travel",
+          "scene": "Bellway_Shadow",
+          "dest": "Bellway_01"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bellway_01",
+          "dest": "Bonetown"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bonetown",
+          "dest": "Bonegrave"
+        },
+        {
+          "kind": "fish",
+          "scene": "Bonegrave",
+          "site": "moss",
+          "targets": [
+            23,
+            24,
+            25
+          ],
+          "until": 36
+        },
+        {
+          "kind": "gate",
+          "scene": "Bonegrave",
+          "dest": "Bonetown"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bonetown",
+          "dest": "Bellway_01"
+        },
+        {
+          "kind": "travel",
+          "scene": "Bellway_01",
+          "dest": "Slab_06"
+        },
+        {
+          "kind": "gate",
+          "scene": "Slab_06",
+          "dest": "Peak_01"
+        },
+        {
+          "kind": "gate",
+          "scene": "Peak_01",
+          "dest": "Peak_02"
+        },
+        {
+          "kind": "fish",
+          "scene": "Peak_02",
+          "site": "snow",
+          "targets": [
+            46,
+            47
+          ],
+          "until": 36
+        },
+        {
+          "kind": "gate",
+          "scene": "Peak_02",
+          "dest": "Peak_01"
+        },
+        {
+          "kind": "gate",
+          "scene": "Peak_01",
+          "dest": "Slab_06"
+        },
+        {
+          "kind": "travel",
+          "scene": "Slab_06",
+          "dest": "Bellway_Aqueduct"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bellway_Aqueduct",
+          "dest": "Aqueduct_02"
+        },
+        {
+          "kind": "gate",
+          "scene": "Aqueduct_02",
+          "dest": "Aqueduct_03"
+        },
+        {
+          "kind": "gate",
+          "scene": "Aqueduct_03",
+          "dest": "Aqueduct_05"
+        },
+        {
+          "kind": "gate",
+          "scene": "Aqueduct_05",
+          "dest": "Bay_05"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bay_05",
+          "dest": "Bay_02"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bay_02",
+          "dest": "Bay_01"
+        },
+        {
+          "kind": "berth",
+          "scene": "Bay_01",
+          "dest": "Bay_Submersible"
+        }
+      ]
+    },
+    "17": {
+      "start": "Bay_01",
+      "goal": 36,
+      "initial": 17,
+      "projected": 36,
+      "gain": [
+        23,
+        24,
+        25,
+        33,
+        34,
+        35,
+        37,
+        38,
+        39,
+        49,
+        50,
+        51,
+        52,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "missing": 0,
+      "transitions": 29,
+      "fishing_stops": 6,
+      "stations": [
+        "Bellway_01",
+        "Bellway_04",
+        "Bellway_Aqueduct",
+        "Bellway_Shadow",
+        "Shellwood_19",
+        "Slab_06"
+      ],
+      "west": false,
+      "high": false,
+      "conditional": true,
+      "steps": [
+        {
+          "kind": "gate",
+          "scene": "Bay_01",
+          "dest": "Bay_02"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bay_02",
+          "dest": "Bay_05"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bay_05",
+          "dest": "Aqueduct_05"
+        },
+        {
+          "kind": "fish",
+          "scene": "Aqueduct_05",
+          "site": "lake",
+          "targets": [
+            57,
+            58,
+            59
+          ],
+          "until": 36
+        },
+        {
+          "kind": "fish",
+          "scene": "Aqueduct_05",
+          "site": "canal",
+          "targets": [
+            52,
+            54,
+            55,
+            56
+          ],
+          "until": 36
+        },
+        {
+          "kind": "gate",
+          "scene": "Aqueduct_05",
+          "dest": "Aqueduct_03"
+        },
+        {
+          "kind": "gate",
+          "scene": "Aqueduct_03",
+          "dest": "Aqueduct_02"
+        },
+        {
+          "kind": "gate",
+          "scene": "Aqueduct_02",
+          "dest": "Bellway_Aqueduct"
+        },
+        {
+          "kind": "travel",
+          "scene": "Bellway_Aqueduct",
+          "dest": "Bellway_04"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bellway_04",
+          "dest": "Greymoor_16"
+        },
+        {
+          "kind": "fish",
+          "scene": "Greymoor_16",
+          "site": "moor",
+          "targets": [
+            33,
+            34,
+            35,
+            49
+          ],
+          "until": 36
+        },
+        {
+          "kind": "gate",
+          "scene": "Greymoor_16",
+          "dest": "Bellway_04"
+        },
+        {
+          "kind": "travel",
+          "scene": "Bellway_04",
+          "dest": "Bellway_Shadow"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bellway_Shadow",
+          "dest": "Shadow_04"
+        },
+        {
+          "kind": "fish",
+          "scene": "Shadow_04",
+          "site": "swamp",
+          "targets": [
+            50,
+            51
+          ],
+          "until": 36
+        },
+        {
+          "kind": "gate",
+          "scene": "Shadow_04",
+          "dest": "Bellway_Shadow"
+        },
+        {
+          "kind": "travel",
+          "scene": "Bellway_Shadow",
+          "dest": "Bellway_01"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bellway_01",
+          "dest": "Bonetown"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bonetown",
+          "dest": "Bonegrave"
+        },
+        {
+          "kind": "fish",
+          "scene": "Bonegrave",
+          "site": "moss",
+          "targets": [
+            23,
+            24,
+            25
+          ],
+          "until": 36
+        },
+        {
+          "kind": "gate",
+          "scene": "Bonegrave",
+          "dest": "Bonetown"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bonetown",
+          "dest": "Bellway_01"
+        },
+        {
+          "kind": "travel",
+          "scene": "Bellway_01",
+          "dest": "Shellwood_19"
+        },
+        {
+          "kind": "gate",
+          "scene": "Shellwood_19",
+          "dest": "Shellwood_03"
+        },
+        {
+          "kind": "gate",
+          "scene": "Shellwood_03",
+          "dest": "Shellwood_16"
+        },
+        {
+          "kind": "fish",
+          "scene": "Shellwood_16",
+          "site": "forest",
+          "targets": [
+            37,
+            38,
+            39
+          ],
+          "until": 36
+        },
+        {
+          "kind": "gate",
+          "scene": "Shellwood_16",
+          "dest": "Shellwood_03"
+        },
+        {
+          "kind": "gate",
+          "scene": "Shellwood_03",
+          "dest": "Shellwood_19"
+        },
+        {
+          "kind": "travel",
+          "scene": "Shellwood_19",
+          "dest": "Bellway_Aqueduct"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bellway_Aqueduct",
+          "dest": "Aqueduct_02"
+        },
+        {
+          "kind": "gate",
+          "scene": "Aqueduct_02",
+          "dest": "Aqueduct_03"
+        },
+        {
+          "kind": "gate",
+          "scene": "Aqueduct_03",
+          "dest": "Aqueduct_05"
+        },
+        {
+          "kind": "gate",
+          "scene": "Aqueduct_05",
+          "dest": "Bay_05"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bay_05",
+          "dest": "Bay_02"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bay_02",
+          "dest": "Bay_01"
+        },
+        {
+          "kind": "berth",
+          "scene": "Bay_01",
+          "dest": "Bay_Submersible"
+        }
+      ]
+    },
+    "22": {
+      "start": "Bay_01",
+      "goal": 36,
+      "initial": 22,
+      "projected": 36,
+      "gain": [
+        23,
+        24,
+        25,
+        33,
+        34,
+        35,
+        37,
+        38,
+        39,
+        46,
+        47,
+        49,
+        55,
+        56
+      ],
+      "missing": 0,
+      "transitions": 31,
+      "fishing_stops": 5,
+      "stations": [
+        "Bellway_01",
+        "Bellway_04",
+        "Bellway_Aqueduct",
+        "Bellway_Shadow",
+        "Shellwood_19",
+        "Slab_06"
+      ],
+      "west": false,
+      "high": false,
+      "conditional": true,
+      "steps": [
+        {
+          "kind": "gate",
+          "scene": "Bay_01",
+          "dest": "Bay_02"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bay_02",
+          "dest": "Bay_05"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bay_05",
+          "dest": "Aqueduct_05"
+        },
+        {
+          "kind": "fish",
+          "scene": "Aqueduct_05",
+          "site": "canal",
+          "targets": [
+            55,
+            56
+          ],
+          "until": 36
+        },
+        {
+          "kind": "gate",
+          "scene": "Aqueduct_05",
+          "dest": "Aqueduct_03"
+        },
+        {
+          "kind": "gate",
+          "scene": "Aqueduct_03",
+          "dest": "Aqueduct_02"
+        },
+        {
+          "kind": "gate",
+          "scene": "Aqueduct_02",
+          "dest": "Bellway_Aqueduct"
+        },
+        {
+          "kind": "travel",
+          "scene": "Bellway_Aqueduct",
+          "dest": "Bellway_04"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bellway_04",
+          "dest": "Greymoor_16"
+        },
+        {
+          "kind": "fish",
+          "scene": "Greymoor_16",
+          "site": "moor",
+          "targets": [
+            33,
+            34,
+            35,
+            49
+          ],
+          "until": 36
+        },
+        {
+          "kind": "gate",
+          "scene": "Greymoor_16",
+          "dest": "Bellway_04"
+        },
+        {
+          "kind": "travel",
+          "scene": "Bellway_04",
+          "dest": "Bellway_01"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bellway_01",
+          "dest": "Bonetown"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bonetown",
+          "dest": "Bonegrave"
+        },
+        {
+          "kind": "fish",
+          "scene": "Bonegrave",
+          "site": "moss",
+          "targets": [
+            23,
+            24,
+            25
+          ],
+          "until": 36
+        },
+        {
+          "kind": "gate",
+          "scene": "Bonegrave",
+          "dest": "Bonetown"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bonetown",
+          "dest": "Bellway_01"
+        },
+        {
+          "kind": "travel",
+          "scene": "Bellway_01",
+          "dest": "Shellwood_19"
+        },
+        {
+          "kind": "gate",
+          "scene": "Shellwood_19",
+          "dest": "Shellwood_03"
+        },
+        {
+          "kind": "gate",
+          "scene": "Shellwood_03",
+          "dest": "Shellwood_16"
+        },
+        {
+          "kind": "fish",
+          "scene": "Shellwood_16",
+          "site": "forest",
+          "targets": [
+            37,
+            38,
+            39
+          ],
+          "until": 36
+        },
+        {
+          "kind": "gate",
+          "scene": "Shellwood_16",
+          "dest": "Shellwood_03"
+        },
+        {
+          "kind": "gate",
+          "scene": "Shellwood_03",
+          "dest": "Shellwood_19"
+        },
+        {
+          "kind": "travel",
+          "scene": "Shellwood_19",
+          "dest": "Slab_06"
+        },
+        {
+          "kind": "gate",
+          "scene": "Slab_06",
+          "dest": "Peak_01"
+        },
+        {
+          "kind": "gate",
+          "scene": "Peak_01",
+          "dest": "Peak_02"
+        },
+        {
+          "kind": "fish",
+          "scene": "Peak_02",
+          "site": "snow",
+          "targets": [
+            46,
+            47
+          ],
+          "until": 36
+        },
+        {
+          "kind": "gate",
+          "scene": "Peak_02",
+          "dest": "Peak_01"
+        },
+        {
+          "kind": "gate",
+          "scene": "Peak_01",
+          "dest": "Slab_06"
+        },
+        {
+          "kind": "travel",
+          "scene": "Slab_06",
+          "dest": "Bellway_Aqueduct"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bellway_Aqueduct",
+          "dest": "Aqueduct_02"
+        },
+        {
+          "kind": "gate",
+          "scene": "Aqueduct_02",
+          "dest": "Aqueduct_03"
+        },
+        {
+          "kind": "gate",
+          "scene": "Aqueduct_03",
+          "dest": "Aqueduct_05"
+        },
+        {
+          "kind": "gate",
+          "scene": "Aqueduct_05",
+          "dest": "Bay_05"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bay_05",
+          "dest": "Bay_02"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bay_02",
+          "dest": "Bay_01"
+        },
+        {
+          "kind": "berth",
+          "scene": "Bay_01",
+          "dest": "Bay_Submersible"
+        }
+      ]
+    },
+    "17-west": {
+      "start": "Bay_01",
+      "goal": 36,
+      "initial": 17,
+      "projected": 36,
+      "gain": [
+        23,
+        24,
+        25,
+        33,
+        34,
+        35,
+        37,
+        38,
+        39,
+        49,
+        50,
+        51,
+        52,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "missing": 0,
+      "transitions": 27,
+      "fishing_stops": 6,
+      "stations": [
+        "Bellway_01",
+        "Bellway_04",
+        "Bellway_Aqueduct",
+        "Bellway_Shadow",
+        "Shellwood_19",
+        "Slab_06"
+      ],
+      "west": true,
+      "high": false,
+      "conditional": true,
+      "steps": [
+        {
+          "kind": "gate",
+          "scene": "Bay_01",
+          "dest": "Bay_02"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bay_02",
+          "dest": "Bay_05"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bay_05",
+          "dest": "Aqueduct_05"
+        },
+        {
+          "kind": "fish",
+          "scene": "Aqueduct_05",
+          "site": "lake",
+          "targets": [
+            57,
+            58,
+            59
+          ],
+          "until": 36
+        },
+        {
+          "kind": "fish",
+          "scene": "Aqueduct_05",
+          "site": "canal",
+          "targets": [
+            52,
+            54,
+            55,
+            56
+          ],
+          "until": 36
+        },
+        {
+          "kind": "gate",
+          "scene": "Aqueduct_05",
+          "dest": "Aqueduct_03"
+        },
+        {
+          "kind": "gate",
+          "scene": "Aqueduct_03",
+          "dest": "Aqueduct_02"
+        },
+        {
+          "kind": "gate",
+          "scene": "Aqueduct_02",
+          "dest": "Bellway_Aqueduct"
+        },
+        {
+          "kind": "travel",
+          "scene": "Bellway_Aqueduct",
+          "dest": "Bellway_04"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bellway_04",
+          "dest": "Greymoor_16"
+        },
+        {
+          "kind": "fish",
+          "scene": "Greymoor_16",
+          "site": "moor",
+          "targets": [
+            33,
+            34,
+            35,
+            49
+          ],
+          "until": 36
+        },
+        {
+          "kind": "gate",
+          "scene": "Greymoor_16",
+          "dest": "Bellway_04"
+        },
+        {
+          "kind": "travel",
+          "scene": "Bellway_04",
+          "dest": "Bellway_01"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bellway_01",
+          "dest": "Bonetown"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bonetown",
+          "dest": "Bonegrave"
+        },
+        {
+          "kind": "fish",
+          "scene": "Bonegrave",
+          "site": "moss",
+          "targets": [
+            23,
+            24,
+            25
+          ],
+          "until": 36
+        },
+        {
+          "kind": "gate",
+          "scene": "Bonegrave",
+          "dest": "Bonetown"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bonetown",
+          "dest": "Bellway_01"
+        },
+        {
+          "kind": "travel",
+          "scene": "Bellway_01",
+          "dest": "Shellwood_19"
+        },
+        {
+          "kind": "gate",
+          "scene": "Shellwood_19",
+          "dest": "Shellwood_03"
+        },
+        {
+          "kind": "gate",
+          "scene": "Shellwood_03",
+          "dest": "Shellwood_16"
+        },
+        {
+          "kind": "fish",
+          "scene": "Shellwood_16",
+          "site": "forest",
+          "targets": [
+            37,
+            38,
+            39
+          ],
+          "until": 36
+        },
+        {
+          "kind": "gate",
+          "scene": "Shellwood_16",
+          "dest": "Shellwood_03"
+        },
+        {
+          "kind": "gate",
+          "scene": "Shellwood_03",
+          "dest": "Shellwood_19"
+        },
+        {
+          "kind": "travel",
+          "scene": "Shellwood_19",
+          "dest": "Bellway_Shadow"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bellway_Shadow",
+          "dest": "Shadow_04"
+        },
+        {
+          "kind": "fish",
+          "scene": "Shadow_04",
+          "site": "swamp",
+          "targets": [
+            50,
+            51
+          ],
+          "until": 36
+        },
+        {
+          "kind": "gate",
+          "scene": "Shadow_04",
+          "dest": "Shadow_04b"
+        },
+        {
+          "kind": "gate",
+          "scene": "Shadow_04b",
+          "dest": "Shadow_02"
+        },
+        {
+          "kind": "gate",
+          "scene": "Shadow_02",
+          "dest": "Shadow_23"
+        },
+        {
+          "kind": "gate",
+          "scene": "Shadow_23",
+          "dest": "Bay_04"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bay_04",
+          "dest": "Bay_03"
+        },
+        {
+          "kind": "gate",
+          "scene": "Bay_03",
+          "dest": "Bay_01"
+        },
+        {
+          "kind": "berth",
+          "scene": "Bay_01",
+          "dest": "Bay_Submersible"
+        }
+      ]
+    }
+  },
+  "sites": {
+    "drain": {
+      "scene": "Aqueduct_03",
+      "group": "Swamp Aqueduct Low",
+      "stance": [
+        213.0,
+        7.633
+      ],
+      "support": [
+        204.675,
+        217.75,
+        7.633
+      ],
+      "initial": true,
+      "ids": [
+        52,
+        54,
+        55,
+        56
+      ],
+      "side": 1,
+      "bounds": [
+        [
+          7.8,
+          243.3,
+          1.4
+        ]
+      ],
+      "casts": [
+        {
+          "distance": "mid",
+          "x": 225.42,
+          "y": 1.4
+        },
+        {
+          "distance": "short",
+          "x": 220.18,
+          "y": 1.4
+        },
+        {
+          "distance": "long",
+          "x": 229.72,
+          "y": 1.4
+        }
+      ]
+    },
+    "lake": {
+      "scene": "Aqueduct_05",
+      "group": "White Lake",
+      "stance": [
+        198.5,
+        7.553
+      ],
+      "support": [
+        194.285,
+        202.715,
+        7.553
+      ],
+      "initial": false,
+      "ids": [
+        57,
+        58,
+        59
+      ],
+      "side": 1,
+      "bounds": [
+        [
+          189.0,
+          328.0,
+          4.1
+        ]
+      ],
+      "casts": [
+        {
+          "distance": "mid",
+          "x": 209.52,
+          "y": 4.1
+        },
+        {
+          "distance": "short",
+          "x": 204.74,
+          "y": 4.1
+        },
+        {
+          "distance": "long",
+          "x": 213.44,
+          "y": 4.1
+        }
+      ]
+    },
+    "canal": {
+      "scene": "Aqueduct_05",
+      "group": "Swamp Aqueduct High",
+      "stance": [
+        41.5,
+        11.53
+      ],
+      "support": [
+        38.171,
+        44.806,
+        11.53
+      ],
+      "initial": true,
+      "ids": [
+        52,
+        54,
+        55,
+        56
+      ],
+      "side": -1,
+      "bounds": [
+        [
+          12.9,
+          40.3,
+          4.9
+        ]
+      ],
+      "casts": [
+        {
+          "distance": "mid",
+          "x": 28.9,
+          "y": 4.9
+        },
+        {
+          "distance": "short",
+          "x": 34.2,
+          "y": 4.9
+        },
+        {
+          "distance": "long",
+          "x": 24.55,
+          "y": 4.9
+        }
+      ]
+    },
+    "duct": {
+      "scene": "Aqueduct_06",
+      "group": "Swamp Aqueduct High",
+      "stance": [
+        124.0,
+        9.453
+      ],
+      "support": [
+        113.595,
+        133.338,
+        9.453
+      ],
+      "initial": true,
+      "ids": [
+        52,
+        54,
+        55,
+        56
+      ],
+      "side": 1,
+      "bounds": [
+        [
+          90.7,
+          150.2,
+          3.6
+        ]
+      ],
+      "casts": [
+        {
+          "distance": "mid",
+          "x": 136.25,
+          "y": 3.6
+        },
+        {
+          "distance": "long",
+          "x": 140.5,
+          "y": 3.6
+        }
+      ]
+    },
+    "moss": {
+      "scene": "Bonegrave",
+      "group": "Bonegrave",
+      "stance": [
+        239.0,
+        7.553
+      ],
+      "support": [
+        164.285,
+        243.715,
+        7.553
+      ],
+      "initial": true,
+      "ids": [
+        23,
+        24,
+        25
+      ],
+      "side": 1,
+      "bounds": [
+        [
+          243.7,
+          277.5,
+          4.0
+        ]
+      ],
+      "casts": [
+        {
+          "distance": "mid",
+          "x": 250.08,
+          "y": 4.0
+        },
+        {
+          "distance": "short",
+          "x": 245.28,
+          "y": 4.0
+        },
+        {
+          "distance": "long",
+          "x": 254.01,
+          "y": 4.0
+        }
+      ]
+    },
+    "moor": {
+      "scene": "Greymoor_16",
+      "group": "Greymoor Low",
+      "stance": [
+        90.0,
+        8.553
+      ],
+      "support": [
+        85.285,
+        107.883,
+        8.553
+      ],
+      "initial": true,
+      "ids": [
+        33,
+        34,
+        35,
+        49
+      ],
+      "side": -1,
+      "bounds": [
+        [
+          31.5,
+          89.7,
+          3.9
+        ]
+      ],
+      "casts": [
+        {
+          "distance": "short",
+          "x": 83.32,
+          "y": 3.9
+        }
+      ]
+    },
+    "snow": {
+      "scene": "Peak_02",
+      "group": "Peak Low",
+      "stance": [
+        51.0,
+        8.553
+      ],
+      "support": [
+        46.285,
+        91.715,
+        8.553
+      ],
+      "initial": true,
+      "ids": [
+        46,
+        47
+      ],
+      "side": -1,
+      "bounds": [
+        [
+          -36.1,
+          65.1,
+          3.6
+        ]
+      ],
+      "casts": [
+        {
+          "distance": "mid",
+          "x": 39.19,
+          "y": 3.6
+        },
+        {
+          "distance": "short",
+          "x": 44.22,
+          "y": 3.6
+        },
+        {
+          "distance": "long",
+          "x": 35.06,
+          "y": 3.6
+        }
+      ]
+    },
+    "ice": {
+      "scene": "Peak_05e",
+      "group": "Peak High",
+      "stance": [
+        61.0,
+        44.564
+      ],
+      "support": [
+        58.167,
+        65.785,
+        44.564
+      ],
+      "initial": true,
+      "ids": [
+        46,
+        47,
+        48
+      ],
+      "side": 1,
+      "bounds": [
+        [
+          63.2,
+          132.8,
+          39.4
+        ]
+      ],
+      "casts": [
+        {
+          "distance": "mid",
+          "x": 72.92,
+          "y": 39.4
+        },
+        {
+          "distance": "short",
+          "x": 67.85,
+          "y": 39.4
+        },
+        {
+          "distance": "long",
+          "x": 77.08,
+          "y": 39.4
+        }
+      ]
+    },
+    "swamp": {
+      "scene": "Shadow_04",
+      "group": "Swamp Bilewater Low",
+      "stance": [
+        72.5,
+        7.553
+      ],
+      "support": [
+        71.285,
+        77.715,
+        7.553
+      ],
+      "initial": true,
+      "ids": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "side": -1,
+      "bounds": [
+        [
+          6.4,
+          76.1,
+          3.1
+        ]
+      ],
+      "casts": [
+        {
+          "distance": "mid",
+          "x": 60.94,
+          "y": 3.1
+        },
+        {
+          "distance": "short",
+          "x": 65.89,
+          "y": 3.1
+        }
+      ]
+    },
+    "woods": {
+      "scene": "Shellwood_04b",
+      "group": "Shellwood Low",
+      "stance": [
+        201.5,
+        7.55
+      ],
+      "support": [
+        198.523,
+        204.711,
+        7.55
+      ],
+      "initial": true,
+      "ids": [
+        37,
+        38,
+        39,
+        49
+      ],
+      "side": -1,
+      "bounds": [
+        [
+          87.9,
+          207.1,
+          1.4
+        ]
+      ],
+      "casts": [
+        {
+          "distance": "mid",
+          "x": 189.11,
+          "y": 1.4
+        },
+        {
+          "distance": "short",
+          "x": 194.35,
+          "y": 1.4
+        },
+        {
+          "distance": "long",
+          "x": 184.83,
+          "y": 1.4
+        }
+      ]
+    },
+    "forest": {
+      "scene": "Shellwood_16",
+      "group": "Shellwood Low",
+      "stance": [
+        6.0,
+        10.553
+      ],
+      "support": [
+        0.285,
+        10.715,
+        10.553
+      ],
+      "initial": true,
+      "ids": [
+        37,
+        38,
+        39,
+        49
+      ],
+      "side": 1,
+      "bounds": [
+        [
+          -14.3,
+          52.8,
+          0.8
+        ]
+      ],
+      "casts": [
+        {
+          "distance": "mid",
+          "x": 19.89,
+          "y": 0.8
+        },
+        {
+          "distance": "long",
+          "x": 24.61,
+          "y": 0.8
+        }
+      ]
+    },
+    "grove": {
+      "scene": "Shellwood_19",
+      "group": "Shellwood High",
+      "stance": [
+        45.0,
+        6.56
+      ],
+      "support": [
+        40.124,
+        60.828,
+        6.56
+      ],
+      "initial": true,
+      "ids": [
+        38,
+        39,
+        49
+      ],
+      "side": -1,
+      "bounds": [
+        [
+          28.1,
+          41.2,
+          2.5
+        ]
+      ],
+      "casts": [
+        {
+          "distance": "mid",
+          "x": 33.65,
+          "y": 2.5
+        },
+        {
+          "distance": "short",
+          "x": 38.53,
+          "y": 2.5
+        }
+      ]
+    },
+    "slab": {
+      "scene": "Slab_03",
+      "group": "Slab",
+      "stance": [
+        3.0,
+        6.553
+      ],
+      "support": [
+        0.285,
+        5.715,
+        6.553
+      ],
+      "initial": true,
+      "ids": [
+        45,
+        49
+      ],
+      "side": 1,
+      "bounds": [
+        [
+          -5.0,
+          27.6,
+          1.6
+        ]
+      ],
+      "casts": [
+        {
+          "distance": "mid",
+          "x": 14.81,
+          "y": 1.6
+        },
+        {
+          "distance": "short",
+          "x": 9.78,
+          "y": 1.6
+        }
+      ]
+    },
+    "cavern": {
+      "scene": "Tut_02",
+      "group": "Moss",
+      "stance": [
+        63.0,
+        12.553
+      ],
+      "support": [
+        58.285,
+        69.715,
+        12.553
+      ],
+      "initial": true,
+      "ids": [
+        23,
+        24,
+        25
+      ],
+      "side": -1,
+      "bounds": [
+        [
+          5.5,
+          58.4,
+          8.5
+        ]
+      ],
+      "casts": [
+        {
+          "distance": "mid",
+          "x": 51.65,
+          "y": 8.5
+        },
+        {
+          "distance": "short",
+          "x": 56.53,
+          "y": 8.5
+        },
+        {
+          "distance": "long",
+          "x": 47.64,
+          "y": 8.5
+        }
+      ]
+    },
+    "wisp": {
+      "scene": "Wisp_02",
+      "group": "Greymoor Wisp",
+      "stance": [
+        120.5,
+        15.553
+      ],
+      "support": [
+        104.285,
+        129.715,
+        15.553
+      ],
+      "initial": true,
+      "ids": [
+        33,
+        36,
+        49
+      ],
+      "side": 1,
+      "bounds": [
+        [
+          88.3,
+          149.5,
+          9.7
+        ]
+      ],
+      "casts": [
+        {
+          "distance": "mid",
+          "x": 132.75,
+          "y": 9.7
+        },
+        {
+          "distance": "long",
+          "x": 137.0,
+          "y": 9.7
+        }
+      ]
+    }
+  },
+  "rooms": {
+    "Aqueduct_02": {
+      "points": {
+        "right1": [
+          26.5,
+          6.553
+        ],
+        "right2": [
+          27.5,
+          100.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "right1",
+          "end": "right2",
+          "last_estimate": [
+            23.341,
+            18.553
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "right2",
+          "end": "right1",
+          "last_estimate": [
+            21.563,
+            28.133
+          ],
+          "status": "partial"
+        }
+      ]
+    },
+    "Aqueduct_03": {
+      "points": {
+        "right1": [
+          257.0,
+          14.813
+        ],
+        "left1": [
+          3.0,
+          11.553
+        ],
+        "top1": [
+          85.0,
+          36.543
+        ],
+        "drain": [
+          213.0,
+          7.633
+        ]
+      },
+      "legs": [
+        {
+          "start": "right1",
+          "end": "left1",
+          "segments": 18,
+          "soar": 1,
+          "status": "check_roof"
+        },
+        {
+          "start": "right1",
+          "end": "top1",
+          "segments": 12,
+          "soar": 1,
+          "status": "check_roof"
+        },
+        {
+          "start": "right1",
+          "end": "drain",
+          "segments": 4,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "left1",
+          "end": "right1",
+          "last_estimate": [
+            15.136,
+            11.551
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "left1",
+          "end": "top1",
+          "last_estimate": [
+            15.136,
+            11.551
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "left1",
+          "end": "drain",
+          "last_estimate": [
+            15.136,
+            11.551
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "top1",
+          "end": "right1",
+          "segments": 12,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "top1",
+          "end": "left1",
+          "segments": 11,
+          "soar": 1,
+          "status": "check_roof"
+        },
+        {
+          "start": "top1",
+          "end": "drain",
+          "segments": 9,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "drain",
+          "end": "right1",
+          "segments": 4,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "drain",
+          "end": "left1",
+          "segments": 15,
+          "soar": 1,
+          "status": "check_roof"
+        },
+        {
+          "start": "drain",
+          "end": "top1",
+          "segments": 9,
+          "soar": 1,
+          "status": "check_roof"
+        }
+      ]
+    },
+    "Aqueduct_05": {
+      "points": {
+        "right1": [
+          329.8,
+          16.553
+        ],
+        "left1": [
+          12.5,
+          17.553
+        ],
+        "east": [
+          325.0,
+          16.553
+        ],
+        "island": [
+          287.5,
+          8.775
+        ],
+        "water_edge": [
+          318.25,
+          16.553
+        ],
+        "lake": [
+          198.5,
+          7.553
+        ],
+        "canal": [
+          41.5,
+          11.53
+        ]
+      },
+      "legs": [
+        {
+          "start": "right1",
+          "end": "left1",
+          "status": "unresolved"
+        },
+        {
+          "start": "right1",
+          "end": "east",
+          "status": "unresolved"
+        },
+        {
+          "start": "right1",
+          "end": "island",
+          "status": "unresolved"
+        },
+        {
+          "start": "right1",
+          "end": "water_edge",
+          "status": "unresolved"
+        },
+        {
+          "start": "right1",
+          "end": "lake",
+          "status": "unresolved"
+        },
+        {
+          "start": "right1",
+          "end": "canal",
+          "status": "unresolved"
+        },
+        {
+          "start": "left1",
+          "end": "right1",
+          "status": "unresolved"
+        },
+        {
+          "start": "left1",
+          "end": "east",
+          "status": "partial"
+        },
+        {
+          "start": "left1",
+          "end": "island",
+          "status": "partial"
+        },
+        {
+          "start": "left1",
+          "end": "water_edge",
+          "status": "partial"
+        },
+        {
+          "start": "left1",
+          "end": "lake",
+          "status": "partial"
+        },
+        {
+          "start": "left1",
+          "end": "canal",
+          "status": "partial"
+        },
+        {
+          "start": "east",
+          "end": "right1",
+          "status": "unresolved"
+        },
+        {
+          "start": "east",
+          "end": "left1",
+          "status": "partial"
+        },
+        {
+          "start": "east",
+          "end": "island",
+          "status": "partial"
+        },
+        {
+          "start": "east",
+          "end": "water_edge",
+          "segments": 1,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "east",
+          "end": "lake",
+          "status": "partial"
+        },
+        {
+          "start": "east",
+          "end": "canal",
+          "status": "partial"
+        },
+        {
+          "start": "island",
+          "end": "right1",
+          "status": "unresolved"
+        },
+        {
+          "start": "island",
+          "end": "left1",
+          "status": "partial"
+        },
+        {
+          "start": "island",
+          "end": "east",
+          "status": "partial"
+        },
+        {
+          "start": "island",
+          "end": "water_edge",
+          "status": "partial"
+        },
+        {
+          "start": "island",
+          "end": "lake",
+          "status": "partial"
+        },
+        {
+          "start": "island",
+          "end": "canal",
+          "status": "partial"
+        },
+        {
+          "start": "water_edge",
+          "end": "right1",
+          "status": "unresolved"
+        },
+        {
+          "start": "water_edge",
+          "end": "left1",
+          "status": "partial"
+        },
+        {
+          "start": "water_edge",
+          "end": "east",
+          "segments": 1,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "water_edge",
+          "end": "island",
+          "status": "partial"
+        },
+        {
+          "start": "water_edge",
+          "end": "lake",
+          "status": "partial"
+        },
+        {
+          "start": "water_edge",
+          "end": "canal",
+          "status": "partial"
+        },
+        {
+          "start": "lake",
+          "end": "right1",
+          "status": "unresolved"
+        },
+        {
+          "start": "lake",
+          "end": "left1",
+          "last_estimate": [
+            38.171,
+            11.53
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "lake",
+          "end": "east",
+          "status": "partial"
+        },
+        {
+          "start": "lake",
+          "end": "island",
+          "status": "partial"
+        },
+        {
+          "start": "lake",
+          "end": "water_edge",
+          "status": "partial"
+        },
+        {
+          "start": "lake",
+          "end": "canal",
+          "segments": 12,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "canal",
+          "end": "right1",
+          "status": "unresolved"
+        },
+        {
+          "start": "canal",
+          "end": "left1",
+          "status": "partial"
+        },
+        {
+          "start": "canal",
+          "end": "east",
+          "last_estimate": [
+            202.715,
+            7.553
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "canal",
+          "end": "island",
+          "last_estimate": [
+            202.715,
+            7.553
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "canal",
+          "end": "water_edge",
+          "last_estimate": [
+            202.715,
+            7.553
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "canal",
+          "end": "lake",
+          "segments": 12,
+          "soar": 0,
+          "status": "candidate"
+        }
+      ]
+    },
+    "Aqueduct_06": {
+      "points": {
+        "bot1": [
+          20.0,
+          5.553
+        ],
+        "left1": [
+          3.0,
+          108.553
+        ],
+        "duct": [
+          124.0,
+          9.453
+        ]
+      },
+      "legs": [
+        {
+          "start": "bot1",
+          "end": "left1",
+          "last_estimate": [
+            3.0,
+            8.553
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "bot1",
+          "end": "duct",
+          "last_estimate": [
+            83.715,
+            3.553
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "left1",
+          "end": "bot1",
+          "last_estimate": [
+            19.735,
+            89.553
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "left1",
+          "end": "duct",
+          "last_estimate": [
+            19.735,
+            89.553
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "duct",
+          "end": "bot1",
+          "status": "partial"
+        },
+        {
+          "start": "duct",
+          "end": "left1",
+          "status": "partial"
+        }
+      ]
+    },
+    "Bay_01": {
+      "points": {
+        "top1": [
+          146.0,
+          98.577
+        ],
+        "left1": [
+          23.5,
+          34.553
+        ],
+        "deck": [
+          48.47,
+          11.613
+        ]
+      },
+      "legs": [
+        {
+          "start": "top1",
+          "end": "left1",
+          "last_estimate": [
+            113.285,
+            90.553
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "top1",
+          "end": "deck",
+          "last_estimate": [
+            113.285,
+            90.553
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "left1",
+          "end": "top1",
+          "segments": 17,
+          "soar": 1,
+          "status": "candidate"
+        },
+        {
+          "start": "left1",
+          "end": "deck",
+          "segments": 10,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "deck",
+          "end": "top1",
+          "segments": 20,
+          "soar": 1,
+          "status": "candidate"
+        },
+        {
+          "start": "deck",
+          "end": "left1",
+          "segments": 12,
+          "soar": 0,
+          "status": "candidate"
+        }
+      ]
+    },
+    "Bay_02": {
+      "points": {
+        "bot1": [
+          40.5,
+          5.553
+        ],
+        "top1": null,
+        "upper": [
+          106.5,
+          127.631
+        ]
+      },
+      "legs": [
+        {
+          "start": "bot1",
+          "end": "top1",
+          "status": "unresolved"
+        },
+        {
+          "start": "bot1",
+          "end": "upper",
+          "segments": 7,
+          "soar": 2,
+          "status": "candidate"
+        },
+        {
+          "start": "top1",
+          "end": "bot1",
+          "status": "unresolved"
+        },
+        {
+          "start": "top1",
+          "end": "upper",
+          "status": "unresolved"
+        },
+        {
+          "start": "upper",
+          "end": "bot1",
+          "segments": 10,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "upper",
+          "end": "top1",
+          "status": "unresolved"
+        }
+      ]
+    },
+    "Bay_03": {
+      "points": {
+        "left1": [
+          1.5,
+          82.553
+        ],
+        "right1": [
+          27.5,
+          45.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "left1",
+          "end": "right1",
+          "segments": 5,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "right1",
+          "end": "left1",
+          "segments": 11,
+          "soar": 0,
+          "status": "candidate"
+        }
+      ]
+    },
+    "Bay_04": {
+      "points": {
+        "left1": [
+          4.5,
+          10.553
+        ],
+        "right1": [
+          308.5,
+          9.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "left1",
+          "end": "right1",
+          "status": "unresolved"
+        },
+        {
+          "start": "right1",
+          "end": "left1",
+          "status": "unresolved"
+        }
+      ]
+    },
+    "Bay_05": {
+      "points": {
+        "bot1": [
+          70.5,
+          5.626
+        ],
+        "left1": [
+          4.5,
+          138.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "bot1",
+          "end": "left1",
+          "status": "partial"
+        },
+        {
+          "start": "left1",
+          "end": "bot1",
+          "status": "partial"
+        }
+      ]
+    },
+    "Bellway_01": {
+      "points": {
+        "left1": [
+          34.5,
+          28.553
+        ],
+        "travel": [
+          71.81,
+          9.583
+        ]
+      },
+      "legs": [
+        {
+          "start": "left1",
+          "end": "travel",
+          "status": "unresolved"
+        },
+        {
+          "start": "travel",
+          "end": "left1",
+          "status": "unresolved"
+        }
+      ]
+    },
+    "Bellway_04": {
+      "points": {
+        "bot1": [
+          27.5,
+          3.553
+        ],
+        "left1": [
+          1.5,
+          20.553
+        ],
+        "travel": [
+          69.48,
+          9.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "bot1",
+          "end": "left1",
+          "status": "unresolved"
+        },
+        {
+          "start": "bot1",
+          "end": "travel",
+          "status": "unresolved"
+        },
+        {
+          "start": "left1",
+          "end": "bot1",
+          "status": "unresolved"
+        },
+        {
+          "start": "left1",
+          "end": "travel",
+          "status": "unresolved"
+        },
+        {
+          "start": "travel",
+          "end": "bot1",
+          "status": "unresolved"
+        },
+        {
+          "start": "travel",
+          "end": "left1",
+          "status": "unresolved"
+        }
+      ]
+    },
+    "Bellway_Aqueduct": {
+      "points": {
+        "left1": [
+          38.0,
+          22.553
+        ],
+        "right1": [
+          93.0,
+          70.553
+        ],
+        "travel": [
+          51.68,
+          22.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "left1",
+          "end": "right1",
+          "status": "unresolved"
+        },
+        {
+          "start": "left1",
+          "end": "travel",
+          "segments": 1,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "right1",
+          "end": "left1",
+          "status": "unresolved"
+        },
+        {
+          "start": "right1",
+          "end": "travel",
+          "status": "unresolved"
+        },
+        {
+          "start": "travel",
+          "end": "left1",
+          "segments": 1,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "travel",
+          "end": "right1",
+          "status": "unresolved"
+        }
+      ]
+    },
+    "Bellway_Shadow": {
+      "points": {
+        "left1": [
+          21.0,
+          22.553
+        ],
+        "travel": [
+          51.68,
+          22.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "left1",
+          "end": "travel",
+          "status": "unresolved"
+        },
+        {
+          "start": "travel",
+          "end": "left1",
+          "status": "unresolved"
+        }
+      ]
+    },
+    "Bonegrave": {
+      "points": {
+        "right2": [
+          306.5,
+          20.553
+        ],
+        "east": [
+          304.0,
+          20.553
+        ],
+        "near_pool": [
+          284.0,
+          11.553
+        ],
+        "moss": [
+          239.0,
+          7.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "right2",
+          "end": "east",
+          "status": "unresolved"
+        },
+        {
+          "start": "right2",
+          "end": "near_pool",
+          "status": "unresolved"
+        },
+        {
+          "start": "right2",
+          "end": "moss",
+          "status": "unresolved"
+        },
+        {
+          "start": "east",
+          "end": "right2",
+          "status": "unresolved"
+        },
+        {
+          "start": "east",
+          "end": "near_pool",
+          "segments": 5,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "east",
+          "end": "moss",
+          "last_estimate": [
+            283.047,
+            11.553
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "near_pool",
+          "end": "right2",
+          "status": "unresolved"
+        },
+        {
+          "start": "near_pool",
+          "end": "east",
+          "segments": 5,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "near_pool",
+          "end": "moss",
+          "status": "partial"
+        },
+        {
+          "start": "moss",
+          "end": "right2",
+          "status": "unresolved"
+        },
+        {
+          "start": "moss",
+          "end": "east",
+          "status": "partial"
+        },
+        {
+          "start": "moss",
+          "end": "near_pool",
+          "status": "partial"
+        }
+      ]
+    },
+    "Bonetown": {
+      "points": {
+        "door1": [
+          265.47,
+          7.553
+        ],
+        "left2": [
+          9.0,
+          7.553
+        ],
+        "bot2": [
+          192.0,
+          5.553
+        ],
+        "grave_approach": [
+          11.0,
+          7.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "door1",
+          "end": "left2",
+          "status": "unresolved"
+        },
+        {
+          "start": "door1",
+          "end": "bot2",
+          "segments": 4,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "door1",
+          "end": "grave_approach",
+          "segments": 10,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "left2",
+          "end": "door1",
+          "status": "unresolved"
+        },
+        {
+          "start": "left2",
+          "end": "bot2",
+          "status": "unresolved"
+        },
+        {
+          "start": "left2",
+          "end": "grave_approach",
+          "status": "unresolved"
+        },
+        {
+          "start": "bot2",
+          "end": "door1",
+          "segments": 4,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "bot2",
+          "end": "left2",
+          "status": "unresolved"
+        },
+        {
+          "start": "bot2",
+          "end": "grave_approach",
+          "segments": 7,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "grave_approach",
+          "end": "door1",
+          "segments": 10,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "grave_approach",
+          "end": "left2",
+          "status": "unresolved"
+        },
+        {
+          "start": "grave_approach",
+          "end": "bot2",
+          "segments": 9,
+          "soar": 0,
+          "status": "candidate"
+        }
+      ]
+    },
+    "Greymoor_05": {
+      "points": {
+        "right2": [
+          95.5,
+          5.553
+        ],
+        "left2": [
+          1.5,
+          6.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "right2",
+          "end": "left2",
+          "segments": 4,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "left2",
+          "end": "right2",
+          "segments": 4,
+          "soar": 0,
+          "status": "candidate"
+        }
+      ]
+    },
+    "Greymoor_06": {
+      "points": {
+        "right4": [
+          38.5,
+          38.553
+        ],
+        "top1": null
+      },
+      "legs": [
+        {
+          "start": "right4",
+          "end": "top1",
+          "status": "unresolved"
+        },
+        {
+          "start": "top1",
+          "end": "right4",
+          "status": "unresolved"
+        }
+      ]
+    },
+    "Greymoor_16": {
+      "points": {
+        "top1": [
+          157.0,
+          55.553
+        ],
+        "moor": [
+          90.0,
+          8.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "top1",
+          "end": "moor",
+          "last_estimate": [
+            153.995,
+            42.553
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "moor",
+          "end": "top1",
+          "last_estimate": [
+            150.161,
+            42.553
+          ],
+          "status": "partial"
+        }
+      ]
+    },
+    "Peak_01": {
+      "points": {
+        "right4": [
+          98.5,
+          67.553
+        ],
+        "left4": [
+          1.5,
+          70.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "right4",
+          "end": "left4",
+          "segments": 10,
+          "soar": 1,
+          "status": "check_roof"
+        },
+        {
+          "start": "left4",
+          "end": "right4",
+          "segments": 7,
+          "soar": 0,
+          "status": "candidate"
+        }
+      ]
+    },
+    "Peak_02": {
+      "points": {
+        "right3": [
+          98.5,
+          10.553
+        ],
+        "left3": [
+          1.5,
+          198.553
+        ],
+        "snow": [
+          51.0,
+          8.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "right3",
+          "end": "left3",
+          "last_estimate": [
+            37.844,
+            33.912
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "right3",
+          "end": "snow",
+          "segments": 4,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "left3",
+          "end": "right3",
+          "last_estimate": [
+            17.994,
+            198.552
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "left3",
+          "end": "snow",
+          "last_estimate": [
+            17.994,
+            198.552
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "snow",
+          "end": "right3",
+          "segments": 4,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "snow",
+          "end": "left3",
+          "last_estimate": [
+            37.844,
+            33.912
+          ],
+          "status": "partial"
+        }
+      ]
+    },
+    "Peak_05e": {
+      "points": {
+        "right1": [
+          113.5,
+          7.553
+        ],
+        "ice": [
+          61.0,
+          44.564
+        ]
+      },
+      "legs": [
+        {
+          "start": "right1",
+          "end": "ice",
+          "last_estimate": [
+            84.776,
+            7.551
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "ice",
+          "end": "right1",
+          "status": "partial"
+        }
+      ]
+    },
+    "Shadow_02": {
+      "points": {
+        "left2": [
+          1.5,
+          24.553
+        ],
+        "right3": [
+          68.5,
+          72.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "left2",
+          "end": "right3",
+          "last_estimate": [
+            5.715,
+            44.553
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "right3",
+          "end": "left2",
+          "segments": 13,
+          "soar": 0,
+          "status": "candidate"
+        }
+      ]
+    },
+    "Shadow_04": {
+      "points": {
+        "right2": [
+          76.5,
+          7.553
+        ],
+        "right1": [
+          66.5,
+          67.553
+        ],
+        "swamp": [
+          72.5,
+          7.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "right2",
+          "end": "right1",
+          "last_estimate": [
+            67.739,
+            7.551
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "right2",
+          "end": "swamp",
+          "segments": 1,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "right1",
+          "end": "right2",
+          "status": "partial"
+        },
+        {
+          "start": "right1",
+          "end": "swamp",
+          "status": "partial"
+        },
+        {
+          "start": "swamp",
+          "end": "right2",
+          "segments": 1,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "swamp",
+          "end": "right1",
+          "last_estimate": [
+            67.739,
+            7.551
+          ],
+          "status": "partial"
+        }
+      ]
+    },
+    "Shadow_04b": {
+      "points": {
+        "left1": [
+          63.5,
+          67.553
+        ],
+        "right1": [
+          183.5,
+          57.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "left1",
+          "end": "right1",
+          "status": "partial"
+        },
+        {
+          "start": "right1",
+          "end": "left1",
+          "status": "partial"
+        }
+      ]
+    },
+    "Shadow_23": {
+      "points": {
+        "left1": [
+          1.5,
+          7.553
+        ],
+        "right1": [
+          49.0,
+          7.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "left1",
+          "end": "right1",
+          "status": "unresolved"
+        },
+        {
+          "start": "right1",
+          "end": "left1",
+          "status": "unresolved"
+        }
+      ]
+    },
+    "Shellwood_03": {
+      "points": {
+        "left1": [
+          1.5,
+          123.553
+        ],
+        "right3": [
+          38.5,
+          12.553
+        ],
+        "left3": [
+          1.5,
+          18.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "left1",
+          "end": "right3",
+          "segments": 18,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "left1",
+          "end": "left3",
+          "segments": 12,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "right3",
+          "end": "left1",
+          "segments": 7,
+          "soar": 1,
+          "status": "check_roof"
+        },
+        {
+          "start": "right3",
+          "end": "left3",
+          "segments": 5,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "left3",
+          "end": "left1",
+          "segments": 3,
+          "soar": 1,
+          "status": "check_roof"
+        },
+        {
+          "start": "left3",
+          "end": "right3",
+          "segments": 7,
+          "soar": 0,
+          "status": "candidate"
+        }
+      ]
+    },
+    "Shellwood_04b": {
+      "points": {
+        "right1": [
+          228.0,
+          7.553
+        ],
+        "woods": [
+          201.5,
+          7.55
+        ]
+      },
+      "legs": [
+        {
+          "start": "right1",
+          "end": "woods",
+          "segments": 4,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "woods",
+          "end": "right1",
+          "segments": 4,
+          "soar": 0,
+          "status": "candidate"
+        }
+      ]
+    },
+    "Shellwood_16": {
+      "points": {
+        "left1": [
+          1.5,
+          10.553
+        ],
+        "forest": [
+          6.0,
+          10.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "left1",
+          "end": "forest",
+          "segments": 1,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "forest",
+          "end": "left1",
+          "segments": 1,
+          "soar": 0,
+          "status": "candidate"
+        }
+      ]
+    },
+    "Shellwood_19": {
+      "points": {
+        "right1": [
+          125.5,
+          6.553
+        ],
+        "travel": [
+          58.11,
+          6.56
+        ],
+        "grove": [
+          45.0,
+          6.56
+        ]
+      },
+      "legs": [
+        {
+          "start": "right1",
+          "end": "travel",
+          "last_estimate": [
+            77.285,
+            6.553
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "right1",
+          "end": "grove",
+          "last_estimate": [
+            77.285,
+            6.553
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "travel",
+          "end": "right1",
+          "segments": 10,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "travel",
+          "end": "grove",
+          "segments": 1,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "grove",
+          "end": "right1",
+          "segments": 10,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "grove",
+          "end": "travel",
+          "segments": 1,
+          "soar": 0,
+          "status": "candidate"
+        }
+      ]
+    },
+    "Slab_03": {
+      "points": {
+        "left6": [
+          1.5,
+          80.553
+        ],
+        "slab": [
+          3.0,
+          6.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "left6",
+          "end": "slab",
+          "last_estimate": [
+            13.248,
+            46.243
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "slab",
+          "end": "left6",
+          "status": "partial"
+        }
+      ]
+    },
+    "Slab_05": {
+      "points": {
+        "bot1": [
+          60.5,
+          3.553
+        ],
+        "right1": [
+          97.0,
+          9.547
+        ]
+      },
+      "legs": [
+        {
+          "start": "bot1",
+          "end": "right1",
+          "status": "partial"
+        },
+        {
+          "start": "right1",
+          "end": "bot1",
+          "last_estimate": [
+            69.285,
+            3.553
+          ],
+          "status": "partial"
+        }
+      ]
+    },
+    "Slab_06": {
+      "points": {
+        "left1": [
+          1.5,
+          7.553
+        ],
+        "top1": [
+          66.0,
+          31.7
+        ],
+        "travel": [
+          44.41,
+          6.707
+        ]
+      },
+      "legs": [
+        {
+          "start": "left1",
+          "end": "top1",
+          "segments": 16,
+          "soar": 1,
+          "status": "check_roof"
+        },
+        {
+          "start": "left1",
+          "end": "travel",
+          "segments": 6,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "top1",
+          "end": "left1",
+          "segments": 13,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "top1",
+          "end": "travel",
+          "segments": 7,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "travel",
+          "end": "left1",
+          "segments": 7,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "travel",
+          "end": "top1",
+          "segments": 10,
+          "soar": 1,
+          "status": "check_roof"
+        }
+      ]
+    },
+    "Tut_01": {
+      "points": {
+        "top1": null,
+        "left3": [
+          1.5,
+          11.553
+        ],
+        "west_landing": [
+          52.5,
+          88.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "top1",
+          "end": "left3",
+          "status": "unresolved"
+        },
+        {
+          "start": "top1",
+          "end": "west_landing",
+          "status": "unresolved"
+        },
+        {
+          "start": "left3",
+          "end": "top1",
+          "status": "unresolved"
+        },
+        {
+          "start": "left3",
+          "end": "west_landing",
+          "last_estimate": [
+            84.285,
+            16.553
+          ],
+          "status": "partial"
+        },
+        {
+          "start": "west_landing",
+          "end": "top1",
+          "status": "unresolved"
+        },
+        {
+          "start": "west_landing",
+          "end": "left3",
+          "segments": 12,
+          "soar": 0,
+          "status": "candidate"
+        }
+      ]
+    },
+    "Tut_02": {
+      "points": {
+        "right2": [
+          148.5,
+          11.553
+        ],
+        "cavern": [
+          63.0,
+          12.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "right2",
+          "end": "cavern",
+          "segments": 8,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "cavern",
+          "end": "right2",
+          "segments": 11,
+          "soar": 0,
+          "status": "candidate"
+        }
+      ]
+    },
+    "Wisp_02": {
+      "points": {
+        "right1": [
+          228.5,
+          18.553
+        ],
+        "wisp": [
+          120.5,
+          15.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "right1",
+          "end": "wisp",
+          "segments": 6,
+          "soar": 0,
+          "status": "candidate"
+        },
+        {
+          "start": "wisp",
+          "end": "right1",
+          "segments": 6,
+          "soar": 0,
+          "status": "candidate"
+        }
+      ]
+    },
+    "Wisp_04": {
+      "points": {
+        "bot1": [
+          13.5,
+          5.553
+        ],
+        "left1": [
+          1.5,
+          19.553
+        ]
+      },
+      "legs": [
+        {
+          "start": "bot1",
+          "end": "left1",
+          "status": "unresolved"
+        },
+        {
+          "start": "left1",
+          "end": "bot1",
+          "status": "unresolved"
+        }
+      ]
+    }
+  },
+  "counts": {
+    "partial": 67,
+    "check_roof": 10,
+    "candidate": 55,
+    "unresolved": 54
+  }
+}

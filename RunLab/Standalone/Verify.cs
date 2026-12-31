@@ -1,20 +1,27 @@
 using System.Reflection;
+using System.Security.Cryptography;
 using System.Text.Json;
 using Mono.Cecil;
 using Mono.Cecil.Cil;
 
 // Read the shipped assembly. Do not initialize BepInEx or start the game.
+// Full-only fixes can change HornetCrestVersion while this release stays unchanged.
+// Pin this independently of both the project version and the BepInEx attribute.
+const string StandaloneVersion = "0.3.1";
 if (args.Length != 3) throw new ArgumentException("Expected plugin, target manifest, game installation.");
 using var target = JsonDocument.Parse(File.ReadAllBytes(args[1]));
 using var plugin = AssemblyDefinition.ReadAssembly(args[0]);
 var module = plugin.MainModule;
 var entry = module.GetType("HornetCrest.Plugin");
-var version = plugin.Name.Version.ToString(3);
 var gameVersion = target.RootElement.GetProperty("GameVersion").GetString();
 int count = 0;
 void Check(bool condition, string message)
 {
-    if (!condition) throw new InvalidOperationException(message);
+    if (!condition)
+    {
+        Console.Error.WriteLine($"FAIL {count+1:D2} {message}");
+        Environment.Exit(1);
+    }
     Console.WriteLine($"PASS {++count:D2} {message}");
 }
 string Metadata(string attribute, int index) => entry.CustomAttributes
@@ -25,9 +32,13 @@ bool Calls(string type, string name) => instructions.Any(i =>
     i.Operand is MethodReference m && m.DeclaringType.Name == type && m.Name == name);
 Check(plugin.Name.Name == "StarWeave" && entry.BaseType.FullName == "BepInEx.BaseUnityPlugin" &&
       Metadata("BepInPlugin", 0) == "io.github.leiwenz.starweave", "one standalone BepInEx plugin identity");
-Check(Metadata("BepInPlugin", 2) == version && version == target.RootElement.GetProperty("HornetCrestVersion").GetString() &&
-      entry.Fields.Single(f => f.Name == "GameVersion").Constant.ToString() == gameVersion,
-      "assembly, plugin and game versions match the manifest");
+Check(Metadata("BepInPlugin", 2) == StandaloneVersion &&
+      plugin.Name.Version == new Version(StandaloneVersion + ".0"),
+      $"standalone assembly and BepInEx plugin match release {StandaloneVersion}");
+var gameBytes = File.ReadAllBytes(Path.Combine(args[2], "Hollow Knight Silksong_Data", "Managed", "Assembly-CSharp.dll"));
+Check(entry.Fields.Single(f => f.Name == "GameVersion").Constant.ToString() == gameVersion &&
+      Convert.ToHexString(SHA256.HashData(gameBytes)) == target.RootElement.GetProperty("GameAssemblyHash").GetString(),
+      "game version and native assembly hash match the build target");
 Check(Metadata("BepInIncompatibility", 0) == "io.github.chenkehan.hornetcrest" &&
       Calls("Harmony", "HasAnyPatches"), "full plugin and duplicate shared hooks excluded");
 Check(!entry.CustomAttributes.Any(a => a.AttributeType.FullName == "BepInEx.BepInDependency"),
@@ -69,7 +80,8 @@ Check(instructions.Count(i => i.Operand is MethodReference { Name: "Bind", Decla
 Check(Calls("HealthManager", "Hit") && Calls("Physics2D", "CircleCast") &&
       !Calls("HealthManager", "Die") && !Calls("HealthManager", "TakeDamage"),
       "swept collision and normal enemy Hit path");
-using var game = AssemblyDefinition.ReadAssembly(Path.Combine(args[2], "Hollow Knight Silksong_Data", "Managed", "Assembly-CSharp.dll"));
+using var gameStream = new MemoryStream(gameBytes, writable: false);
+using var game = AssemblyDefinition.ReadAssembly(gameStream);
 var hero = game.MainModule.GetType("HeroController");
 Check(hero.Methods.Single(m => m.Name == "Attack").Parameters.Single().ParameterType.Name == "AttackDirection" &&
     game.MainModule.GetType("HealthManager").Methods.Single(m => m.Name == "Hit").Parameters.Single().ParameterType.Name == "HitInstance",

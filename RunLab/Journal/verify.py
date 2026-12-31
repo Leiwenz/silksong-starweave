@@ -1,4 +1,4 @@
-"""Validate the static route against both snapshots without opening the game or saves."""
+"""Cross-check route exports. --public uses the CSV witness without local captures."""
 from pathlib import Path
 from collections import Counter
 import csv,io,json,re,subprocess,sys
@@ -7,7 +7,6 @@ def read(n):return json.loads((base/n).read_bytes())
 J=read('journal-route.json')
 D=read('journal-by-room.json')['rooms']
 A=read('../Atlas/rooms.json')
-E=read('../journal-before.json')['entries']
 F=read('fishing-36.json')['route']
 Q=read('joint-stops.json')['stops']
 V=read('paths.json')
@@ -19,6 +18,13 @@ G=read('pool-groups.json')
 M=read('relations.json')
 doc='\n'.join((base/p).read_text('utf-8') for p in ['第三幕猎人日志.md','本篇路线.md'])
 csvrows=list(csv.DictReader(io.StringIO((base/'journal.csv').read_text('utf-8-sig'))))
+captured = '--public' not in sys.argv[1:] and (base.parent/'journal-before.json').is_file()
+if captured:
+    E=read('../journal-before.json')['entries']
+else:
+    # Independent of the JSON table being checked. Do not imply a live replay.
+    E=[dict(name=row['日志键'], label=row['中文名'], have=int(row['已有']), want=int(row['目标']))
+       for row in csvrows]
 assert len(E)==len(J['entries'])==len(csvrows)==98
 assert J['remainingCounts']==sum(e['want']-e['have'] for e in E)==746
 assert J['bossLinkedCounts']==sum(e['want']-e['have'] for e in E if any(e['name'] in a for a in M.values()))==137
@@ -28,6 +34,7 @@ count=0
 for e,entry,row in zip(E,J['entries'],csvrows,strict=True):
     assert all(entry[k]==v for k,v in e.items())
     assert e['label']==row['中文名'] and e['name']==row['日志键']
+    assert (e['have'],e['want'])==(int(row['已有']),int(row['目标']))
     assert e['label'] in doc,e['label']
     assert int(row['尚缺'])==entry['remaining']==e['want']-e['have']>0
     assert entry['method'] and entry['resetHint'] and entry['rooms'][entry['primary']]
@@ -77,5 +84,8 @@ for query,t in [('Bay_04','淤秽蛆'),('劳穆','Bay_Cave_06'),('Bay_Open_Sea',
     result=subprocess.check_output([sys.executable,'-B',str(base/'lookup.py'),query]).decode('utf-8')
     assert t in result and '(-50,10)' not in result,(query,t)
 stats=dict(version='1.1.33502',missing=98,remaining=746,linkedCounts=137,sceneBundles=len(A),journalRooms=len(D),points=count,paths=len(V),transitions=connections,benchCandidates=sum(bool(t['benchCandidate']) for t in D.values()),fishingRooms=len(R),sameRooms=len(set(R)&set(D)),reelbugs=60,stops=len(Q),querySmokeTests=9)
-(base/'validation.json').write_text(json.dumps(stats,ensure_ascii=False,indent=2)+'\n','utf-8')
+if captured:
+    (base/'validation.json').write_text(json.dumps(stats,ensure_ascii=False,indent=2)+'\n','utf-8')
+else:
+    stats["sample"]="synthetic-from-journal.csv"
 print(json.dumps(stats,ensure_ascii=False))

@@ -1,0 +1,564 @@
+[
+  {
+    "kind": "tool",
+    "scene": "Bay_Mansion_Interior",
+    "tip": "领投线器、鱼饵和网"
+  },
+  {
+    "kind": "bench",
+    "scene": "Bay_Mansion_Interior_top",
+    "tip": "在长椅装入红槽并选择普通饵，再核对装备和饵",
+    "lure": 0,
+    "xy": [
+      358.076,
+      67.14
+    ]
+  },
+  {
+    "kind": "fish",
+    "scene": "Bay_Mansion",
+    "tip": "只钓本次缺种，拾取后刷新 fish。水域范围仅供核对落点",
+    "group": "Bay Mansion",
+    "targets": [
+      3,
+      4,
+      7
+    ],
+    "lure": 0,
+    "bounds": [
+      [
+        -2417.0,
+        2835.0,
+        3.6
+      ]
+    ],
+    "observed": false,
+    "cumulative": 3
+  },
+  {
+    "kind": "fish",
+    "scene": "Bay_Island_Twins",
+    "tip": "只钓本次缺种，拾取后刷新 fish。水域范围仅供核对落点",
+    "group": "Bay Twins",
+    "targets": [
+      1,
+      2
+    ],
+    "lure": 0,
+    "bounds": [
+      [
+        -2417.0,
+        2835.0,
+        3.6
+      ]
+    ],
+    "observed": false,
+    "cumulative": 5
+  },
+  {
+    "kind": "fish",
+    "scene": "Bay_Island_Clam",
+    "tip": "只钓本次缺种，拾取后刷新 fish。水域范围仅供核对落点",
+    "group": "Bay Clam",
+    "targets": [
+      5,
+      6,
+      11
+    ],
+    "lure": 0,
+    "bounds": [
+      [
+        -2417.0,
+        2835.0,
+        3.6
+      ]
+    ],
+    "observed": false,
+    "cumulative": 8
+  },
+  {
+    "kind": "fish",
+    "scene": "Bay_Island_Test",
+    "tip": "只钓本次缺种，拾取后刷新 fish。水域范围仅供核对落点",
+    "group": "Bay Reef Mid",
+    "targets": [
+      8,
+      9,
+      10
+    ],
+    "lure": 0,
+    "bounds": [
+      [
+        292.0,
+        597.6,
+        3.6
+      ]
+    ],
+    "observed": false,
+    "cumulative": 11
+  },
+  {
+    "kind": "fish",
+    "scene": "Bay_04",
+    "tip": "只钓本次缺种，拾取后刷新 fish。水域范围仅供核对落点",
+    "group": "Swamp Bilewater Low",
+    "targets": [
+      50,
+      51,
+      52,
+      54
+    ],
+    "lure": 0,
+    "bounds": [
+      [
+        14.7,
+        33.8,
+        3.0
+      ]
+    ],
+    "observed": false,
+    "cumulative": 15
+  },
+  {
+    "kind": "fish",
+    "scene": "Bay_06",
+    "tip": "只钓本次缺种，拾取后刷新 fish。水域范围仅供核对落点",
+    "group": "Swamp Bilewater Pens Outer",
+    "targets": [
+      53
+    ],
+    "lure": 0,
+    "bounds": [
+      [
+        8.2,
+        75.2,
+        5.9
+      ]
+    ],
+    "observed": false,
+    "cumulative": 16
+  },
+  {
+    "kind": "fish",
+    "scene": "Aqueduct_05",
+    "tip": "条件水面，到场先核对 waters 的实际鱼群",
+    "group": "White Lake",
+    "targets": [
+      57,
+      58,
+      59
+    ],
+    "lure": 0,
+    "bounds": [
+      [
+        189.0,
+        328.0,
+        4.1
+      ]
+    ],
+    "observed": false,
+    "cumulative": 19
+  },
+  {
+    "kind": "fish",
+    "scene": "Aqueduct_05",
+    "tip": "只钓本次缺种，拾取后刷新 fish。水域范围仅供核对落点",
+    "group": "Swamp Aqueduct High",
+    "targets": [
+      55,
+      56
+    ],
+    "lure": 0,
+    "bounds": [
+      [
+        12.9,
+        40.3,
+        4.9
+      ]
+    ],
+    "observed": false,
+    "cumulative": 21
+  },
+  {
+    "kind": "fish",
+    "scene": "Bonegrave",
+    "tip": "只钓本次缺种，拾取后刷新 fish。水域范围仅供核对落点",
+    "group": "Bonegrave",
+    "targets": [
+      23,
+      24,
+      25
+    ],
+    "lure": 0,
+    "bounds": [
+      [
+        243.7,
+        277.5,
+        4.0
+      ]
+    ],
+    "observed": false,
+    "cumulative": 24
+  },
+  {
+    "kind": "fish",
+    "scene": "Weave_07",
+    "tip": "只钓本次缺种，拾取后刷新 fish。水域范围仅供核对落点",
+    "group": "Moss Weave Low",
+    "targets": [
+      40
+    ],
+    "lure": 0,
+    "bounds": [
+      [
+        0.8,
+        37.0,
+        100.9
+      ]
+    ],
+    "observed": false,
+    "cumulative": 25
+  },
+  {
+    "kind": "fish",
+    "scene": "Sprintmaster_Cave",
+    "tip": "只钓本次缺种，拾取后刷新 fish。水域范围仅供核对落点",
+    "group": "Sprintmaster Cave",
+    "targets": [
+      32
+    ],
+    "lure": 0,
+    "bounds": [
+      [
+        89.5,
+        181.6,
+        6.3
+      ]
+    ],
+    "observed": false,
+    "cumulative": 26
+  },
+  {
+    "kind": "fish",
+    "scene": "Greymoor_16",
+    "tip": "只钓本次缺种，拾取后刷新 fish。水域范围仅供核对落点",
+    "group": "Greymoor Low",
+    "targets": [
+      33,
+      34,
+      35,
+      49
+    ],
+    "lure": 0,
+    "bounds": [
+      [
+        31.5,
+        89.7,
+        3.9
+      ]
+    ],
+    "observed": false,
+    "cumulative": 30
+  },
+  {
+    "kind": "fish",
+    "scene": "Wisp_02",
+    "tip": "只钓本次缺种，拾取后刷新 fish。水域范围仅供核对落点",
+    "group": "Greymoor Wisp",
+    "targets": [
+      36
+    ],
+    "lure": 0,
+    "bounds": [
+      [
+        88.3,
+        149.5,
+        9.7
+      ]
+    ],
+    "observed": false,
+    "cumulative": 31
+  },
+  {
+    "kind": "fish",
+    "scene": "Shellwood_16",
+    "tip": "只钓本次缺种，拾取后刷新 fish。水域范围仅供核对落点",
+    "group": "Shellwood Low",
+    "targets": [
+      37,
+      38,
+      39
+    ],
+    "lure": 0,
+    "bounds": [
+      [
+        -14.3,
+        52.8,
+        0.8
+      ]
+    ],
+    "observed": false,
+    "cumulative": 34
+  },
+  {
+    "kind": "fish",
+    "scene": "Slab_03",
+    "tip": "只钓本次缺种，拾取后刷新 fish。水域范围仅供核对落点",
+    "group": "Slab",
+    "targets": [
+      45
+    ],
+    "lure": 0,
+    "bounds": [
+      [
+        -5.0,
+        27.6,
+        1.6
+      ]
+    ],
+    "observed": false,
+    "cumulative": 35
+  },
+  {
+    "kind": "fish",
+    "scene": "Peak_05e",
+    "tip": "只钓本次缺种，拾取后刷新 fish。水域范围仅供核对落点",
+    "group": "Peak High",
+    "targets": [
+      46,
+      47,
+      48
+    ],
+    "lure": 0,
+    "bounds": [
+      [
+        63.2,
+        132.8,
+        39.4
+      ]
+    ],
+    "observed": false,
+    "cumulative": 38
+  },
+  {
+    "kind": "fish",
+    "scene": "Arborium_09",
+    "tip": "优先忆廊翠庭展区实景，拾取后核对 60 号是否入网",
+    "group": "Memorium Verdania",
+    "targets": [
+      60
+    ],
+    "lure": 0,
+    "bounds": [
+      [
+        38.3,
+        63.4,
+        77.8
+      ]
+    ],
+    "observed": false,
+    "cumulative": 39
+  },
+  {
+    "kind": "fish",
+    "scene": "Hang_09",
+    "tip": "只钓本次缺种，拾取后刷新 fish。水域范围仅供核对落点",
+    "group": "Citadel Towers High",
+    "targets": [
+      41,
+      42
+    ],
+    "lure": 0,
+    "bounds": [
+      [
+        85.2,
+        95.6,
+        28.6
+      ]
+    ],
+    "observed": false,
+    "cumulative": 41
+  },
+  {
+    "kind": "deposit",
+    "scene": "Bay_Mansion_Interior",
+    "tip": "普通饵阶段收齐 41 种，与斯克拉奇结算后复查逐种 given",
+    "xy": [
+      361.08,
+      42.62
+    ]
+  },
+  {
+    "kind": "claim_lava",
+    "scene": "Bay_Mansion_Interior",
+    "tip": "核对熔岩饵，保留普通饵"
+  },
+  {
+    "kind": "claim_key",
+    "scene": "Bay_Mansion_Interior",
+    "tip": "核对卧房钥匙"
+  },
+  {
+    "kind": "bedroom",
+    "scene": "Bay_Mansion_Interior_top",
+    "tip": "取蓝血饵，暂时保留普通饵"
+  },
+  {
+    "kind": "fish",
+    "scene": "Bay_Cave_10",
+    "tip": "条件水面，到场先核对 waters 的实际鱼群",
+    "group": "Bay Kelp Deep",
+    "targets": [
+      21,
+      22
+    ],
+    "lure": 0,
+    "bounds": [
+      [
+        12.8,
+        63.6,
+        6.6
+      ]
+    ],
+    "observed": false,
+    "cumulative": 43
+  },
+  {
+    "kind": "bench",
+    "scene": "Bay_Cave_07",
+    "tip": "在长椅装入红槽并选择蓝血饵，再核对装备和饵",
+    "lure": 2,
+    "xy": [
+      99.25,
+      40.393
+    ]
+  },
+  {
+    "kind": "fish",
+    "scene": "Bay_Cave_07",
+    "tip": "只钓本次缺种，拾取后刷新 fish。水域范围仅供核对落点",
+    "group": "Bay Kelp Lower",
+    "targets": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "lure": 2,
+    "bounds": [
+      [
+        61.6,
+        112.4,
+        3.1
+      ]
+    ],
+    "observed": false,
+    "cumulative": 49
+  },
+  {
+    "kind": "boss",
+    "scene": "Bay_Cave_10",
+    "tip": "蓝血饵进房，核对首领池后钓起并击败生质迪娅，战后拾取深海珍珠",
+    "lure": 2,
+    "group": "Bay Kelp Deep Boss",
+    "bounds": [
+      [
+        12.8,
+        63.6,
+        6.6
+      ]
+    ],
+    "observed": false
+  },
+  {
+    "kind": "fish",
+    "scene": "Bay_Island",
+    "tip": "只钓本次缺种，拾取后刷新 fish。水域范围仅供核对落点",
+    "group": "Bay Blue Island Right",
+    "targets": [
+      12,
+      13,
+      14
+    ],
+    "lure": 2,
+    "bounds": [
+      [
+        267.9,
+        306.2,
+        3.6
+      ]
+    ],
+    "observed": false,
+    "cumulative": 52
+  },
+  {
+    "kind": "bench",
+    "scene": "Bay_Submersible",
+    "tip": "在长椅装入红槽并选择熔岩饵，再核对装备和饵",
+    "lure": 1,
+    "xy": [
+      23.94,
+      7.55
+    ]
+  },
+  {
+    "kind": "fish",
+    "scene": "Dock_05",
+    "tip": "只钓本次缺种，拾取后刷新 fish。水域范围仅供核对落点",
+    "group": "Lava",
+    "targets": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "lure": 1,
+    "bounds": [
+      [
+        107.3,
+        174.7,
+        3.3
+      ]
+    ],
+    "observed": false,
+    "cumulative": 58
+  },
+  {
+    "kind": "fish",
+    "scene": "Under_13",
+    "tip": "只钓本次缺种，拾取后刷新 fish。水域范围仅供核对落点",
+    "group": "Lava Cauldron",
+    "targets": [
+      43,
+      44
+    ],
+    "lure": 1,
+    "bounds": [
+      [
+        -20.6,
+        114.2,
+        7.0
+      ]
+    ],
+    "observed": false,
+    "cumulative": 60
+  },
+  {
+    "kind": "deposit",
+    "scene": "Bay_Mansion_Interior",
+    "tip": "收齐 60 种，与斯克拉奇结算后复查逐种 given",
+    "xy": [
+      361.08,
+      42.62
+    ]
+  },
+  {
+    "kind": "memento",
+    "scene": "Bay_Mansion_Interior",
+    "tip": "领取捕捞者忆痕"
+  }
+]

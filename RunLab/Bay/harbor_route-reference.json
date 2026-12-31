@@ -1,0 +1,2293 @@
+{
+  "route22": {
+    "goal": 22,
+    "known": 0,
+    "stops": [
+      {
+        "station": "Bay_Mansion",
+        "port": "Bay_Mansion",
+        "scene": "Bay_Mansion",
+        "group": "Bay Mansion",
+        "targets": [
+          3,
+          4,
+          7
+        ],
+        "total": 3,
+        "has_station": true
+      },
+      {
+        "station": "Bay_Island_Twins",
+        "port": "Bay_Island_Twins",
+        "scene": "Bay_Island_Twins",
+        "group": "Bay Twins",
+        "targets": [
+          1,
+          2
+        ],
+        "total": 5,
+        "has_station": true
+      },
+      {
+        "station": "Bay_Island_Clam",
+        "port": "Bay_Island_Clam",
+        "scene": "Bay_Island_Clam",
+        "group": "Bay Clam",
+        "targets": [
+          5,
+          6,
+          11
+        ],
+        "total": 8,
+        "has_station": true
+      },
+      {
+        "station": "Bay_Island_Test",
+        "port": "Bay_Island_Test",
+        "scene": "Bay_Island_Test",
+        "group": "Bay Reef Left",
+        "targets": [
+          8,
+          9,
+          10
+        ],
+        "total": 11,
+        "has_station": true
+      },
+      {
+        "station": "Bay_Cave_01.right",
+        "port": "Bay_Cave_01",
+        "scene": "Bay_Cave_01",
+        "group": "Bay Kelp Upper",
+        "targets": [
+          15,
+          16,
+          17,
+          18
+        ],
+        "total": 15,
+        "has_station": true
+      },
+      {
+        "station": "Bay_04",
+        "port": "Bay_01",
+        "scene": "Bay_04",
+        "group": "Swamp Bilewater Low",
+        "targets": [
+          50,
+          51,
+          52,
+          54
+        ],
+        "total": 19,
+        "has_station": true
+      },
+      {
+        "station": "Bay_05",
+        "port": "Bay_01",
+        "scene": "Bay_05",
+        "group": "White Lake Descent",
+        "targets": [
+          57,
+          58,
+          59
+        ],
+        "total": 22,
+        "has_station": true
+      }
+    ],
+    "projected": 22,
+    "shortfall": 0,
+    "bay_shortfall": 0,
+    "ceilings": {
+      "sea": 11,
+      "decks": 14,
+      "ports": 15,
+      "without_deep": 23,
+      "bay": 25
+    },
+    "ordinary_bay_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      15,
+      16,
+      17,
+      18,
+      21,
+      22,
+      50,
+      51,
+      52,
+      53,
+      54,
+      57,
+      58,
+      59
+    ]
+  },
+  "route36": {
+    "goal": 36,
+    "known": 0,
+    "stops": [
+      {
+        "station": "Bay_Mansion",
+        "port": "Bay_Mansion",
+        "scene": "Bay_Mansion",
+        "group": "Bay Mansion",
+        "targets": [
+          3,
+          4,
+          7
+        ],
+        "total": 3,
+        "has_station": true
+      },
+      {
+        "station": "Bay_Island_Twins",
+        "port": "Bay_Island_Twins",
+        "scene": "Bay_Island_Twins",
+        "group": "Bay Twins",
+        "targets": [
+          1,
+          2
+        ],
+        "total": 5,
+        "has_station": true
+      },
+      {
+        "station": "Bay_Island_Clam",
+        "port": "Bay_Island_Clam",
+        "scene": "Bay_Island_Clam",
+        "group": "Bay Clam",
+        "targets": [
+          5,
+          6,
+          11
+        ],
+        "total": 8,
+        "has_station": true
+      },
+      {
+        "station": "Bay_Island_Test",
+        "port": "Bay_Island_Test",
+        "scene": "Bay_Island_Test",
+        "group": "Bay Reef Left",
+        "targets": [
+          8,
+          9,
+          10
+        ],
+        "total": 11,
+        "has_station": true
+      },
+      {
+        "station": "Bay_Cave_01.right",
+        "port": "Bay_Cave_01",
+        "scene": "Bay_Cave_01",
+        "group": "Bay Kelp Upper",
+        "targets": [
+          15,
+          16,
+          17,
+          18
+        ],
+        "total": 15,
+        "has_station": true
+      },
+      {
+        "station": "Bay_04",
+        "port": "Bay_01",
+        "scene": "Bay_04",
+        "group": "Swamp Bilewater Low",
+        "targets": [
+          50,
+          51,
+          52,
+          54
+        ],
+        "total": 19,
+        "has_station": true
+      },
+      {
+        "station": "Bay_05",
+        "port": "Bay_01",
+        "scene": "Bay_05",
+        "group": "White Lake Descent",
+        "targets": [
+          57,
+          58,
+          59
+        ],
+        "total": 22,
+        "has_station": true
+      },
+      {
+        "station": "Bay_06",
+        "port": "Bay_01",
+        "scene": "Bay_06",
+        "group": "Swamp Bilewater Pens Outer",
+        "targets": [
+          53
+        ],
+        "total": 23,
+        "has_station": true
+      },
+      {
+        "station": "Bay_Cave_10",
+        "port": "Bay_Cave_01",
+        "scene": "Bay_Cave_10",
+        "group": "Bay Kelp Deep",
+        "targets": [
+          21,
+          22
+        ],
+        "total": 25,
+        "has_station": false
+      }
+    ],
+    "projected": 25,
+    "shortfall": 11,
+    "bay_shortfall": 11,
+    "ceilings": {
+      "sea": 11,
+      "decks": 14,
+      "ports": 15,
+      "without_deep": 23,
+      "bay": 25
+    },
+    "ordinary_bay_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      15,
+      16,
+      17,
+      18,
+      21,
+      22,
+      50,
+      51,
+      52,
+      53,
+      54,
+      57,
+      58,
+      59
+    ]
+  },
+  "upper_by_pool_count": [
+    4,
+    8,
+    11,
+    14,
+    17,
+    20,
+    22
+  ],
+  "stations": {
+    "Bay_Mansion": {
+      "scene": "Bay_Mansion",
+      "group": "Bay Mansion",
+      "ordinary": [
+        3,
+        4,
+        7
+      ],
+      "hatch": [
+        304.386,
+        6.74
+      ],
+      "side": -1,
+      "checks": [
+        {
+          "stance": [
+            308.096,
+            10.113
+          ],
+          "support": [
+            307.031,
+            309.161,
+            10.113
+          ],
+          "casts": [
+            {
+              "distance": "mid",
+              "x": 295.54,
+              "y": 3.6
+            },
+            {
+              "distance": "long",
+              "x": 291.21,
+              "y": 3.6
+            }
+          ]
+        },
+        {
+          "stance": [
+            300.676,
+            10.058
+          ],
+          "support": [
+            299.174,
+            306.461,
+            10.058
+          ],
+          "casts": [
+            {
+              "distance": "mid",
+              "x": 288.15,
+              "y": 3.6
+            },
+            {
+              "distance": "short",
+              "x": 293.43,
+              "y": 3.6
+            },
+            {
+              "distance": "long",
+              "x": 283.82,
+              "y": 3.6
+            }
+          ]
+        }
+      ]
+    },
+    "Bay_Island_Twins": {
+      "scene": "Bay_Island_Twins",
+      "group": "Bay Twins",
+      "ordinary": [
+        1,
+        2,
+        3
+      ],
+      "hatch": [
+        137.44,
+        6.74
+      ],
+      "side": -1,
+      "checks": [
+        {
+          "stance": [
+            141.15,
+            10.113
+          ],
+          "support": [
+            140.085,
+            142.215,
+            10.113
+          ],
+          "casts": [
+            {
+              "distance": "mid",
+              "x": 128.6,
+              "y": 3.6
+            },
+            {
+              "distance": "long",
+              "x": 124.26,
+              "y": 3.6
+            }
+          ]
+        },
+        {
+          "stance": [
+            133.73,
+            10.058
+          ],
+          "support": [
+            132.228,
+            139.515,
+            10.058
+          ],
+          "casts": [
+            {
+              "distance": "mid",
+              "x": 121.2,
+              "y": 3.6
+            },
+            {
+              "distance": "short",
+              "x": 126.48,
+              "y": 3.6
+            },
+            {
+              "distance": "long",
+              "x": 116.88,
+              "y": 3.6
+            }
+          ]
+        }
+      ]
+    },
+    "Bay_Island_Clam": {
+      "scene": "Bay_Island_Clam",
+      "group": "Bay Clam",
+      "ordinary": [
+        5,
+        6,
+        11
+      ],
+      "hatch": [
+        283.386,
+        6.74
+      ],
+      "side": -1,
+      "checks": [
+        {
+          "stance": [
+            287.096,
+            10.113
+          ],
+          "support": [
+            286.031,
+            288.161,
+            10.113
+          ],
+          "casts": [
+            {
+              "distance": "mid",
+              "x": 274.54,
+              "y": 3.6
+            },
+            {
+              "distance": "long",
+              "x": 270.21,
+              "y": 3.6
+            }
+          ]
+        },
+        {
+          "stance": [
+            279.676,
+            10.058
+          ],
+          "support": [
+            278.174,
+            285.461,
+            10.058
+          ],
+          "casts": [
+            {
+              "distance": "mid",
+              "x": 267.15,
+              "y": 3.6
+            },
+            {
+              "distance": "short",
+              "x": 272.43,
+              "y": 3.6
+            },
+            {
+              "distance": "long",
+              "x": 262.82,
+              "y": 3.6
+            }
+          ]
+        }
+      ]
+    },
+    "Bay_Island_Test": {
+      "scene": "Bay_Island_Test",
+      "group": "Bay Reef Left",
+      "ordinary": [
+        8,
+        9,
+        10
+      ],
+      "hatch": [
+        244.411,
+        6.74
+      ],
+      "side": -1,
+      "checks": [
+        {
+          "stance": [
+            248.121,
+            10.113
+          ],
+          "support": [
+            247.056,
+            249.186,
+            10.113
+          ],
+          "casts": [
+            {
+              "distance": "mid",
+              "x": 235.57,
+              "y": 3.6
+            },
+            {
+              "distance": "long",
+              "x": 231.24,
+              "y": 3.6
+            }
+          ]
+        },
+        {
+          "stance": [
+            240.701,
+            10.058
+          ],
+          "support": [
+            239.199,
+            246.486,
+            10.058
+          ],
+          "casts": [
+            {
+              "distance": "mid",
+              "x": 228.17,
+              "y": 3.6
+            },
+            {
+              "distance": "short",
+              "x": 233.45,
+              "y": 3.6
+            },
+            {
+              "distance": "long",
+              "x": 223.85,
+              "y": 3.6
+            }
+          ]
+        }
+      ]
+    },
+    "Bay_Island_Tavern": {
+      "scene": "Bay_Island_Tavern",
+      "group": "Bay Tavern",
+      "ordinary": [
+        1,
+        2,
+        6
+      ],
+      "hatch": [
+        241.95,
+        6.74
+      ],
+      "side": -1,
+      "checks": [
+        {
+          "stance": [
+            245.66,
+            10.113
+          ],
+          "support": [
+            244.595,
+            246.725,
+            10.113
+          ],
+          "casts": [
+            {
+              "distance": "mid",
+              "x": 233.11,
+              "y": 3.6
+            },
+            {
+              "distance": "long",
+              "x": 228.77,
+              "y": 3.6
+            }
+          ]
+        },
+        {
+          "stance": [
+            238.24,
+            10.058
+          ],
+          "support": [
+            236.738,
+            244.025,
+            10.058
+          ],
+          "casts": [
+            {
+              "distance": "mid",
+              "x": 225.71,
+              "y": 3.6
+            },
+            {
+              "distance": "short",
+              "x": 230.99,
+              "y": 3.6
+            },
+            {
+              "distance": "long",
+              "x": 221.39,
+              "y": 3.6
+            }
+          ]
+        }
+      ]
+    },
+    "Bay_Fort_01": {
+      "scene": "Bay_Fort_01",
+      "group": "Bay Fort",
+      "ordinary": [
+        2,
+        3,
+        4
+      ],
+      "hatch": [
+        329.082,
+        6.74
+      ],
+      "side": -1,
+      "checks": [
+        {
+          "stance": [
+            332.792,
+            10.113
+          ],
+          "support": [
+            331.727,
+            333.857,
+            10.113
+          ],
+          "casts": [
+            {
+              "distance": "mid",
+              "x": 320.24,
+              "y": 3.6
+            },
+            {
+              "distance": "long",
+              "x": 315.91,
+              "y": 3.6
+            }
+          ]
+        },
+        {
+          "stance": [
+            325.372,
+            10.058
+          ],
+          "support": [
+            323.87,
+            331.157,
+            10.058
+          ],
+          "casts": [
+            {
+              "distance": "mid",
+              "x": 312.85,
+              "y": 3.6
+            },
+            {
+              "distance": "short",
+              "x": 318.12,
+              "y": 3.6
+            },
+            {
+              "distance": "long",
+              "x": 308.52,
+              "y": 3.6
+            }
+          ]
+        }
+      ]
+    },
+    "Bay_Island_Pillars": {
+      "scene": "Bay_Island_Pillars",
+      "group": "Bay Pillars",
+      "ordinary": [
+        1,
+        7,
+        11
+      ],
+      "hatch": [
+        88.09,
+        7.34
+      ],
+      "side": -1,
+      "checks": [
+        {
+          "stance": [
+            91.8,
+            10.713
+          ],
+          "support": [
+            90.735,
+            92.865,
+            10.713
+          ],
+          "casts": [
+            {
+              "distance": "mid",
+              "x": 79.25,
+              "y": 4.2
+            },
+            {
+              "distance": "long",
+              "x": 74.91,
+              "y": 4.2
+            }
+          ]
+        },
+        {
+          "stance": [
+            84.38,
+            10.658
+          ],
+          "support": [
+            82.878,
+            90.165,
+            10.658
+          ],
+          "casts": [
+            {
+              "distance": "mid",
+              "x": 71.85,
+              "y": 4.2
+            },
+            {
+              "distance": "short",
+              "x": 77.13,
+              "y": 4.2
+            },
+            {
+              "distance": "long",
+              "x": 67.53,
+              "y": 4.2
+            }
+          ]
+        }
+      ]
+    },
+    "Bay_01": {
+      "scene": "Bay_01",
+      "group": "Bay Left",
+      "ordinary": [
+        2,
+        3
+      ],
+      "hatch": [
+        44.76,
+        8.24
+      ],
+      "side": -1,
+      "checks": [
+        {
+          "stance": [
+            48.47,
+            11.613
+          ],
+          "support": [
+            47.405,
+            49.535,
+            11.613
+          ],
+          "casts": [
+            {
+              "distance": "mid",
+              "x": 35.92,
+              "y": 5.1
+            }
+          ]
+        },
+        {
+          "stance": [
+            41.05,
+            11.558
+          ],
+          "support": [
+            39.548,
+            46.835,
+            11.558
+          ],
+          "casts": [
+            {
+              "distance": "short",
+              "x": 33.8,
+              "y": 5.1
+            }
+          ]
+        }
+      ]
+    },
+    "Bay_Cave_01": {
+      "scene": "Bay_Cave_01",
+      "group": "Bay Kelp Entrance",
+      "ordinary": [
+        2,
+        15,
+        16,
+        17
+      ],
+      "hatch": [
+        17.005,
+        29.931
+      ],
+      "side": -1,
+      "checks": [
+        {
+          "stance": [
+            20.715,
+            33.304
+          ],
+          "support": null,
+          "casts": []
+        },
+        {
+          "stance": [
+            13.295,
+            33.249
+          ],
+          "support": null,
+          "casts": []
+        }
+      ]
+    },
+    "Bay_01.right": {
+      "scene": "Bay_01",
+      "group": "Bay Town",
+      "ordinary": [
+        2,
+        3,
+        5
+      ],
+      "hatch": [
+        44.76,
+        8.24
+      ],
+      "side": 1,
+      "checks": [
+        {
+          "stance": [
+            62.0,
+            9.613
+          ],
+          "support": [
+            57.086,
+            66.889,
+            9.613
+          ],
+          "casts": [
+            {
+              "distance": "mid",
+              "x": 73.59,
+              "y": 5.1
+            },
+            {
+              "distance": "short",
+              "x": 68.63,
+              "y": 5.1
+            },
+            {
+              "distance": "long",
+              "x": 77.66,
+              "y": 5.1
+            }
+          ]
+        }
+      ]
+    },
+    "Bay_Cave_01.right": {
+      "scene": "Bay_Cave_01",
+      "group": "Bay Kelp Upper",
+      "ordinary": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "hatch": [
+        17.005,
+        29.931
+      ],
+      "side": 1,
+      "checks": [
+        {
+          "stance": [
+            79.0,
+            31.583
+          ],
+          "support": [
+            74.806,
+            82.94,
+            31.583
+          ],
+          "casts": [
+            {
+              "distance": "mid",
+              "x": 91.31,
+              "y": 25.6
+            },
+            {
+              "distance": "short",
+              "x": 86.1,
+              "y": 25.6
+            },
+            {
+              "distance": "long",
+              "x": 95.58,
+              "y": 25.6
+            }
+          ]
+        }
+      ]
+    },
+    "Bay_04": {
+      "scene": "Bay_04",
+      "group": "Swamp Bilewater Low",
+      "ordinary": [
+        50,
+        51,
+        52,
+        54
+      ],
+      "hatch": [
+        44.76,
+        8.24
+      ],
+      "side": -1,
+      "checks": [
+        {
+          "stance": [
+            106.0,
+            12.553
+          ],
+          "support": [
+            98.285,
+            142.715,
+            12.553
+          ],
+          "casts": [
+            {
+              "distance": "mid",
+              "x": 92.18,
+              "y": 3.0
+            }
+          ]
+        }
+      ]
+    },
+    "Bay_05": {
+      "scene": "Bay_05",
+      "group": "White Lake Descent",
+      "ordinary": [
+        57,
+        58,
+        59
+      ],
+      "hatch": [
+        44.76,
+        8.24
+      ],
+      "side": -1,
+      "checks": [
+        {
+          "stance": [
+            74.0,
+            59.553
+          ],
+          "support": [
+            65.285,
+            89.715,
+            59.553
+          ],
+          "casts": [
+            {
+              "distance": "mid",
+              "x": 62.09,
+              "y": 54.4
+            },
+            {
+              "distance": "long",
+              "x": 57.93,
+              "y": 54.4
+            }
+          ]
+        }
+      ]
+    },
+    "Bay_06": {
+      "scene": "Bay_06",
+      "group": "Swamp Bilewater Pens Outer",
+      "ordinary": [
+        51,
+        52,
+        53
+      ],
+      "hatch": [
+        44.76,
+        8.24
+      ],
+      "side": -1,
+      "checks": [
+        {
+          "stance": [
+            57.0,
+            10.893
+          ],
+          "support": [
+            52.875,
+            62.108,
+            10.893
+          ],
+          "casts": [
+            {
+              "distance": "short",
+              "x": 50.21,
+              "y": 5.9
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "legs": [
+    {
+      "scene": "Bay_01",
+      "start": [
+        48.47,
+        11.613
+      ],
+      "end": [
+        62.0,
+        9.613
+      ],
+      "status": "candidate",
+      "segments": [
+        {
+          "action": "walk",
+          "end": [
+            49.415,
+            11.613
+          ]
+        },
+        {
+          "action": "jump",
+          "end": [
+            57.286,
+            9.613
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            62.0,
+            9.613
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "Bay_01",
+      "start": [
+        62.0,
+        9.613
+      ],
+      "end": [
+        48.47,
+        11.613
+      ],
+      "status": "candidate",
+      "segments": [
+        {
+          "action": "walk",
+          "end": [
+            57.206,
+            9.613
+          ]
+        },
+        {
+          "action": "jump",
+          "end": [
+            50.443,
+            11.558
+          ]
+        },
+        {
+          "action": "jump",
+          "end": [
+            48.47,
+            11.613
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "Bay_01",
+      "start": [
+        48.47,
+        11.613
+      ],
+      "end": [
+        23.5,
+        34.553
+      ],
+      "status": "candidate",
+      "segments": [
+        {
+          "action": "walk",
+          "end": [
+            49.415,
+            11.613
+          ]
+        },
+        {
+          "action": "jump",
+          "end": [
+            57.286,
+            9.613
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            66.509,
+            9.613
+          ]
+        },
+        {
+          "action": "double",
+          "end": [
+            74.886,
+            13.573
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            74.35,
+            13.573
+          ]
+        },
+        {
+          "action": "double",
+          "end": [
+            76.65,
+            21.994
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            80.408,
+            21.994
+          ]
+        },
+        {
+          "action": "double",
+          "end": [
+            87.466,
+            30.514
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            86.874,
+            30.514
+          ]
+        },
+        {
+          "action": "jump",
+          "end": [
+            81.365,
+            34.553
+          ]
+        },
+        {
+          "action": "sprint",
+          "end": [
+            26.9,
+            34.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            23.5,
+            34.553
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "Bay_01",
+      "start": [
+        23.5,
+        34.553
+      ],
+      "end": [
+        48.47,
+        11.613
+      ],
+      "status": "candidate",
+      "segments": [
+        {
+          "action": "sprint",
+          "end": [
+            78.935,
+            34.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            82.335,
+            34.553
+          ]
+        },
+        {
+          "action": "jump",
+          "end": [
+            87.466,
+            30.514
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            86.874,
+            30.514
+          ]
+        },
+        {
+          "action": "drop",
+          "end": [
+            81.332,
+            13.573
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            73.916,
+            13.573
+          ]
+        },
+        {
+          "action": "jump",
+          "end": [
+            65.539,
+            9.613
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            57.206,
+            9.613
+          ]
+        },
+        {
+          "action": "jump",
+          "end": [
+            50.443,
+            11.558
+          ]
+        },
+        {
+          "action": "jump",
+          "end": [
+            48.47,
+            11.613
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "Bay_03",
+      "start": [
+        27.5,
+        45.553
+      ],
+      "end": [
+        1.5,
+        82.553
+      ],
+      "status": "candidate",
+      "segments": [
+        {
+          "action": "walk",
+          "end": [
+            19.665,
+            45.553
+          ]
+        },
+        {
+          "action": "double",
+          "end": [
+            14.685,
+            53.311
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            15.655,
+            53.311
+          ]
+        },
+        {
+          "action": "double",
+          "end": [
+            19.555,
+            61.643
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            18.395,
+            61.643
+          ]
+        },
+        {
+          "action": "double",
+          "end": [
+            20.695,
+            69.563
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            19.725,
+            69.563
+          ]
+        },
+        {
+          "action": "double",
+          "end": [
+            14.685,
+            78.241
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            12.537,
+            78.241
+          ]
+        },
+        {
+          "action": "jump",
+          "end": [
+            7.365,
+            82.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            1.5,
+            82.553
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "Bay_03",
+      "start": [
+        1.5,
+        82.553
+      ],
+      "end": [
+        27.5,
+        45.553
+      ],
+      "status": "candidate",
+      "segments": [
+        {
+          "action": "walk",
+          "end": [
+            7.815,
+            82.553
+          ]
+        },
+        {
+          "action": "jump",
+          "end": [
+            12.597,
+            53.311
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            15.655,
+            53.311
+          ]
+        },
+        {
+          "action": "drop",
+          "end": [
+            20.635,
+            45.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            27.5,
+            45.553
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "Bay_04",
+      "start": [
+        308.5,
+        9.553
+      ],
+      "end": [
+        106.0,
+        12.553
+      ],
+      "status": "partial"
+    },
+    {
+      "scene": "Bay_04",
+      "start": [
+        106.0,
+        12.553
+      ],
+      "end": [
+        308.5,
+        9.553
+      ],
+      "status": "partial"
+    },
+    {
+      "scene": "Bay_04",
+      "start": [
+        308.5,
+        9.553
+      ],
+      "end": [
+        186.5,
+        9.553
+      ],
+      "status": "candidate",
+      "segments": [
+        {
+          "action": "sprint",
+          "end": [
+            274.135,
+            9.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            270.735,
+            9.553
+          ]
+        },
+        {
+          "action": "jump",
+          "end": [
+            268.435,
+            11.642
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            246.955,
+            11.642
+          ]
+        },
+        {
+          "action": "dash",
+          "end": [
+            235.075,
+            11.693
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            228.665,
+            11.693
+          ]
+        },
+        {
+          "action": "jump",
+          "end": [
+            226.365,
+            13.553
+          ]
+        },
+        {
+          "action": "sprint",
+          "end": [
+            205.065,
+            13.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            201.665,
+            13.553
+          ]
+        },
+        {
+          "action": "drop",
+          "end": [
+            199.365,
+            11.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            191.665,
+            11.553
+          ]
+        },
+        {
+          "action": "drop",
+          "end": [
+            189.365,
+            9.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            186.5,
+            9.553
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "Bay_04",
+      "start": [
+        186.5,
+        9.553
+      ],
+      "end": [
+        308.5,
+        9.553
+      ],
+      "status": "candidate",
+      "segments": [
+        {
+          "action": "walk",
+          "end": [
+            189.535,
+            9.553
+          ]
+        },
+        {
+          "action": "dash",
+          "end": [
+            202.735,
+            13.553
+          ]
+        },
+        {
+          "action": "sprint",
+          "end": [
+            223.935,
+            13.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            227.335,
+            13.553
+          ]
+        },
+        {
+          "action": "drop",
+          "end": [
+            229.635,
+            11.693
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            235.552,
+            11.693
+          ]
+        },
+        {
+          "action": "dash",
+          "end": [
+            247.432,
+            11.642
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            269.405,
+            11.642
+          ]
+        },
+        {
+          "action": "drop",
+          "end": [
+            271.705,
+            9.553
+          ]
+        },
+        {
+          "action": "sprint",
+          "end": [
+            305.1,
+            9.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            308.5,
+            9.553
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "Bay_01",
+      "start": [
+        48.47,
+        11.613
+      ],
+      "end": [
+        146.0,
+        98.577
+      ],
+      "status": "candidate",
+      "segments": [
+        {
+          "action": "walk",
+          "end": [
+            49.415,
+            11.613
+          ]
+        },
+        {
+          "action": "jump",
+          "end": [
+            57.286,
+            9.613
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            66.509,
+            9.613
+          ]
+        },
+        {
+          "action": "double",
+          "end": [
+            74.886,
+            13.573
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            81.702,
+            13.573
+          ]
+        },
+        {
+          "action": "double",
+          "end": [
+            93.635,
+            10.553
+          ]
+        },
+        {
+          "action": "sprint",
+          "end": [
+            131.935,
+            10.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            135.335,
+            10.553
+          ]
+        },
+        {
+          "action": "drop",
+          "end": [
+            137.635,
+            9.562
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            156.904,
+            9.562
+          ]
+        },
+        {
+          "action": "jump",
+          "end": [
+            161.638,
+            8.234
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            162.247,
+            8.234
+          ]
+        },
+        {
+          "action": "soar",
+          "end": [
+            164.667,
+            77.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            170.3,
+            77.553
+          ]
+        },
+        {
+          "action": "double",
+          "end": [
+            177.254,
+            85.974
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            178.21,
+            85.974
+          ]
+        },
+        {
+          "action": "double-dash",
+          "end": [
+            159.565,
+            90.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            149.895,
+            90.553
+          ]
+        },
+        {
+          "action": "double",
+          "end": [
+            147.595,
+            98.577
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            146.0,
+            98.577
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "Bay_01",
+      "start": [
+        146.0,
+        98.577
+      ],
+      "end": [
+        48.47,
+        11.613
+      ],
+      "status": "partial"
+    },
+    {
+      "scene": "Bay_02",
+      "start": [
+        40.5,
+        5.553
+      ],
+      "end": [
+        0.81,
+        81.553
+      ],
+      "status": "partial"
+    },
+    {
+      "scene": "Bay_02",
+      "start": [
+        0.81,
+        81.553
+      ],
+      "end": [
+        40.5,
+        5.553
+      ],
+      "status": "partial"
+    },
+    {
+      "scene": "Bay_02",
+      "start": [
+        40.5,
+        5.553
+      ],
+      "end": [
+        7.5,
+        81.553
+      ],
+      "status": "candidate",
+      "segments": [
+        {
+          "action": "walk",
+          "end": [
+            50.335,
+            5.553
+          ]
+        },
+        {
+          "action": "jump",
+          "end": [
+            52.635,
+            7.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            55.665,
+            7.553
+          ]
+        },
+        {
+          "action": "soar",
+          "end": [
+            53.765,
+            51.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            47.665,
+            51.553
+          ]
+        },
+        {
+          "action": "double",
+          "end": [
+            38.965,
+            59.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            24.665,
+            59.553
+          ]
+        },
+        {
+          "action": "jump",
+          "end": [
+            22.365,
+            63.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            22.035,
+            63.553
+          ]
+        },
+        {
+          "action": "soar",
+          "end": [
+            17.765,
+            79.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            11.665,
+            79.553
+          ]
+        },
+        {
+          "action": "jump",
+          "end": [
+            9.365,
+            81.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            7.5,
+            81.553
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "Bay_02",
+      "start": [
+        7.5,
+        81.553
+      ],
+      "end": [
+        40.5,
+        5.553
+      ],
+      "status": "candidate",
+      "segments": [
+        {
+          "action": "walk",
+          "end": [
+            10.335,
+            81.553
+          ]
+        },
+        {
+          "action": "drop",
+          "end": [
+            12.635,
+            79.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            18.335,
+            79.553
+          ]
+        },
+        {
+          "action": "drop",
+          "end": [
+            25.635,
+            59.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            39.335,
+            59.553
+          ]
+        },
+        {
+          "action": "jump",
+          "end": [
+            48.635,
+            51.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            47.665,
+            51.553
+          ]
+        },
+        {
+          "action": "drop",
+          "end": [
+            44.42,
+            21.574
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            45.39,
+            21.574
+          ]
+        },
+        {
+          "action": "drop",
+          "end": [
+            47.69,
+            5.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            40.5,
+            5.553
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "Bay_02",
+      "start": [
+        40.5,
+        5.553
+      ],
+      "end": [
+        106.5,
+        127.631
+      ],
+      "status": "candidate",
+      "segments": [
+        {
+          "action": "walk",
+          "end": [
+            46.284,
+            5.553
+          ]
+        },
+        {
+          "action": "double-dash",
+          "end": [
+            65.094,
+            9.583
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            78.334,
+            9.583
+          ]
+        },
+        {
+          "action": "soar",
+          "end": [
+            81.084,
+            64.598
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            99.659,
+            64.598
+          ]
+        },
+        {
+          "action": "soar",
+          "end": [
+            101.559,
+            127.631
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            106.5,
+            127.631
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "Bay_02",
+      "start": [
+        106.5,
+        127.631
+      ],
+      "end": [
+        40.5,
+        5.553
+      ],
+      "status": "candidate",
+      "segments": [
+        {
+          "action": "walk",
+          "end": [
+            100.989,
+            127.631
+          ]
+        },
+        {
+          "action": "jump",
+          "end": [
+            85.757,
+            95.643
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            86.727,
+            95.643
+          ]
+        },
+        {
+          "action": "drop",
+          "end": [
+            89.027,
+            64.598
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            80.514,
+            64.598
+          ]
+        },
+        {
+          "action": "jump",
+          "end": [
+            69.365,
+            46.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            61.665,
+            46.553
+          ]
+        },
+        {
+          "action": "drop",
+          "end": [
+            60.415,
+            26.593
+          ]
+        },
+        {
+          "action": "jump",
+          "end": [
+            49.365,
+            5.553
+          ]
+        },
+        {
+          "action": "walk",
+          "end": [
+            40.5,
+            5.553
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "Bay_02",
+      "start": [
+        40.5,
+        5.553
+      ],
+      "end": null,
+      "status": "unresolved"
+    },
+    {
+      "scene": "Bay_02",
+      "start": null,
+      "end": [
+        40.5,
+        5.553
+      ],
+      "status": "unresolved"
+    },
+    {
+      "scene": "Bay_05",
+      "start": [
+        70.5,
+        5.626
+      ],
+      "end": [
+        74.0,
+        59.553
+      ],
+      "status": "partial"
+    },
+    {
+      "scene": "Bay_05",
+      "start": [
+        74.0,
+        59.553
+      ],
+      "end": [
+        70.5,
+        5.626
+      ],
+      "status": "partial"
+    },
+    {
+      "scene": "Bay_06",
+      "start": [
+        88.5,
+        23.553
+      ],
+      "end": [
+        57.0,
+        10.893
+      ],
+      "status": "partial"
+    },
+    {
+      "scene": "Bay_06",
+      "start": [
+        57.0,
+        10.893
+      ],
+      "end": [
+        88.5,
+        23.553
+      ],
+      "status": "partial"
+    },
+    {
+      "scene": "Bay_Cave_01",
+      "start": [
+        20.715,
+        33.304
+      ],
+      "end": [
+        79.0,
+        31.583
+      ],
+      "status": "unresolved"
+    },
+    {
+      "scene": "Bay_Cave_01",
+      "start": [
+        79.0,
+        31.583
+      ],
+      "end": [
+        20.715,
+        33.304
+      ],
+      "status": "partial"
+    }
+  ]
+}

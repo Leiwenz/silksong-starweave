@@ -15,6 +15,8 @@ HEIGHT = FOOT + HEAD
 HALF = .25
 SKIN = .035
 PAD = HALF + SKIN
+FOOT_SKIN = .006
+STEER_PAD = .18
 HAZARD_PAD = .22
 LEVELS = {'Terrain', 'Soft Terrain', 'Hero Only'}
 NAME = re.compile(r'^[A-Za-z0-9_][A-Za-z0-9_.-]*$')
@@ -102,6 +104,10 @@ class Platform:
     @property
     def y(self):return self.z+FOOT
     def limit(self,x):return min(self.right,max(self.left,x))
+    def inset(self,x,margin=STEER_PAD):
+        """Keep the steering error on this platform, never across a gap."""
+        if self.right-self.left<2*margin-.0001:return None
+        return min(self.right-margin,max(self.left+margin,x))
     def margin(self,x):return min(self.right-x,x-self.left)
     def pose(self,x):return [round(x,3),round(self.y,3)]
     def span(self):return [round(self.left,3),round(self.right,3),round(self.y,3)]
@@ -174,7 +180,9 @@ class Field:
             for l,r in merge(parts):
                 if r-l<2*PAD+.08:continue
                 spans=[(l+PAD,r-PAD)]
-                for a,b,c,d,kind,_ in self.window(l,y+.009,r,y+HEIGHT+SKIN):
+                # Use the same lower bound as the swept hero in arcs.hits.
+                # Otherwise a 0.007–0.009 seam becomes a false walkable floor.
+                for a,b,c,d,kind,_ in self.window(l,y+FOOT_SKIN,r,y+HEIGHT+SKIN):
                     if kind=='oneway':continue
                     spans=cut(spans,a-PAD,c+PAD)
                     if not spans:break
@@ -189,6 +197,17 @@ class Field:
             if dx<=max_dx and abs(y-p.y)<=max_dy:
                 choices.append((math.hypot(dx, p.y-y),p))
         return min(choices,key=lambda pair:pair[0])[1] if choices else None
+
+    def stance(self,x,y):
+        """Confirm support under an observed centre. snap() also serves fuzzy searches."""
+        p=self.snap(x,y,max_dx=.02,max_dy=.35)
+        if not p:return None
+        if not any(l<=x<=r for l,r in self.tops.get(round(p.z,3),())):return None
+        extent=HALF+.009
+        if any(k!='oneway' for _,_,_,_,k,_ in self.window(
+                x-extent,p.z+FOOT_SKIN,x+extent,p.z+HEIGHT+.018)):
+            return None
+        return p
 
     def roof(self,p,x):
         """A static floor and a tested roof are both required. Never infer open-sky ascent."""
@@ -236,15 +255,17 @@ class Field:
                     for slab,level in sliced_path(path,'edge' in lower):
                         out.add(slab,kind,level,name)
             else:
-                out.add(bounds,kind,True,name)
+                # A flattened survey slab can block the hero without offering
+                # a flat top. This flag can only remove a possible support.
+                out.add(bounds,kind,row.get('surface') is not False,name)
         if out.dynamic:out.notes.append('当前地图包含可移动伤害物。其位置按快照冻结，移动后需重新判定。')
         return out.finish()
 
     @classmethod
-    def atlas(cls,name,normal=False):
+    def atlas(cls,name,normal=False,*,catalog=None):
         if not NAME.fullmatch(name):raise ValueError('场景名格式错误')
         root=BASE.parent
-        rooms=read_json(root/'rooms.json')
+        rooms=read_json(root/'rooms.json') if catalog is None else catalog
         key={s.casefold():s for s in rooms}.get(name.casefold())
         if not key:raise ValueError('本地 Atlas 未找到该房间')
         data=read_json(root/'terrain'/(key+'.json'))

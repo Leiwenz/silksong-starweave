@@ -4,6 +4,9 @@
 
 ## 从哪里看
 
+- [堡垒及港战实录](../docs/fort-and-assault.md)与[输入防护](Auto/GUARD.md)区分现场操作和离线回放。[剧情路线](Auto/PIRATES.md)覆盖米戈、磁石、舰队、旗舰与宝岛。
+- [海湾普通饵](Bay/HARBOR_ROUTE.md)、[内陆钓点](Bay/INLAND_ROUTE.md)、[鱼种规划](Bay/FISHROUTE.md)和[日志缺口](Journal/PRIORITY.md)使用观测数据。部分入口依赖本地地形。按键策略只提交有限动作，航图和换装仍须看当前画面。
+
 - [钢魂及限时路线](Routes/README.md)附五钟、迷瘴两条出发线和完成度核对表。
 - [海湾流程](Bay/海湾攻略.md)、[水生虫](Bay/水生虫.md)和[钓线信号](Bay/钓鱼信号.md)列出实际判定、物品、NPC 与钓点。
 - [猎人日志](Journal/第三幕猎人日志.md)从开局缺的 98 项开始，[按房间合并钓物](Journal/猎人与钓点对照.md)。

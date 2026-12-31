@@ -7,20 +7,23 @@ import argparse
 import datetime
 import importlib
 import json
-import math
 from pathlib import Path
 import re
 import sys
 import time
 
 LAB=Path(__file__).resolve().parents[1]
-for folder in [LAB,LAB/"Atlas"/"Pilot",LAB/"Routes"/"Guide",LAB/"Bay",LAB/"Journal",LAB/"Auto"]:
+# Guide owns the campaign module called "guide"; Bay/guide.py builds offline tables.
+for folder in [LAB,LAB/"Atlas"/"Pilot",LAB/"Bay",LAB/"Routes"/"Guide",LAB/"Journal",LAB/"Auto"]:
     sys.path.insert(0,str(folder))
-from controller import ROOT, data, read, play, expand
+from controller import data, read, play, expand, request, session_epoch
+from Auto.guard import StopInput, check_plan
 
 SENSORS={"near","bag","fish","waters","map","switches","room","scan","journal","status"}
-ALLOW={"reef","gamorga","campaign","angler","hunts","fort","mansion","chamber","tavern","mariner","returnship","reach"}
-BADVIEWS=("ClearSave","Delete","SaveProfile","OptionsMenu","OptionsScreen","Remap","QuitTo","QuitGame","ExitTo")
+ALLOW={"reef","gamorga","campaign","angler","hunts","fort","reach",
+       "armada","assault","deepcave","fort01","fort02plan","fort06","fort_return","hunter_bench",
+       "manor","migo","sea_trial","seafarer","ship","treasure","voyage","farm","harbor_route",
+       "inland_route","plasmidia","swimmer","steel_start","steel_chapter"}
 def sensors(request):
     words=list(dict.fromkeys(["room","near","scan"]+request.split()))
     words=[w for w in words if w!="status"]
@@ -31,14 +34,9 @@ def sensors(request):
     return words+["status"]
 
 def in_play(q):
-    scene=q["scene"]
-    v=q["state"]
-    if not scene or scene=="Menu_Title" or scene.startswith(('Pre_Menu','Menu_','End_Game')):
-        return False
-    if any(word in v for word in ('/SaveProfileScreen/','/ClearSaveButton',' dead')):return False
-    if "PAUSED" in v or "/pause" in v:
-        return bool(q.get("autoPaused") and re.search(r'/NewPauseMenuScreen/Container/Controls/(Continue|Options)Button$',v))
-    return " PLAYING " in v
+    try:check_plan(q,q)
+    except StopInput:return False
+    return True
 
 def read_state():
     for _ in range(8):
@@ -46,22 +44,46 @@ def read_state():
         except (OSError,ValueError,TimeoutError):time.sleep(.025)
     raise RuntimeError("state unavailable")
 
-def observe(words,previous):
+def settle(view,q,deadline=None):
+    """Periodic state can still be the last frame before the sensor batch."""
+    until=time.monotonic()+.75
+    if deadline is not None:until=min(until,deadline)
+    while True:
+        now=read_state()
+        if now.get("frame",-1)>=q["frame"]:
+            check_plan(q,now)
+            return
+        if now.get("id")==view["id"]:
+            check_plan(view,now)
+        elif now.get("id")==q["id"]:
+            check_plan(now,q)
+        else:
+            raise StopInput("another request while waiting for observation")
+        if time.monotonic()>=until:raise StopInput("no periodic state for observation")
+        time.sleep(.012)
+
+def observe(words,previous,*,epoch=None,deadline=None):
     view=read_state()
     if not in_play(view):return dict(state=view,last=previous)
-    play(" ".join(words),expect=view["scene"],show=False)
-    q=data("status")
-    s=dict(state=q,last=previous)
-    if q["scene"]!=view["scene"]:raise RuntimeError("room changed mid-observation")
-    for w in words:
-        if w=="scan":
-            for n in ["fsms","shapes"]:s[n]=read(n+".txt")
-        elif w!="status":
-            key="progress" if w.startswith("read=") else w.split("=")[0]
-            s[key]=data(key)
-    if s.get("room",{}).get("scene")!=q["scene"] or s.get("near",{}).get("scene")!=q["scene"]:
-        raise RuntimeError("stale observation")
-    if "map" in s and s["map"].get("room")!=q["scene"]:raise RuntimeError("stale geometry")
+    with request(" ".join(words),expect=view["scene"],epoch=epoch,deadline=deadline) as (reply,stamp):
+        q=data("status",since_ns=stamp)
+        if q.get("id")!=reply.split()[0] or q.get("scene")!=view["scene"]:
+            raise StopInput("observation id or room changed")
+        check_plan(q,q)
+        s=dict(state=q,last=previous)
+        for w in words:
+            if w=="scan":
+                for n in ["fsms","shapes"]:s[n]=read(n+".txt",since_ns=stamp)
+            elif w!="status":
+                key="progress" if w.startswith("read=") else w.split("=")[0]
+                s[key]=data(key,since_ns=stamp)
+        for key in ("room","near","waters","switches"):
+            if key in s and s[key].get("scene")!=q["scene"]:
+                raise StopInput("stale observation "+key)
+        if "map" in s and s["map"].get("room")!=q["scene"]:raise StopInput("stale geometry")
+        if re.search(r"Inventory\|Inventory Control\|(?!Closed(?:\r?$))",s.get("fsms",""),re.M):
+            raise StopInput("inventory in use")
+        settle(view,q,deadline)
     return s
 
 def validate(cmd,scene):
@@ -86,10 +108,21 @@ def preview(q):
     return q["state"].split(" _UIManager")[0][:124]
 
 def run(name,memory,steps=25,seconds=420,record=True):
+    try:
+        return _run(name,memory,steps,seconds,record)
+    except (OSError,RuntimeError,ValueError) as error:
+        return "STOP "+str(error).split(" _UIManager")[0][:160]
+
+def _run(name,memory,steps,seconds,record):
     if name not in ALLOW:raise ValueError("unregistered route")
+    if type(steps) is not int or not 1<=steps<=500 or type(seconds) is not int or not 1<=seconds<=3600:
+        raise ValueError("need bounded route steps and duration")
+    if not isinstance(memory,dict):raise ValueError("expected a route options object")
+    deadline=time.monotonic()+seconds
+    epoch=session_epoch()
     mode=importlib.import_module(name)
     words=sensors(mode.OBSERVE)
-    last=""; started=time.monotonic()
+    last=""
     stamp=datetime.datetime.now().strftime("%Y%m%d-%H%M%S-%f")
     dest=LAB/"proof"/"routes"/(stamp+"-"+name+".jsonl")
     if record:dest.parent.mkdir(exist_ok=True,parents=True)
@@ -99,17 +132,17 @@ def run(name,memory,steps=25,seconds=420,record=True):
             with dest.open("a",encoding="utf8") as f:f.write(msg+"\n")
         print(msg,flush=True)
     for i in range(steps):
-        if time.monotonic()-started>=seconds:break
+        if time.monotonic()>=deadline:break
+        session_epoch(epoch)
         q=read_state()
-        if not q.get("connected") or not (ROOT/"session.on").is_file() or (ROOT/"disconnected.txt").is_file() and (ROOT/"disconnected.txt").stat().st_mtime>(ROOT/"session.on").stat().st_mtime:
-            return "STOP 控制器未连接"
-        if q.get("current") or q.get("remaining"):return "STOP 当前还有未结束的输入"
+        if q.get("connected") is not True:return "STOP 控制器未连接"
+        if q.get("current") or q.get("remaining") or q.get("key"):return "STOP 当前还有未结束的输入"
         if not in_play(q):
-            if "LOADING" in q["state"] or "ENTERING" in q["state"] or "EXITING" in q["state"] or "CUTSCENE" in q["state"]:
-                time.sleep(.36);continue
-            if q['scene'].startswith('End_Game') and name=='campaign':return mode.plan(dict(state=q,last=last),memory)
+            if re.match(r"^\S+ (LOADING|ENTERING|EXITING|CUTSCENE) ",q.get("state","")):
+                time.sleep(min(.36,max(0,deadline-time.monotonic())));continue
+            if q.get("scene","").startswith('End_Game') and name=='campaign':return mode.plan(dict(state=q,last=last),memory)
             return "STOP 主菜单、手动暂停或角色失去控制"
-        s=observe(words,last)
+        s=observe(words,last,epoch=epoch,deadline=deadline)
         if not in_play(s["state"]):return "STOP 观测时场景切换"
         scene=s["state"]["scene"]
         result=mode.plan(s,memory)
@@ -117,20 +150,14 @@ def run(name,memory,steps=25,seconds=420,record=True):
         emit(i=i,state=preview(s["state"]),action=result)
         if result=="DONE" or result.startswith("STOP"):return result
         line=validate(result,scene)
-        now=read_state()
-        if now["scene"]!=scene or not in_play(now):return "STOP 拒绝向不同房间或菜单发键"
-        if not now.get("autoPaused") and not "PAUSED" in now["state"]:
-            if math.dist(tuple(map(float,s["state"]["xy"].split(","))),tuple(map(float,now["xy"].split(","))))>2.5:
-                emit(replan="position changed");continue
-        try:last=play(line,expect=scene,show=False)
-        except RuntimeError as error:
-            last=str(error)
-            if " route stopped " not in last and " safety " not in last:
-                emit(error=last[:100]);return "STOP 游戏控制已中止"
+        try:last=play(line,expect=scene,show=False,observed=s["state"],epoch=epoch,deadline=deadline)
+        except (OSError,RuntimeError,ValueError) as error:
+            emit(error=str(error)[:100])
+            raise
         emit(i=i,observed=last.split(" _UIManager")[0][:145])
-        time.sleep(.20)
+        time.sleep(min(.20,max(0,deadline-time.monotonic())))
         # The game needs to complete its own pause transition before another button.
-        if read_state().get("autoPaused"):time.sleep(.69)
+        if read_state().get("autoPaused"):time.sleep(min(.69,max(0,deadline-time.monotonic())))
     return "STOP 已到本轮步数或用时上限"
 
 if __name__=="__main__":

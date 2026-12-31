@@ -18,10 +18,10 @@ _inserted = _dir not in sys.path
 if _inserted:
     sys.path.insert(0, _dir)
 try:
-    from field import Field, Platform, FOOT, HEIGHT, HALF, PAD, NAME, coords
+    from field import Field, Platform, FOOT, HEIGHT, HALF, PAD, NAME, STEER_PAD, coords
     from arcs import (DT, DX, SPEED, flight, hits, mantle, profile, landing, soar,
                       subplatforms, wall)
-    from pilot import compile_move, number, plan
+    from pilot import compile_move, horizontal, number, plan
 finally:
     if _inserted:
         sys.path.pop(0)
@@ -107,7 +107,7 @@ def observe(snapshot,skills):
         raise Unsafe('房间、地图或附近观测不匹配')
     if not isinstance(geometry.get('rows'),list):raise Unsafe('缺少碰撞地图')
     if state.get('connected') is False:raise Unsafe('控制器已断开')
-    if state.get('remaining',0) or state.get('current'):raise Unsafe('上一段动作尚未结束')
+    if state.get('remaining',0) or state.get('current') or state.get('key'):raise Unsafe('上一段动作尚未结束')
     pos=xy(state.get('xy'))
     vel=xy(state.get('velocity') or (0,0))
     if near.get('here') and math.dist(xy(near['here']),pos)>2.:
@@ -116,9 +116,10 @@ def observe(snapshot,skills):
     flags=str(state.get('flags') or '')
     player=room.get('player') or {}
     enabled=set(room.get('enabledStates') or [])
-    if ('/pause' in text.lower() or state.get('paused')) and not state.get('autoPaused'):raise Unsafe('手动暂停或菜单中')
-    if '/pause' in text and state.get('autoPaused') and '/NewPauseMenuScreen/' in text and not text.rstrip().endswith(('/ContinueButton','/OptionsButton')):
-        raise Unsafe('暂停菜单不是可自动恢复的位置')
+    if '/pause' in text.lower() or state.get('paused') or re.search(r'\bPAUSED\b',text,re.I):
+        if state.get('autoPaused') is not True:raise Unsafe('手动暂停或菜单中')
+        if not text.rstrip().endswith('/NewPauseMenuScreen/Container/Controls/ContinueButton'):
+            raise Unsafe('暂停菜单不是可自动恢复的位置')
     if re.search(r'\b(dead|hazard|trans|loading|exiting_level|entering_level)\b',text,re.I) or 'H' in flags or enabled & {'dead','hazardDeath','hazardRespawning','transitioning'}:
         raise Unsafe('死亡、复位或正在转场')
     if 'S' in flags or ' swim' in text or enabled & {'swimming','inAcid'}:
@@ -209,9 +210,56 @@ def scene_field(obs,foes):
     return Field.snapshot({'room':obs.scene,'rows':rows})
 
 
+def standing(world,obs):
+    """A nearby platform is insufficient if the centre ray sees a hole."""
+    p=world.stance(*obs.pos)
+    if not p:raise Unsafe('当前位置的静态碰撞与站立状态不一致')
+    floor=obs.near.get('floor')
+    if isinstance(floor,list) and len(floor)==33:
+        x,y=xy(obs.near.get('here') or obs.pos)
+        distance=floor[16]
+        if abs(x-obs.pos[0])<=.25 and (distance is None or not math.isfinite(float(distance))
+                or float(distance)<0 or abs(y+.32-float(distance)-p.z)>.50):
+            raise Unsafe('脚下探测没有确认当前台面')
+    return p
+
+
+def blocked_reason(world,here,goal):
+    """Describe a local obstruction without guessing the state of a switch."""
+    target=world.stance(*goal)
+    if not target:
+        near=world.snap(*goal)
+        if near and near.margin(goal[0])<-.02:
+            return '目标横坐标在可站台沿之外'
+        if near and abs(near.y-goal[1])>.35:
+            return '目标高度与站立高度不符'
+        return '目标中心没有已确认的支撑'
+    start=world.stance(*here)
+    if start and abs(start.z-target.z)<.04:
+        x,u=here[0],goal[0]
+        line=[(x,start.z),(u,target.z)]
+        rows=world.window(min(x,u)-PAD,min(start.z,target.z)-.02,
+                          max(x,u)+PAD,max(start.z,target.z)+HEIGHT+.04)
+        first=min(((abs((l if u>x else r)-x),l if u>x else r,k)
+                   for l,b,r,t,k,label in rows if k!='oneway' and hits(line,[(l,b,r,t,k,label)])),
+                  default=None)
+        if first:
+            _,at,kind=first
+            obstacle={'solid':'实体','hazard':'伤害区','gate':'转场区'}[kind]
+            return '水平路径遇到'+obstacle+' x='+number(at)+'，未找到安全绕行'
+    return '当前能力与地形未找到安全通路'
+
+
 def check(x,y,hp,ground=True,left=.32,right=.32,dy=.48):
     values=(x-left,x+right,y-dy,y+dy,hp,1 if ground else 0)
     return 'check='+','.join(number(v) for v in values)
+
+
+def stand_check(p,x,y,hp,tolerance=.32):
+    """Do not let a broad guard accept an adjacent gap or another ledge."""
+    left=max(.015,min(tolerance,x-p.left))
+    right=max(.015,min(tolerance,p.right-x))
+    return check(x,y,hp,True,left,right,.30)
 
 
 def length(words):
@@ -300,14 +348,16 @@ class Decision:
         self.combat=combat
         self.limit=search_limit
         self.x,self.y=obs.pos
-        self.p=world.snap(self.x,self.y,max_dx=.45,max_dy=.65) if obs.grounded else None
+        self.p=standing(world,obs) if obs.grounded else None
         self.retry=meta['stalled']
 
     def issue(self,phase,end,words,*,pre=None,**extra):
         ms=length(words)
         if ms>6000:raise Unsafe('动作超过六秒，当前无可靠分段点')
         if ms<1000:words=words+[f'{1000-ms}:-:control']
-        if pre is None:pre=check(self.x,self.y,self.obs.hp,self.obs.grounded)
+        if pre is None:
+            pre=stand_check(self.p,self.x,self.y,self.obs.hp) if self.p else check(
+                self.x,self.y,self.obs.hp,self.obs.grounded)
         command=' '.join(['here='+self.obs.scene,pre,*words])
         self.m['steps']+=1
         self.m['phase']=phase
@@ -317,7 +367,8 @@ class Decision:
 
     def walk(self,target,*,precision=False,guard=True,tag=None):
         if not self.p:raise Unsafe('未确认站立平台')
-        target=self.p.limit(target)
+        target=self.p.inset(target)
+        if target is None:raise Unsafe('当前平台不足以保留横向制动余量')
         sign=1 if target>=self.x else -1
         side='r' if sign>0 else 'l'
         d=abs(target-self.x)
@@ -325,7 +376,7 @@ class Decision:
         d=min(d,34. if sprint else (30. if self.retry==0 else 7. if self.retry==1 else 3.))
         x=self.x+sign*d
         if sprint and abs(x-target)<3.5:x=target-sign*3.5
-        x=self.p.limit(x)
+        x=self.p.inset(x)
         d=abs(x-self.x)
         if d<.02:raise Unsafe('无法在现有台面继续接近')
         combat_guard=guard and d>=7 and not self.retry
@@ -335,7 +386,7 @@ class Decision:
             if d<.18:aim=side
             cap=max(25,round((d/SPEED+(.15 if d>=.18 else 0))*1000))
         else:
-            aim='~'+number(x)+(',,c' if sprint else '')+(':danger' if combat_guard else '')
+            aim=horizontal(x,sprint)+(':danger' if combat_guard else '')
             cap=round((d/SPEED*1.22+.4)*1000)
         if self.retry>=3 and d>1. and not self.foes:
             # Last retry is a short ordinary hop over a confirmed, clear floor.
@@ -548,6 +599,136 @@ class Decision:
                 if signature not in failed:return move,landing_id,signature
         raise Unsafe('没有其他通过碰撞检查的跳法')
 
+    def reanchor(self,move):
+        """Recompute a sensitive takeoff from the actual pose or just inside the lip."""
+        if move['action'] not in ('jump','double','mantle','drop'):
+            return None
+        dest=self.w.stance(*move['end'])
+        if not dest:return None
+        target=move['start'][0]
+        anchors=[]
+        if abs(self.x-target)<=.4 and self.p.margin(self.x)>=.05:
+            anchors.append(self.x)
+        inward=self.p.inset(target,.23)
+        if inward is not None:anchors.append(inward)
+        # A longer gap can need the last usable strip of the departure ledge.
+        # Keep at least the entire steering margin on both platforms.
+        edge=self.p.right if move['end'][0]>target else self.p.left
+        for margin in (.23,.19):
+            near_edge=self.p.inset(edge,margin)
+            if near_edge is not None:anchors.append(near_edge)
+        variants=[('jump',n) for n in (24,36,14,10,17,7,4,12,18,21)]
+        if 'double' in self.obs.skills:variants.append(('double',18))
+        for x in dict.fromkeys(anchors):
+            for a,b in subplatforms(self.p,dest):
+                if a.margin(x)<0:continue
+                launch=Platform(x,x,a.z)
+                if move['action']=='mantle':
+                    # Check approach uncertainty on the actual ledge, rather
+                    # than translating the old mantle through a wall.
+                    trials=[mantle(self.w,Platform(x+dx,x+dx,a.z),b)
+                            if a.margin(x+dx)>=0 else None for dx in (0.,-.18,.18)]
+                    if all(trials) and trials[0].margin>=STEER_PAD:
+                        new=compile_move(self.w,trials[0],self.p,dest)
+                        new['offsetTolerance']=[.18,.18]
+                        edge=edge_id(new['start'],new['end'])
+                        signature=move_id(new)
+                        if signature not in self.m['failed'].get(edge,()):
+                            return new,edge,signature
+                    continue
+                for kind,hold in variants:
+                    trial=flight(self.w,launch,b,kind,hold)
+                    if not trial or dest.margin(trial.end[0])<STEER_PAD:continue
+                    new=compile_move(self.w,trial,self.p,dest)
+                    if min(new.get('offsetTolerance') or (0,))<.05:continue
+                    edge=edge_id(new['start'],new['end'])
+                    signature=move_id(new)
+                    if signature not in self.m['failed'].get(edge,()):
+                        return new,edge,signature
+        return None
+
+    def through_jump(self,move):
+        """Jump on a checked run-up and keep moving on the far deck before stopping.
+
+        A very long gap can have enough support for a moving footfall while a
+        stationary stop there would overlap the edge. Never stop at first contact.
+        """
+        if move['action']!='jump' or self.retry:return None
+        q=self.w.stance(*move['end'])
+        if not q or self.p.right-self.p.left<1.25:return None
+        sign=1 if q.left>self.p.right else -1
+        edge=sign*(self.p.right if sign>0 else self.p.left)
+        lip=sign*(q.left if sign>0 else q.right)
+        if lip-edge<3.5:return None
+        side='r' if sign>0 else 'l'
+        cmp='>' if sign>0 else '<'
+        for hold in (36,24,17,14,10,7):
+            ys=landing('jump',hold,round(q.z-self.p.z,5))
+            if not ys:continue
+            length_x=(len(ys)-1)*DX
+            low=max(lip+.003-length_x,edge-.50)
+            high=min(edge-.01,low+.185)
+            if high-low<DX+.005:continue
+            # Every possible origin inside the guard must bring the body onto
+            # the destination by the first descending contact, not just its toe.
+            if min(q.margin(sign*(x+length_x)) for x in (low,high))<.001:continue
+            u=sign*max(lip+.85,high+length_x+.55)
+            if q.margin(u)<.50:continue
+            centre=(low+high)/2
+            path=[(sign*(centre+i*DX),self.p.z+dy) for i,dy in enumerate(ys)]
+            path.append((u+sign*.32,q.z))
+            xs=[x for x,z in path]
+            obstacles=list(self.w.window(min(xs)-.5,min(q.z,self.p.z)-.02,
+                                         max(xs)+.5,self.p.z+max(ys)+HEIGHT+.08))
+            if hits(path,obstacles,wide=(high-low)/2):continue
+            stage=sign*(low-.83)
+            if self.p.margin(stage)<STEER_PAD:continue
+            if abs(stage-self.x)>.32:
+                return self.obstacle((stage,self.p.y)) or self.walk(self.floor_boundary(stage))
+            if abs(self.floor_boundary(sign*high)-sign*high)>.04:return None
+            threat=self.obstacle((u,q.y),moving=True)
+            if threat:return threat
+            window=check(sign*centre,self.p.y,self.obs.hp,True,(high-low)/2,(high-low)/2,.25)
+            run=math.ceil((sign*u-low)/SPEED*1000)-hold*20+240
+            words=[f'320:{side}:x{cmp}{number(sign*low)}',window,
+                   f'{hold*20}:{side}j',f'{run}:{side}:x{cmp}{number(u)}',
+                   '660:-:control',check(u,q.y,self.obs.hp,True,.36,.36,.28)]
+            return self.issue('jump',q.pose(u),words,edge=edge_id(move['start'],move['end']),
+                              variant=' '.join(words),support=q.span(),takeoff=self.p.pose(sign*centre))
+        return None
+
+    def cross_to_interior(self,move):
+        """When even a running jump is too tight, try a deep landing with a learned dash."""
+        if self.retry or 'dash' not in self.obs.skills or move['action'] not in ('jump','drop'):
+            return None
+        deck=self.w.stance(*move['end'])
+        if not deck or deck.right-deck.left<2.2:return None
+        sign=1 if move['end'][0]>move['start'][0] else -1
+        x=deck.inset(self.x+sign*16.4,1.0)
+        if x is None or (x-self.x)*sign<12.0:return None
+        # Import lazily: motion also reuses navigator's pure observation parser.
+        if __package__:
+            from . import motion
+        else:
+            extra_path=_dir not in sys.path
+            if extra_path:sys.path.insert(0,_dir)
+            try:
+                import motion
+            finally:
+                if extra_path:sys.path.pop(0)
+        try:
+            trial=motion.Planner(self.obs,(x,deck.y),False,0).solve('platform')
+        except Unsafe:
+            return None
+        if not trial or trial.get('action') not in ('dash','double-dash'):return None
+        if trial.get('support')!=deck.span():return None
+        response=self.obstacle(trial['end'],moving=True)
+        if response:return response
+        words=trial['keys'].split()
+        return self.issue(trial['action'],trial['end'],words[2:],pre=words[1],
+                          edge=edge_id(move['start'],move['end']),variant=' '.join(words[2:]),
+                          support=deck.span(),takeoff=self.p.pose(trial['takeoff']))
+
     def move_words(self,move):
         words=move['keys'].split()[1:]
         if move['action']!='soar':return words
@@ -575,7 +756,7 @@ class Decision:
                 return self.walk(self.goal[0],precision=True)
         route=plan(self.w,self.obs.pos,self.goal,self.obs.skills,self.silk,limit=self.limit)
         segments=route['segments']
-        if not segments:raise Unsafe('当前能力与地形未找到安全通路')
+        if not segments:raise Unsafe(blocked_reason(self.w,self.obs.pos,self.goal))
         first=segments[0]
         paths=[m for m in segments if m['action'] not in ('walk','sprint')]
         if not paths:
@@ -588,6 +769,16 @@ class Decision:
         original=paths[0]
         move,key,signature=self.choose_variant(original)
         takeoff=move['start']
+        if not self.retry and (self.p.margin(takeoff[0])<STEER_PAD or
+                               .04<abs(takeoff[0]-self.x)<.36 or move.get('margin',1.)<STEER_PAD):
+            adjusted=self.reanchor(move)
+            if adjusted:
+                move,key,signature=adjusted
+                takeoff=move['start']
+        if move.get('margin',1.)<STEER_PAD-.001:
+            running=self.through_jump(move) or self.cross_to_interior(move)
+            if running:return running
+            raise Unsafe('落点未留足台沿制动余量')
         dx=takeoff[0]-self.x
         if abs(takeoff[1]-self.y)>.33:raise Unsafe('需先确认起跳台面')
         limits=move.get('offsetTolerance')
@@ -611,7 +802,7 @@ class Decision:
             approach=[f'{math.ceil(abs(dx)/SPEED*1250)+330}:~{number(takeoff[0])}',permitted]
             if length(approach+words)>6000:return self.walk(takeoff[0])
             words=approach+words
-            pre=check(self.x,self.y,self.obs.hp)
+            pre=stand_check(self.p,self.x,self.y,self.obs.hp)
         return self.issue(move['action'],move['end'],words,pre=pre,
                           edge=key,variant=signature,support=move.get('support'),takeoff=takeoff)
 
@@ -637,15 +828,19 @@ def navigate(s,memory,x,y,*,skills=None,tolerance=1.0,min_hp=3,max_retries=4,
         if expected_scene is not None and obs.scene!=expected_scene:raise Unsafe('目标场景不匹配')
         meta=frame_memory(memory,obs,goal,tolerance)
         if obs.hp<min_hp:raise Unsafe('生命值低于导航下限')
+        foes=threats(obs)
+        world=scene_field(obs,foes)
         if obs.grounded and not obs.locked and math.dist(obs.pos,goal)<=tolerance:
+            src=standing(world,obs)
+            dest=world.stance(*goal)
+            if not dest or abs(src.z-dest.z)>.009 or max(src.left,dest.left)>=min(src.right,dest.right):
+                raise Unsafe('目标未在同一已确认站台')
             meta.update(pending=None,phase='done',reason='')
             return 'DONE'
         if meta.get('phase')=='stop':return 'STOP '+meta['reason']
         if meta['steps']>=amount(max_steps):raise Unsafe('达到本段导航步数上限')
-        foes=threats(obs)
         predict_progress(meta,obs,foes,max_retries)
         if meta['damage']>=max(2,obs.hp//2):raise Unsafe('本段累计损伤过高')
-        world=scene_field(obs,foes)
         silk=max(0,obs.silk-amount(silk_reserve))
         actor=Decision(obs,meta,world,foes,goal,tolerance,min_hp,min(3,silk),combat,amount(search_limit))
         return actor.act()

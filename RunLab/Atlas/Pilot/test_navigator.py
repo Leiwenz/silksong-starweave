@@ -56,7 +56,11 @@ def assert_plan(test,cmd,scene):
             pieces=token.split(':')
             test.assertIn(len(pieces),(2,3))
             test.assertTrue(0<int(pieces[0])<=6000)
-            test.assertRegex(pieces[1],r'^(?:[rlujca-]+|~[-.\d]+(?:,,c)?|@[-.\d]+,[-.\d]+,v|%[-.\d]+)$')
+            test.assertRegex(pieces[1],r'^(?:[rlujca-]+|~[-.\d]+(?:,0,c)?|@[-.\d]+,[-.\d]+,v|%[-.\d]+)$')
+            if pieces[1].startswith(('~','@')):
+                fields=pieces[1][1:].split(',')
+                for item in fields[:2]:
+                    test.assertRegex(item,r'^-?\d+(?:\.\d+)?$')
             if len(pieces)==3:test.assertRegex(pieces[2],r'^(?:land|control|danger|lock|wall|[xy][<>][-.\d]+)$')
 
 
@@ -119,8 +123,19 @@ class Decisions(unittest.TestCase):
         cmd=navigate(s,{},*b)
         assert_plan(self,cmd,doc['room'])
         self.assertNotIn(':p',cmd)
+        s['state']['state']=s['state']['state'].replace('ContinueButton','OptionsButton')
+        self.assertTrue(navigate(s,{},*b).startswith('STOP'))
+        s['state']['state']=s['state']['state'].replace('OptionsButton','ContinueButton')
         s['state']['state']=s['state']['state'].replace('ContinueButton','QuitButton')
         self.assertTrue(navigate(s,{},*b).startswith('STOP'))
+
+    def test_not_idle_or_unconfirmed_pause(self):
+        doc,a,b=demo('flat')
+        for changes in (dict(key='p'),dict(key='r'),dict(state='PAUSED hp8/10'),
+                        dict(autoPaused=True,state='PAUSED/pause hp8/10')):
+            s=snapshot(doc,a)
+            s['state'].update(changes)
+            self.assertTrue(navigate(s,{},*b).startswith('STOP'))
 
     def test_stale_and_replan(self):
         doc,a,b=demo('steps')
@@ -151,8 +166,8 @@ class Decisions(unittest.TestCase):
         doc,a,b=demo('flat')
         mem={}
         commands=[navigate(snapshot(doc,a,i,skills=ALL),mem,*b,max_retries=4) for i in range(6)]
-        self.assertIn(',,c',commands[0])
-        self.assertNotIn(',,c',commands[1])
+        self.assertIn(',0,c',commands[0])
+        self.assertNotIn(',0,c',commands[1])
         self.assertGreaterEqual(len(set(commands[:4])),3)
         self.assertTrue(commands[4].startswith('STOP'))
         self.assertEqual(commands[5],commands[4])
@@ -230,7 +245,7 @@ class Decisions(unittest.TestCase):
         cmd=navigate(s,mem,*b)
         assert_plan(self,cmd,doc['room'])
         self.assertLess(mem['pilot_nav']['pending']['end'][0],13)
-        self.assertNotIn(',,c',cmd)
+        self.assertNotIn(',0,c',cmd)
 
     def test_guarded_join(self):
         doc,a,b=demo('low')

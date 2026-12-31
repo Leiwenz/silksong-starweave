@@ -79,9 +79,12 @@ class Boundaries(unittest.TestCase):
 
     def test_grammar(self):
         for line in ('here=Demo 45001:j','here=Demo 10:lr','here=Demo 120:r:foo',
-                     'here=Demo 100:~_','here=Other 50:j','here=Demo 10:p','here=Demo menu'):
+                     'here=Demo 100:~_','here=Other 50:j','here=Demo 10:p','here=Demo menu',
+                     'here=Demo 3000:~23,,c:danger','here=Demo 3000:~23,',
+                     'here=Demo 3000:~23,0,','here=Demo 3000:~23,NaN,c'):
             with self.assertRaises(ValueError):check_line(line,'Demo')
         self.assertEqual(check_line('here=Demo 250:rj 60:r 320:rc 700:~34.2:land','Demo'),1330)
+        self.assertEqual(check_line('here=Demo 3000:~-23.5,0,c:danger','Demo'),3000)
 
 
 class Routes(unittest.TestCase):
@@ -115,7 +118,7 @@ class Routes(unittest.TestCase):
     def test_flat(self):
         r=run_demo('flat',['dash'])
         self.assertEqual(actions(r),['sprint','walk'])
-        self.assertIn(',,c:danger',r['segments'][0]['keys'])
+        self.assertIn(',0,c:danger',r['segments'][0]['keys'])
         self.assertIn('~101 ',r['segments'][1]['keys'])
         self.assertNotIn('sprint',actions(run_demo('flat')))
 

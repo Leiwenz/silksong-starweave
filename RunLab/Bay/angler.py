@@ -84,7 +84,13 @@ _ROOM = re.compile(r"[A-Za-z0-9_.-]{1,96}")
 _POINT = r"(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)"
 _POS = re.compile("^" + _POINT + " ")
 _SHAPE = re.compile(r"^.*?\s" + _POINT + r"\s+" + _POINT + r"\s+(.+)$")
-_SIGNAL = re.compile(r"(?:^|\s)([a-z][a-z-]+)\s+(?:(Reelbug [^,]+?)\s+)?" + _POINT + r"(?:\s|$)")
+_SIGNAL = re.compile(r"^(?:p[0-9a-f]+\s+)?([a-z][a-z-]+)\s+(?:([^,\r\n]+?)\s+)?" + _POINT + r"(?:\s|$)")
+_PICKUP = frozenset(("pickup-left", "pickup-right", "pickup-near", "pickup-lost",
+                     "pickup-event", "pickup-check", "pickup-unavailable", "landed-check"))
+_MISSES = frozenset(("depleted", "cast-ended", "line-ended", "pull-failed", "bad-landing",
+                     "timeout", "wait-expired"))
+_BOSS_POOL = "Bay Kelp Deep Boss"
+_BOSS_ROOM = "Bay_Cave_10"
 _DANGER = re.compile(r"\b(?:dead|hazard|trans|swim)\b")
 _BITE = re.compile(r"\|Tool Attacks\|(?:Caster (?:Hook|Attack|Fishing|Nibble)|Wait For Lure Landed)\s*$", re.M)
 _RANGES = (("mid", 14.5, 16.0), ("short", 9.0, 12.0), ("long", 19.0, 17.5))
@@ -142,7 +148,7 @@ def _actor(s, opt):
         raise _Stop("房间名无效")
     if st.get("remaining", 0) or st.get("current"):
         raise _Stop("上一段按键尚未结束")
-    if st.get("connected") is False:
+    if st.get("connected") is not True:
         raise _Stop("控制器已断开")
     for key, tag in (("map", "room"), ("room", "scene"), ("near", "scene"), ("waters", "scene")):
         other = (s.get(key) or {}).get(tag)
@@ -152,11 +158,16 @@ def _actor(s, opt):
     if "PAUSED" in label or "/pause" in label:
         if not paused or not re.search(r"/NewPauseMenuScreen/Container/Controls/(?:Continue|Options)Button$", label):
             raise _Stop("手动暂停中或暂停菜单位置不符")
-    elif re.search(r"\b(?:LOADING|ENTERING|EXITING|CUTSCENE|MENU)\b", label) or room.startswith(("Menu_", "Pre_Menu", "End_Game")):
+    elif " PLAYING " not in label or room.startswith(("Menu_", "Pre_Menu", "End_Game")):
         raise _Stop("当前不在可操作的游戏场景")
+    if not label.startswith(room + " ") or re.search(r"/(?:SaveProfile|ClearSave|Delete|OptionsScreen|OptionsMenu|Remap|Quit|ExitTo)",label):
+        raise _Stop("角色状态与房间不符或已进入菜单")
     x, y = _point(st["xy"])
     near = s.get("near") or {}
-    if near.get("here") and math.dist((x, y), _point(near["here"])) > 1.0:
+    if (not near.get("here") or not isinstance(near.get("samples"),list)
+            or type(near.get("prompt")) is not bool):
+        raise _Stop("近场状态不完整，请刷新 near")
+    if math.dist((x, y), _point(near["here"])) > 1.0:
         raise _Stop("近场位置与当前坐标不一致")
     hp = re.search(r"\bhp(\d+)", label)
     silk = re.search(r"\bsilk(\d+)", label)
@@ -173,7 +184,9 @@ def _actor(s, opt):
     grounded = "G" in flags or bool(re.search(r"\bg[<>]", label)) or st.get("onGround") is True
     if not grounded:
         raise _Stop("角色不在稳定地面上")
-    ready = (paused or " lock" not in label) and not any(f in flags for f in "AJDBV")
+    vx,vy = _point(st.get("velocity") or "0,0")
+    ready = ((paused or " ok " in label) and not any(f in flags for f in "AJDBVR")
+             and abs(vx) < .8 and abs(vy) < .8)
     return _Actor(room, x, y, side, health, thread, ready, near, tuple((s.get("waters") or {}).get("pools") or ()))
 
 
@@ -183,17 +196,19 @@ def _inventory(s):
     if not isinstance(rows, list) or not rows:
         raise _Stop("缺少水生虫明细，请刷新 fish")
     counts = {}
-    known = set()
+    given = set()
     for row in rows:
-        k, n = row["name"], int(row["bag"])
-        if k in counts or n < 0:
-            raise _Stop("水生虫明细存在重复或负数")
+        k, n = row["name"], row["bag"]
+        if (not isinstance(k, str) or not k or k in counts or type(n) is not int or n < 0
+                or type(row.get("given")) is not bool):
+            raise _Stop("水生虫明细存在重复或无效记录")
         counts[k] = n
-        if n or row.get("given"):
-            known.add(k)
+        if row["given"]:
+            given.add(k)
+    known = given | {k for k,n in counts.items() if n}
     if isinstance(doc, dict) and "count" in doc and int(doc["count"]) != len(known):
         raise _Stop("鱼网与图鉴计数不一致，请刷新 fish")
-    return counts, known
+    return counts, known, given
 
 
 def _at_risk(a, x):
@@ -278,44 +293,63 @@ def _pool_id(row):
     return f"{row.get('Group','')}@{float(row['Left']):.1f},{float(row['Right']):.1f},{float(row['Y']):.1f}"
 
 
-def _pools(s, m, known, target):
+def _pools(s, m, counts, known, target):
     """Use actual fish records and water groups, not the result of any random draw."""
     waters = s["waters"]
-    prog = s.get("progress") or {}
+    prog = {k.casefold():v for k,v in (s.get("progress") or {}).items()}
     query = int(waters.get("lure", -1))
-    lure = prog.get("LinecasterToolState", m.get("lure"))
+    lure = prog.get("linecastertoolstate")
     if lure is None:
-        if query >= 0:
-            lure = query
-        elif not prog.get("hasLavaLure") and not prog.get("HasLocketLure"):
+        if prog.get("haslavalure") is False and prog.get("haslocketlure") is False:
             lure = 0
         else:
             raise _Stop("需要当前装备的鱼饵 LinecasterToolState")
-    lure = int(lure)
-    if lure not in (0, 1, 2) or query not in (-1, lure):
+    if type(lure) is not int or lure not in (0, 1, 2) or query not in (-1, lure):
         raise _Stop("水域筛选与已装备鱼饵不一致，请刷新完整 waters")
     if not isinstance(waters.get("pools"), list):
         raise _Stop("缺少实时水域列表")
     if not waters["pools"]:
         raise _Stop("未发现可用水域，请换房间或刷新完整 waters")
+    room = s["state"]["scene"]
+    if any(p.get("Scene") != room for p in waters["pools"]):
+        raise _Stop("鱼池来自不同房间，请重新观察")
+    boss = [p for p in waters["pools"] if p.get("Group") == _BOSS_POOL]
+    if m.get("boss") == "plasmidia":
+        if room != _BOSS_ROOM or lure != 2 or prog.get("haslocketlure") is False:
+            raise _Stop("钓生质迪娅需要在进 Bay_Cave_10 前装备蓝血饵")
+        if len(boss) != 1 or len(waters["pools"]) != 1 or boss[0].get("Fallback") or boss[0].get("Lava"):
+            raise _Stop("无法确认唯一激活的生质迪娅首领水池")
+        raw = boss[0]
+        left, right, y = (_number(raw[k]) for k in ("Left","Right","Y"))
+        if left >= right:
+            raise _Stop("首领水域左右边界无效")
+        # The boss is excluded from the collection. Its named pool is the signal.
+        return [(_pool_id(raw), left, right, y, set())]
+    if boss:
+        raise _Stop("首领水池已激活，需换普通饵重进或处理首领战")
     unlocked = {0}
-    if prog.get("hasLavaLure") or lure == 1:
+    if prog.get("haslavalure") or lure == 1:
         unlocked.add(1)
-    if prog.get("HasLocketLure") or lure == 2:
+    if prog.get("haslocketlure") or lure == 2:
         unlocked.add(2)
     pools, local, need_bait, locked = [], set(), set(), set()
     fallback = False
     ignored = set()
     for raw in waters["pools"]:
-        if raw.get("Group") == "Bay Kelp Deep Boss":
-            raise _Stop("首领水池已激活，需换普通饵重进或处理首领战")
         if raw.get("Fallback"):
             fallback = True
             continue
         left, right, y = map(_number, (raw["Left"], raw["Right"], raw["Y"]))
         if right <= left:
             raise _Stop("水域左右边界无效")
-        species = set(raw.get("Species") or raw.get("Needed") or []) - known
+        if not isinstance(raw.get("Species"), list):
+            raise _Stop("鱼群候选缺失，请刷新 waters")
+        candidates = set(raw["Species"])
+        if candidates - counts.keys():
+            raise _Stop("鱼群物种与 fish 明细不一致")
+        species = candidates - known
+        if "Needed" in raw and set(raw["Needed"]) != species:
+            raise _Stop("鱼群缺种与 fish 明细不一致，请重新观察")
         if target:
             species &= target
         local.update(species)
@@ -332,7 +366,7 @@ def _pools(s, m, known, target):
         if available:
             pools.append((_pool_id(raw), left, right, y, available))
     m["angler"]["skipped_locked"] = sorted(ignored)
-    if not pools and (need_bait or (locked and not m.get("ignore_locked", True))):
+    if not pools and (need_bait or (locked and (target or not m.get("ignore_locked", True)))):
         bait = {0:"普通饵", 1:"熔岩饵", 2:"蓝血饵"}
         names = "、".join(bait[i] for i in sorted(need_bait or locked))
         raise _Stop(("请在长椅换用" if need_bait else "需要先获得") + names)
@@ -353,15 +387,41 @@ def _arc(x, y, side, water, vx, vy, world):
     if height < .55 or height > 12.5:
         return None
     t = (vy + math.sqrt(vy * vy + 120 * height)) / 60
-    landing = x + side * (.90 + vx * t)
+    origin = x + side * .90
+    landing = origin + side * vx * t
     if world:
-        for i in range(1, 21):
-            u = i * t / 20
-            ax, ay = x + side * (.90 + vx*u), y + vy*u - 30*u*u
-            for row in world.window(ax-.13, ay-.13, ax+.13, ay+.13):
-                if row[4] in ("solid", "gate"):
-                    return None
+        # Check each slab over the whole time interval spent crossing it. A narrow
+        # pillar can otherwise fall between two samples on a long throw.
+        pad = .13
+        peak = vy/60
+        def altitude(u):
+            return y + vy*u - 30*u*u
+        for l,b,r,h,kind,_ in world.window(min(x, landing)-pad, water-pad,
+                                           max(x, landing)+pad, altitude(peak)+pad):
+            if kind not in ("solid", "gate", "hazard"):
+                continue
+            start,end = sorted(((l-pad-origin)/(side*vx), (r+pad-origin)/(side*vx)))
+            if start <= 0 and end >= -.90/vx and b-pad <= y <= h+pad:
+                return None
+            start,end = max(0., start), min(t, end)
+            if start > end:
+                continue
+            lo = min(altitude(start),altitude(end))
+            hi = altitude(max(start,min(peak,end)))
+            if lo <= h+pad and hi >= b-pad:
+                return None
     return landing
+
+
+def _crosses_other_water(a, x, y, side, water, vx, vy):
+    for other in a.waters:
+        surface = _number(other["Y"])
+        if surface <= water+.1:
+            continue
+        crossing = _arc(x,y,side,surface,vx,vy,None)
+        if crossing is not None and _number(other["Left"])-.13 <= crossing <= _number(other["Right"])+.13:
+            return True
+    return False
 
 
 def _casts(a, pools, world, run, x, y):
@@ -373,6 +433,8 @@ def _casts(a, pools, world, run, x, y):
             for order, (dist, vx, vy) in enumerate(_RANGES):
                 splash = _arc(x, y, side, water, vx, vy, world)
                 if splash is None or not left + .22 < splash < right - .22:
+                    continue
+                if _crosses_other_water(a,x,y,side,water,vx,vy):
                     continue
                 key = f"{pid}/{round(x/3)}/{round(y/2)}/{side}/{dist}"
                 cost = 13 * run["used"].get(key, 0) + 18 * run["failed"].get(key, 0)
@@ -470,34 +532,48 @@ def _drop_positions(s, a):
 
 def _pickup(s, a, run, world, opt):
     d = run["pending"]
-    target = d.get("drop", [a.x,a.y])
+    d["tries"] = d.get("tries", 0) + 1
+    if d["tries"] > 8:
+        raise _Stop("拾取仍未核实，请复查本次落点")
+    if "drop" not in d:
+        # A delayed inventory update has no position. Never adopt another catch.
+        return "240:-" if d["tries"] <= 3 else None
+    target = d["drop"]
     seen = _drop_positions(s, a)
     if seen:
         tx, ty = min(seen, key=lambda p: math.dist(p, target))
+        if any(math.dist(p,(tx,ty)) > 1.25 for p in seen) or math.dist(target, (tx,ty)) > 2.0:
+            raise _Stop("无法将岸上对象与本竿钓物对应")
         d["drop"] = [tx, ty]
     else:
         tx, ty = target
     dx, dy = tx-a.x, ty-a.y
-    d["tries"] = d.get("tries", 0) + 1
-    if d["tries"] > 8:
-        raise _Stop("拾取仍未核实，请复查本次落点")
     if not a.ready:
         return "220:-"
     if seen and a.near.get("prompt") and abs(dx) <= 1.8 and abs(dy) <= 2.15:
         # A general nearby prompt alone can belong to a bench, boat or another NPC.
+        located = False
         for line in (s.get("shapes") or "").splitlines():
-            if "Reelbug" in line or not re.search(r"(?i)bench|boatbug shop|npc|interact|inspect region", line):
-                continue
             shape = _SHAPE.match(line)
-            if shape:
-                l,b,r,t = map(_number,shape.groups()[:4])
-                if l-.3 < a.x < r+.3 and b-.6 < a.y < t+1.6:
-                    raise _Stop("钓物附近有其他交互，无法确认拾取提示")
+            if not shape:
+                continue
+            l,b,r,t = map(_number,shape.groups()[:4])
+            if not (l-.3 < a.x < r+.3 and b-.6 < a.y < t+1.6):
+                continue
+            if "Reelbug Pickup" in line:
+                located = True
+            elif "Reelbug" not in line and (line.startswith("Hero Detector* ") or
+                    re.search(r"(?i)bench|boatbug shop|npc|interact|inspect region", line)):
+                raise _Stop("钓物附近有其他交互，无法确认拾取提示")
+        if not located:
+            if d["tries"] < 3:
+                return "240:-"
+            raise _Stop("缺少与本竿相符的拾取区域，未按交互键")
         if d.get("picks",0) >= 2:
             raise _Stop("拾取两次后网中数量仍未变化")
         d["picks"] = d.get("picks", 0) + 1
         return _bounds(a, opt) + "100:- 65:u 520:-"
-    if not seen and (d.get("picks") or d.get("moved") or "drop" not in d):
+    if not seen and (d.get("picks") or d.get("moved")):
         if d["tries"] <= 3:
             return "240:-"
         return None
@@ -505,6 +581,8 @@ def _pickup(s, a, run, world, opt):
         step = _step(a, 1 if dx > 0 else -1, abs(dx)-.25, world)
         if not step:
             raise _Stop("钓物方向有落差、积水或危险，停止追赶")
+        if not seen:
+            return "240:-" if d["tries"] <= 3 else None
         d["moved"] = True
         return _bounds(a, opt) + step
     if not seen and d["tries"] >= 3:
@@ -514,22 +592,46 @@ def _pickup(s, a, run, world, opt):
 
 def _report(last):
     # e.g. <id> pickup-left Reelbug Blue Jelly -2.30,0.16 Bay_01 PLAYING ...
-    for match in _SIGNAL.finditer(last):
+    match = _SIGNAL.match(last.strip())
+    if match:
         reason, name, dx, dy = match.groups()
-        if reason.islower():
-            return reason, name or "", _number(dx), _number(dy)
+        return reason, (name or "").strip(), _number(dx), _number(dy)
     return "", "", 0, 0
 
 
-def _settle(s, a, counts, known, run, world, opt):
+def _net_change(d, counts, given):
+    """Only a single matching net increment can confirm the terminal catch signal."""
+    if set(d["roster"]) != counts.keys() or given != set(d["given"]):
+        raise _Stop("本竿前后鱼网明细或交付记录发生变化，需重新核对")
+    changes = {k:n-d["counts"].get(k,0) for k,n in counts.items() if n != d["counts"].get(k,0)}
+    if not changes:
+        return None
+    if (len(changes) != 1 or 1 not in changes.values() or d["result"] not in _PICKUP
+            or (d["item"] and d["item"] not in changes)):
+        raise _Stop("鱼网增量与本竿回执不一致，未计入收获")
+    return next(iter(changes))
+
+
+def _settle(s, a, counts, given, run, world, opt):
     d = run["pending"]
-    if set(d["known"]) - known:
-        raise _Stop("上次已知物种从明细消失，需重新核对")
-    gained = sorted(known - set(d["known"]))
-    added = sorted(k for k,n in counts.items() if n > d["counts"].get(k, 0))
-    if gained or added:
-        if gained:
-            run["new"].extend(k for k in gained if k not in run["new"])
+    if "result" not in d:
+        reason, name, dx, dy = _report(str(s.get("last") or ""))
+        d["result"] = reason
+        d["item"] = name
+        run["report"] = {"result":reason,"item":name,"dx":dx,"dy":dy}
+        if reason in ("pickup-left","pickup-right","pickup-near"):
+            d["drop"] = [a.x+dx, a.y+dy]
+        if reason and reason not in _PICKUP and reason not in _MISSES:
+            raise _Stop("本次投线未正常开始或已中断 " + reason)
+        if reason == "depleted" and d["pool"] not in run["depleted"]:
+            run["depleted"].append(d["pool"])
+    reason = d["result"]
+    item = _net_change(d, counts, given)
+    if item is not None:
+        run["report"]["confirmed"] = item
+        if item not in d["counts"] and item not in given:
+            if item not in run["new"]:
+                run["new"].append(item)
             run["stale"] = run["here_stale"] = 0
             run["outcome"] = "new"
         else:
@@ -539,23 +641,7 @@ def _settle(s, a, counts, known, run, world, opt):
             run["here_stale"] += 1
         run.pop("pending")
         return None
-
-    if "result" not in d:
-        reason, name, dx, dy = _report(str(s.get("last") or ""))
-        d["result"] = reason
-        d["item"] = name
-        if reason in ("pickup-left","pickup-right","pickup-near"):
-            d["drop"] = [a.x+dx, a.y+dy]
-        if reason == "boss-hooked":
-            raise _Stop("已拉起生质迪娅，转入首领战")
-        if reason in ("wrong-slot", "slot-unavailable", "no-linecaster", "bad-options",
-                      "interrupted", "invalid-frame", "scene-changed", "unavailable",
-                      "cast-not-started", "not-ready", "left-ground", "charge-timeout"):
-            raise _Stop("本次投线未正常开始或已中断 " + reason)
-        if reason == "depleted" and d["pool"] not in run["depleted"]:
-            run["depleted"].append(d["pool"])
-    reason = d["result"]
-    if reason.startswith("pickup-") or reason in ("prior-pickup","landed-check") or _drop_positions(s,a):
+    if reason in _PICKUP:
         command = _pickup(s, a, run, world, opt)
         if command:
             return command
@@ -583,8 +669,8 @@ def _fresh(room):
             "new":[], "banks":[], "depleted":[], "failed":{}, "used":{}}
 
 
-def _snapshot(run, counts, known, key, pool):
-    run["pending"] = {"counts":{k:n for k,n in counts.items() if n}, "known":sorted(known),
+def _snapshot(run, counts, given, key, pool):
+    run["pending"] = {"counts":{k:n for k,n in counts.items() if n}, "given":sorted(given), "roster":sorted(counts),
                       "key":key, "pool":pool}
 
 
@@ -594,12 +680,24 @@ def _plan(s, m):
             1 <= opt["max_casts"] <= 120 and 1 <= opt["max_stale"] <= 40 and
             1 <= opt["max_steps"] <= 500):
         raise _Stop("参数超出允许范围")
+    if m.get("boss") not in (None, "plasmidia") or any(
+            type(m[k]) is not bool for k in ("single_cast", "trace", "ignore_locked") if k in m):
+        raise _Stop("单竿或首领参数无效")
+    boss = m.get("boss") == "plasmidia"
+    single = boss or m.get("single_cast", False)
     target = _names(m.get("targets",m.get("target")))
-    a = _actor(s, opt)
+    if boss and target:
+        raise _Stop("首领不是收集物种，请勿同时指定 targets")
     last = str(s.get("last") or "")
+    previous = m.get("angler",{})
+    if previous.get("pending") and not previous.get("stop") and _report(last)[0]=="boss-hooked":
+        # A cutscene, airborne state or enemy can already be present after the pull.
+        previous["outcome"] = "boss-hooked"
+        raise _Stop("已拉起生质迪娅，转入首领战")
+    a = _actor(s, opt)
     if re.search(r"(?:^|\s)(?:manual menu|safety|input timeout|wrong room|route stopped|error)(?:\s|$)", last):
         raise _Stop("控制器已中断，需重新核对现场")
-    counts, known = _inventory(s)
+    counts, known, given = _inventory(s)
     run = m.setdefault("angler", _fresh(a.room))
     if run["room"] != a.room:
         if "pending" in run:
@@ -611,20 +709,29 @@ def _plan(s, m):
     if target - counts.keys():
         raise _Stop("指定物种不在当前 fish 明细里")
     world = _world(s)
+    if single and not world:
+        raise _Stop("单竿模式需要当前房间的完整地形")
     if world and any(r[4] == "hazard" for r in world.window(a.x-.35, a.y-1.5, a.x+.35, a.y+.53)):
         raise _Stop("角色所在区域有静态危险")
     if _at_risk(a, a.x):
         raise _Stop("角色附近存在伤害判定")
-    if run["steps"] >= opt["max_steps"]:
-        raise _Stop("本房间操作步数达到上限")
-    run["steps"] += 1
     if "pending" in run:
-        cmd = _settle(s, a, counts, known, run, world, opt)
+        cmd = _settle(s, a, counts, given, run, world, opt)
         if cmd:
+            if run["steps"] >= opt["max_steps"]:
+                raise _Stop("本房间操作步数达到上限")
+            run["steps"] += 1
             return cmd
     if target and target <= known:
         return "DONE"
-    available = _pools(s,m,known,target)
+    if single and (run["casts"] or run.get("joined")):
+        if not boss and not target and run.get("outcome") == "new":
+            return "DONE"
+        raise _Stop("单竿结束，未确认目标达成 " + run.get("outcome","unknown"))
+    if run["steps"] >= opt["max_steps"]:
+        raise _Stop("本房间操作步数达到上限")
+    run["steps"] += 1
+    available = _pools(s,m,counts,known,target)
     if not available:
         return "DONE"
     if sum(counts.values()) >= 99:
@@ -637,9 +744,9 @@ def _plan(s, m):
         if run.get("joined"):
             raise _Stop("仍有未完成的投线")
         run["joined"] = True
-        _snapshot(run, counts, known, "existing", "")
+        _snapshot(run, counts, given, "existing", "")
         run["pending"]["watch"] = True
-        return "43000:?watch,f"
+        return ("trace " if m.get("trace") else "") + "43000:?watch,f"
     if a.silk < 1 + opt["reserve_silk"]:
         raise _Stop("灵丝不足或未读到丝量，保留现有资源")
     if not a.ready:
@@ -650,7 +757,7 @@ def _plan(s, m):
     run["locks"] = 0
     slot = s["waters"].get("slot")
     tool = next((t for t in (s.get("bag") or {}).get("tools",[]) if t.get("name")=="Linecaster"), None)
-    if tool and (tool.get("owned") is False or tool.get("equipped") is False):
+    if not tool or tool.get("owned") is not True or tool.get("equipped") is not True:
         raise _Stop("请在长椅装备投线器")
     if slot not in ("f","uf","df"):
         if slot is None and run.get("slotwait",0) < 2:
@@ -660,6 +767,8 @@ def _plan(s, m):
     run["slotwait"] = 0
     if not a.side:
         raise _Stop("无法确认人物朝向")
+    if single and "bank" in run:
+        raise _Stop("单竿模式不能接续换岸导航")
     if "bank" in run:
         cmd = _navigate(s,m,a,world,run,opt)
         if cmd:
@@ -668,7 +777,11 @@ def _plan(s, m):
     choices = _casts(a,available,world,run,a.x,a.y)
     cannot_press = slot != "f" and a.near.get("prompt")
     if cannot_press:
-        choices = []
+        raise _Stop("附近存在交互提示，方向槽投线可能误触")
+    if single:
+        choices = [choice for choice in choices if choice[3] == a.side]
+        if not choices:
+            raise _Stop("单竿模式当前朝向无安全落点，请核对岸边和朝向")
     current = None
     for choice in choices:
         side = choice[3]
@@ -685,8 +798,6 @@ def _plan(s, m):
             if cmd:
                 return cmd
         if current is None:
-            if cannot_press:
-                raise _Stop("附近存在交互提示，方向槽投线可能误触")
             if all(p[0] in run["depleted"] for p in available):
                 raise _Stop("可用鱼群已经枯竭，请换房间")
             raise _Stop("没有安全投线角度或相邻岸边，请换钓点")
@@ -701,15 +812,17 @@ def _plan(s, m):
     run["casts"] += 1
     run["used"][key] = run["used"].get(key,0)+1
     run["aim"] = {"pool":pool,"side":side,"range":distance,"landing_x":landing}
-    _snapshot(run, counts, known, key, pool)
-    return _bounds(a,opt) + "43000:?auto," + distance
+    _snapshot(run, counts, given, key, pool)
+    return _bounds(a,opt) + ("trace " if m.get("trace") else "") + "43000:?auto," + distance
 
 
 def plan(s, m) -> str:
     """Plan one controller segment. Re-observe after each segment, including a turn.
 
     m may include targets (IDs, display names or exact item names), ignore_locked,
-    min_hp, reserve_silk, max_casts, max_stale and max_steps. Use fresh m for a new run.
+    min_hp, reserve_silk, max_casts, max_stale and max_steps. single_cast keeps the
+    current bank and facing. boss="plasmidia" requires the active special pool.
+    trace requests the host's normal input trace for the cast. Use fresh m per run.
     """
     try:
         return _plan(s, m)

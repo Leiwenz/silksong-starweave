@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <NuGetAudit>false</NuGetAudit>
+    <UseAppHost>false</UseAppHost>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Doubles.cs;Cases.cs" />
+    <Compile Include="../../../HornetCrest/StarCombat.cs;../../../HornetCrest/StarCombatRules.cs;../../../HornetCrest/StarCombatFlight.cs;../../../HornetCrest/StarWeaveSystem.cs" />
+  </ItemGroup>
+</Project>

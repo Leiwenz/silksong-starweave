@@ -1,6 +1,12 @@
-# 堡垒交接 · 2027-01-01
+# 远航者与地下海 · 2027-01-01
 
-## 实机停在哪里
+## 02:40　港战后回艇
+
+已取得远航者，三波试炼结束，换回猎人三阶。四波港战后与蓝血船长对话，回堡垒接到米戈的「悲恸之海」。已开放盐沫庄园和溺亡海渊。最后一次核对在泅海号长椅，艇停靠堡垒，10 血、21 丝、40,805 念珠，无遗失丝茧。主档 102%，猎人日志 165/258。Steam 48/56，待提交 0。下一步取磁石，蓝血船长终战和远航者升级仍待完成。
+
+[本段过程与失败记录](fort-and-assault.md) · [状态摘要](../records/bay/fort-assault.json) · [任务核对](../records/bay/migo-sub-save-progress.json)
+
+## 01:09　堡垒外部旧交接点
 
 - Steam 从 47/56 到 **48/56**，新增[航海家](../records/voyager.txt)。主档 101%，[猎人日志](../records/bay/handoff-fort02-journal.json)从 160 到 163/258，钓鱼 0/60。尚余 8 个成就。
 - [交接画面](../records/bay/handoff-fort02.jpg)为手动暂停，地点 `Bay_Fort_02`，坐标 (26.49, 75.57)，生命 10/10，丝 11，念珠 40,975，队列为空。可查[房间](../records/bay/handoff-fort02-room.json)、[任务快照](../records/bay/handoff-fort02.json)和[攀登轨迹](../records/bay/fort02-climb.csv)。最后休息点是停靠 `Bay_Fort_01` 的潜艇，读档后位置可能不同。

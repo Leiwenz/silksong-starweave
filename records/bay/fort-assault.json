@@ -1,0 +1,53 @@
+[
+  {
+    "tag": "fort08-after",
+    "scene": "Bay_Fort_08",
+    "state": "Bay_Fort_08 PLAYING 53.16,4.57 hp2/10 silk3 geo40861 Seafarer ok g<",
+    "completion": 102.0,
+    "respawn": "Bay_Fort_08",
+    "journal": [
+      165,
+      258
+    ]
+  },
+  {
+    "tag": "fort14-seat",
+    "scene": "Bay_Fort_14",
+    "state": "Bay_Fort_14 PLAYING 33.98,5.99 hp10/10 silk9 geo40872 Seafarer lock air<",
+    "completion": 102.0,
+    "respawn": "Bay_Fort_14"
+  },
+  {
+    "tag": "fort-after-rest",
+    "scene": "Bay_Submersible",
+    "state": "Bay_Submersible PLAYING 23.94,8.73 hp10/10 silk21 geo40923 Hunter_v3 lock air>",
+    "completion": 102.0,
+    "respawn": "Bay_Submersible",
+    "journal": [
+      165,
+      258
+    ]
+  },
+  {
+    "tag": "assault-complete",
+    "scene": "Bay_01",
+    "state": "Bay_01 PLAYING 121.80,10.57 hp10/10 silk13 geo40904 Hunter_v3 ok g>",
+    "completion": 102.0,
+    "respawn": "Bay_Submersible",
+    "journal": [
+      165,
+      258
+    ]
+  },
+  {
+    "tag": "migo-sub-save",
+    "scene": "Bay_Submersible",
+    "state": "Bay_Submersible PLAYING 23.94,8.73 hp10/10 silk21 geo40805 Hunter_v3 lock air>",
+    "completion": 102.0,
+    "respawn": "Bay_Submersible",
+    "journal": [
+      165,
+      258
+    ]
+  }
+]

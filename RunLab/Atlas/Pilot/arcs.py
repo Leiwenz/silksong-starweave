@@ -5,7 +5,7 @@ from dataclasses import dataclass
 from functools import lru_cache
 import math
 
-from field import Platform, PAD, FOOT, HEAD, HEIGHT, HALF
+from field import Platform, PAD, FOOT, HEAD, HEIGHT, HALF, FOOT_SKIN
 
 DT=.02
 SPEED=8.25
@@ -41,7 +41,7 @@ def hits(trace,obstacles,wide=0.):
     for (x,z),(u,w) in zip(trace,trace[1:]):
         l=min(x,u)-pad
         r=max(x,u)+pad
-        b=min(z,w)+.006
+        b=min(z,w)+FOOT_SKIN
         t=max(z,w)+HEIGHT+.018
         for a,c,d,e,kind,_ in obstacles:
             if l>=d or r<=a:continue
@@ -125,7 +125,7 @@ def barriers(ys,base,walls):
     """Precompute no-go x intervals once for all horizontal inputs of this jump."""
     result=[]
     for v,w in zip(ys,ys[1:]):
-        low=base+min(v,w)+.006
+        low=base+min(v,w)+FOOT_SKIN
         high=base+max(v,w)+HEIGHT+.018
         spans=[]
         for l,b,r,t,kind,_ in walls:
